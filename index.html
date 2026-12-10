@@ -614,6 +614,49 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 .q-fails button:hover{border-color:var(--teal)}
 .team .tp i{transition:width .6s cubic-bezier(.2,.8,.2,1)}
 .reset-av{all:unset;cursor:pointer;font-size:13.5px;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+
+/* SERVAE-V5: el aeropuerto en 4 partes */
+.pt-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px;position:relative}
+.pt-steps button{all:unset;cursor:pointer;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--surface);transition:background .25s,border-color .25s,transform .25s}
+.pt-steps button:hover{transform:translateY(-2px);border-color:var(--teal)}
+.pt-steps .n{flex:none;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:var(--display);font-style:italic;font-weight:800;font-size:19px;background:var(--cream-2);color:var(--ink);transition:background .25s,color .25s}
+.pt-steps b{display:block;font-size:15.5px;line-height:1.2}
+.pt-steps small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.pt-steps button.done .n{background:var(--utvt-soft);color:var(--teal-ink)}
+.pt-steps button[aria-current="step"]{background:var(--crow);border-color:var(--crow);color:#fff}
+.pt-steps button[aria-current="step"] .n{background:var(--teal);color:#04210F}
+.pt-steps button[aria-current="step"] small{color:#A9C3AF}
+.pt-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;min-height:400px}
+.pt-art{position:relative;background:var(--cream-2);overflow:hidden}
+.pt-art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pt-art .zone{position:absolute;left:16px;top:16px;z-index:2;font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--crow);color:var(--leaf)}
+.pt-body{padding:30px 32px;display:flex;flex-direction:column;gap:14px}
+.pt-k{font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.pt-body h3{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(40px,4.6vw,60px);line-height:.9}
+.pt-body .tx{font-size:17px;line-height:1.55}
+.pt-key{display:flex;gap:12px;align-items:flex-start;background:var(--utvt-soft);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.45;color:var(--teal-ink)}
+.pt-key i{font-style:normal;font-weight:800;flex:none;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#04210F;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.pt-here{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.pt-chips{display:flex;flex-wrap:wrap;gap:8px}
+.pt-chips button{all:unset;cursor:pointer;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);font-weight:700;font-size:13.5px;background:var(--cream);transition:border-color .2s,background .2s}
+.pt-chips button:hover,.pt-chips button:focus-visible{border-color:var(--teal);background:var(--utvt-soft)}
+.pt-chips button span{color:var(--teal);margin-right:6px;font-family:var(--display);font-style:italic;font-weight:800}
+.pt-nav{margin-top:auto;display:flex;align-items:center;gap:10px;padding-top:6px}
+.pt-nav .pill{padding:11px 20px}
+.pt-nav .pill:disabled{opacity:.35;cursor:default;box-shadow:none}
+.pt-bar{flex:1;height:6px;border-radius:6px;background:var(--cream-2);overflow:hidden}.pt-bar i{display:block;height:100%;background:var(--teal);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.pt-in{animation:ptin .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes ptin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pt-in{animation:none}}
+@media (max-width:900px){.pt-steps{grid-template-columns:repeat(2,1fr)}.pt-card{grid-template-columns:1fr}.pt-art{aspect-ratio:16/10}}
+@media (max-width:520px){.pt-steps{grid-template-columns:repeat(4,1fr);gap:6px}.pt-steps button{flex-direction:column;justify-content:center;padding:10px 4px;gap:6px;text-align:center}.pt-steps small{display:none}.pt-steps b{font-size:11.5px}.pt-body{padding:22px 20px}}
+
+/* SERVAE-V6: logo de la carrera */
+.band-logos{display:flex;align-items:center;gap:22px;margin-bottom:26px;flex-wrap:wrap}
+.band-logos .lap{height:clamp(100px,11vw,150px);width:auto;filter:drop-shadow(0 16px 24px rgba(0,0,0,.28))}
+.band .band-logos .wm{margin:0;padding-left:22px;border-left:2px solid rgba(6,21,11,.25)}
+.inst .lap{height:62px;width:auto}
+@media (max-width:700px){.inst .lap{height:48px}}
 </style>
 </head>
 <body>
@@ -629,14 +672,14 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 <nav class="nav" id="nav">
   <div class="wrap in">
     <a class="logo" href="#top"><svg viewBox="-24 -24 48 48" aria-hidden="true"><path fill="currentColor" d="M20,0 C20,2 17,3 12,3 L4,3 L-6,22 L-9,22 L-4,3 L-13,3 L-18,9 L-20,9 L-18,0 L-20,-9 L-18,-9 L-13,-3 L-4,-3 L-9,-22 L-6,-22 L4,-3 L12,-3 C17,-3 20,-2 20,0Z" transform="rotate(-45)"/></svg>SERVAE</a>
-    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Ruta</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#repaso">Repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
+    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Lo básico</a><a href="#flujos">Ruta</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#repaso">Repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
     <div class="right">
       <a class="nav-badge" href="#fuentes" aria-label="Cuervos UTVT"></a>
       <a class="pill pill-white" href="#catalogo">Explorar fichas</a><button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </nav>
-<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Ruta por el aeropuerto</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#repaso">Modo repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
+<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Lo básico</a><a href="#flujos">Ruta por el aeropuerto</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#repaso">Modo repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
 
 <header class="hero" id="top">
   <canvas id="hero-canvas" aria-label="Escena 3D: un avión sobrevuela una isla con aeropuerto, pista, calles de rodaje, plataforma y torre de control"></canvas>
@@ -670,18 +713,11 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 
   <section class="block" id="recorrido" style="padding-top:0">
     <div class="wrap">
-      <div class="head" style="align-items:center">
-        <h2 data-reveal>Recorridos<br>paso a paso</h2>
-        <a class="pill pill-teal" href="#catalogo" data-reveal style="justify-self:end;--d:.15s">Ver catálogo completo</a>
+      <div class="head">
+        <h2 data-reveal>El aeropuerto<br>en 4 partes</h2>
+        <p class="justify" data-reveal style="--d:.15s">Lo esencial para entender cómo funciona un aeropuerto. Avanza parte por parte: en menos de un minuto tendrás el mapa mental completo.</p>
       </div>
-      <div class="jtabs" id="jtabs" role="group" aria-label="Elegir recorrido"></div>
-      <div class="journey">
-        <div class="window-card" data-reveal>
-          <div class="porthole"><div class="glass-in" id="scenes"><div class="clouds"></div><div class="reflect"></div></div></div>
-          <button class="play" id="play" aria-label="Pausar recorrido automático"></button>
-        </div>
-        <div class="steps" id="steps"></div>
-      </div>
+      <div class="pt" id="pt" data-reveal></div>
     </div>
   </section>
 
@@ -716,9 +752,9 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
         <div class="ecoin"></div>
       </div>
       <div data-reveal>
-        <span class="wm word" role="img" aria-label="UTVT"></span>
+        <div class="band-logos"><img class="lap" src="logo-lap.webp" alt="Ingeniería en Logística Aeroportuaria UTVT" width="520" height="460" loading="lazy" decoding="async"><span class="wm word" role="img" aria-label="UTVT"></span></div>
         <h2>Hecho por<br>Cuervos</h2>
-        <p class="justify">SERVAE es un proyecto académico de la Universidad Tecnológica del Valle de Toluca. Reúne en fichas técnicas los servicios que hacen funcionar un aeropuerto, para estudiarlos con su normativa a la mano.</p>
+        <p class="justify">SERVAE es un proyecto de los alumnos de la primera generación de Ingeniería en Logística Aeroportuaria (4.º cuatrimestre) de la Universidad Tecnológica del Valle de Toluca. Reúne en fichas técnicas los servicios que hacen funcionar un aeropuerto, para estudiarlos con su normativa a la mano.</p>
         <a class="pill pill-ink" href="#catalogo">Explorar el catálogo</a>
       </div>
     </div>
@@ -791,7 +827,8 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
     <div class="inst">
       <span class="coin" role="img" aria-label="Escudo Cuervos UTVT"></span>
       <span class="wm word" role="img" aria-label="UTVT, Universidad Tecnológica del Valle de Toluca"></span>
-      <p class="txt"><b>Proyecto académico Cuervos UTVT.</b> Material didáctico sobre servicios e infraestructura aeroportuaria; no sustituye la normativa vigente. <span class="upd">Última actualización: diciembre de 2026.</span></p>
+      <img class="lap" src="logo-lap.webp" alt="Ingeniería en Logística Aeroportuaria UTVT" width="520" height="460" loading="lazy" decoding="async">
+      <p class="txt"><b>Proyecto de los alumnos de la primera generación de Ingeniería en Logística Aeroportuaria (4.º cuatrimestre), Cuervos UTVT.</b> Material didáctico sobre servicios e infraestructura aeroportuaria; no sustituye la normativa vigente. <span class="upd">Última actualización: diciembre de 2026.</span></p>
     </div>
     <div class="cols">
       <div><h4><span class="u">Fuentes</span></h4><p class="justify">OACI: Anexos 9, 11, 14 (Vol. I y II), 17, 18 y 19; Doc 4444, Doc 9157, Doc 9137, Doc 9184, Doc 9476, Doc 9977. IATA: AHM, IGOM y DGR como referencias de operaciones en tierra. FAA: circulares de la serie 150 como referencia técnica complementaria; no sustituyen la normativa mexicana. México: Ley de Aeropuertos, Ley de Aviación Civil, sus reglamentos, disposiciones vigentes de AFAC y NOM aplicables.</p></div>
@@ -2019,7 +2056,7 @@ const JOURNEYS={
   {id:"almacenamiento-fiscalizado-y-deposito-aduanal-de-carga",t:"Espera su liberación aduanal",p:"Al llegar a su destino, si es carga internacional, queda en un recinto fiscalizado hasta que aduana la libera."}]}
 };
 (function(){
-  const box=$("#steps"),scenes=$("#scenes"),playBtn=$("#play"),tabs=$("#jtabs");const DUR=6500;
+  const box=$("#steps"),scenes=$("#scenes"),playBtn=$("#play"),tabs=$("#jtabs");const DUR=6500;if(!box||!scenes||!playBtn||!tabs)return;
   let STEPS=[],cur=-1,timer=null,playing=!RM,key="avion",seen=false;
   const ICON_PAUSE='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
   const ICON_PLAY='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
@@ -2533,6 +2570,31 @@ function shareFicha(s){const url=location.origin+location.pathname+"#ficha-"+s.i
   if(navigator.share&&matchMedia("(pointer:coarse)").matches){navigator.share({title,url}).catch(()=>{});return}
   const done=()=>toast("Link de la ficha copiado");
   if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(done,()=>prompt("Copia el link:",url));else prompt("Copia el link:",url)}
+
+
+/* ---------- El aeropuerto en 4 partes ---------- */
+const PARTES=[
+ {t:"Lado tierra",c:"La parte pública",z:"Zona pública",art:3,tx:"Es la parte del aeropuerto a la que cualquiera puede entrar. Aquí llegas, estacionas, documentas y entregas tu maleta.",key:"Todavía no pasas ningún filtro de seguridad: por eso aquí puede estar cualquier persona.",f:[141,87,3,108]},
+ {t:"La frontera",c:"Seguridad y migración",z:"Punto de control",art:29,tx:"Es el filtro que separa lo público de lo restringido. Solo cruzan personas, equipaje y vehículos que ya fueron revisados.",key:"Este es el punto clave: al cruzarlo pasas de lado tierra a lado aire.",f:[29,32,78,76]},
+ {t:"Lado aire",c:"Zona restringida",z:"Zona restringida",art:69,tx:"Es donde están los aviones: salas de última espera, plataforma y rampa. Aquí se atiende a la aeronave entre un vuelo y otro.",key:"Solo entra personal acreditado y pasajeros ya revisados. Un avión puede recibir varios servicios al mismo tiempo.",f:[47,69,90,116]},
+ {t:"Pista y control",c:"Donde se vuela",z:"Área de maniobras",art:75,tx:"Es donde la aeronave aterriza, rueda y despega, siempre con autorización de la torre de control.",key:"Hasta un objeto pequeño en la pista (FOD) puede dañar un motor: por eso se revisa varias veces al día.",f:[75,13,53,23]}];
+(function(){const box=$("#pt");if(!box)return;let k=0;const byN=n=>DATA.find(d=>d.numero===n);
+  box.innerHTML=`<div class="pt-steps" role="tablist" aria-label="Partes del aeropuerto">${PARTES.map((p,j)=>`<button role="tab" data-p="${j}"><span class="n">${j+1}</span><span><b>${p.t}</b><small>${p.c}</small></span></button>`).join("")}</div><div class="pt-card" id="pt-card"></div>`;
+  const card=$("#pt-card");
+  function show(j,anim=true){k=j;const p=PARTES[j],a=byN(p.art);
+    box.querySelectorAll(".pt-steps button").forEach((b,i)=>{b.classList.toggle("done",i<j);if(i===j)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current");b.setAttribute("aria-selected",i===j)});
+    card.innerHTML=`<div class="pt-art${anim?" pt-in":""}">${a?ilus(a):""}<span class="zone">${esc(p.z)}</span></div>
+    <div class="pt-body${anim?" pt-in":""}"><span class="pt-k">Parte ${j+1} de ${PARTES.length}</span><h3>${p.t}</h3><p class="tx">${esc(p.tx)}</p>
+    <div class="pt-key"><i>!</i><span>${esc(p.key)}</span></div>
+    <span class="pt-here">Servicios que ocurren aquí</span><div class="pt-chips">${p.f.map(byN).filter(Boolean).map(s=>`<button data-open="${s.id}"><span>${pad(s.numero)}</span>${esc(T(s))}</button>`).join("")}</div>
+    <div class="pt-nav"><button class="pill pill-line" data-m="-1" ${j?"":"disabled"}>Anterior</button><div class="pt-bar" aria-hidden="true"><i style="width:${(j+1)/PARTES.length*100}%"></i></div>${j<PARTES.length-1?`<button class="pill pill-teal" data-m="1">Siguiente</button>`:`<a class="pill pill-teal" href="#flujos">Verlo en 3D →</a>`}</div></div>`;
+    if(RM)card.querySelectorAll("svg").forEach(x=>x.pauseAnimations&&x.pauseAnimations())}
+  box.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){openModal(o.dataset.open);return}
+    const t=e.target.closest("[data-p]");if(t){show(+t.dataset.p);return}
+    const m=e.target.closest("[data-m]");if(m&&!m.disabled)show(Math.max(0,Math.min(PARTES.length-1,k+ +m.dataset.m)))});
+  box.addEventListener("keydown",e=>{if(!e.target.closest(".pt-steps"))return;if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();show((k+(e.key==="ArrowRight"?1:PARTES.length-1))%PARTES.length);box.querySelector(`[data-p="${k}"]`).focus()}});
+  show(0,false);
+})();
 
 /* ---------- Ruta por el aeropuerto ---------- */
 const RT={};
