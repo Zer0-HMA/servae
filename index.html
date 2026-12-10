@@ -585,6 +585,35 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 .opt[disabled]{cursor:default}
 .fb{margin-top:14px;font-size:14.5px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .fb a{color:var(--teal);font-weight:700;cursor:pointer;text-decoration:underline}
+
+/* SERVAE-V4: catálogo, avance, glosario */
+.ghead[hidden]{display:none!important}
+.card.seen .thumb::after{content:"✓ Vista";position:absolute;right:10px;top:10px;z-index:3;background:var(--teal);color:#04210F;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;box-shadow:0 6px 14px -8px rgba(0,0,0,.6)}
+.grid.as-list{grid-template-columns:1fr;gap:8px}
+.lrow{all:unset;cursor:pointer;box-sizing:border-box;display:grid;grid-template-columns:58px minmax(0,1fr) auto 28px;align-items:center;gap:14px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);transition:border-color .2s,transform .2s}
+.lrow:hover,.lrow:focus-visible{border-color:var(--teal);transform:translateX(3px)}
+.lrow .ln{font-family:var(--display);font-style:italic;font-weight:800;font-size:26px;line-height:1;color:var(--teal)}
+.lrow b{display:block;font-size:15.5px;line-height:1.3}
+.lrow small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.lrow .lck{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:transparent;border:1.5px solid var(--line)}
+.lrow.seen .lck{background:var(--teal);border-color:var(--teal);color:#04210F}
+@media (max-width:600px){.lrow{grid-template-columns:44px minmax(0,1fr) 26px;gap:10px}.lrow .chip{display:none}.lrow .ln{font-size:21px}}
+.more-wrap{text-align:center;margin-top:28px}
+.more-wrap small{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+.seenc{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--teal-ink);background:var(--utvt-soft);padding:5px 11px;border-radius:999px}
+.vista button{display:inline-flex;align-items:center;gap:6px}
+.gu{all:unset;cursor:pointer;display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.gl-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;max-height:230px;overflow:auto;padding-right:4px}
+.glos-grid{align-items:start}
+.gl-list[hidden]{display:none}
+.gl-list button{all:unset;cursor:pointer;font-size:12.5px;font-weight:700;padding:4px 9px;border-radius:8px;background:var(--cream-2);line-height:1.35}
+.gl-list button:hover,.gl-list button:focus-visible{background:var(--utvt-soft)}
+.q-fails{display:flex;flex-direction:column;gap:6px;margin:16px 0 4px}
+.q-fails b{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.q-fails button{all:unset;cursor:pointer;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--cream);font-weight:700;font-size:14px}
+.q-fails button:hover{border-color:var(--teal)}
+.team .tp i{transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.reset-av{all:unset;cursor:pointer;font-size:13.5px;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -710,11 +739,13 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
       <div class="gchips" id="gchips" role="group" aria-label="Filtrar por categoría"></div>
       <div class="bar2">
         <div class="seg" id="lado" role="group" aria-label="Filtrar por lado"></div>
+        <div class="seg vista" id="vista" role="group" aria-label="Vista del catálogo"><button data-v="cards">Tarjetas</button><button data-v="list">Lista</button></div>
         <div class="count" aria-live="polite" id="count"></div>
       </div>
       </div>
       <div class="ghead" id="ghead" hidden></div>
       <div class="grid" id="grid"></div>
+      <div class="more-wrap" id="more-wrap"></div>
     </div>
   </section>
 
@@ -749,6 +780,7 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
         <p class="justify" data-reveal style="--d:.15s">Grupo LA-41 · Servicios Aeroportuarios · Septiembre–Diciembre 2026. Las fichas del índice general se organizan en tres categorías.</p>
       </div>
       <div class="teams-grid" id="teams-grid"></div>
+      <p style="text-align:center;margin-top:22px;color:var(--muted);font-size:14px">La barra muestra cuántas fichas de cada categoría ya abriste en este navegador. <button class="reset-av" id="reset-av">Reiniciar mi avance</button></p>
     </div>
   </section>
 </main>
@@ -796,6 +828,14 @@ const chip = l=>`<span class="chip ${(LADOS[l]||LADOS.aire).c}">${(LADOS[l]||LAD
 const byId = id=>DATA.find(s=>s.id===id);
 const T = s=>s.titulo||s.nombreTecnico;
 const G = s=>s.grupo||s.categoria;
+const SEEN=(()=>{try{return new Set(JSON.parse(localStorage.getItem("servae-vistas")||"[]"))}catch(e){return new Set()}})();
+function saveSeen(){try{localStorage.setItem("servae-vistas",JSON.stringify([...SEEN]))}catch(e){}}
+function markSeen(id){if(SEEN.has(id))return;SEEN.add(id);saveSeen();refreshSeen()}
+function refreshSeen(){document.querySelectorAll("#grid [data-id]").forEach(c=>c.classList.toggle("seen",SEEN.has(c.dataset.id)));
+  const sc=document.getElementById("seenc");if(sc)sc.innerHTML=`✓ Has visto <b>${SEEN.size}</b> de ${DATA.length}`;else{const ct=document.getElementById("count");if(ct&&SEEN.size)ct.insertAdjacentHTML("beforeend",`<span class="seenc" id="seenc">✓ Has visto <b>${SEEN.size}</b> de ${DATA.length}</span>`)}
+  if(typeof TEAMS!=="undefined")TEAMS.forEach((t,i)=>{const have=DATA.filter(s=>s.numero>=t.r[0]&&s.numero<=t.r[1]);const n=have.filter(s=>SEEN.has(s.id)).length;
+    const bar=document.querySelector(`[data-tp="${i}"]`),tx=document.querySelector(`[data-tf="${i}"]`);if(bar)bar.style.width=(have.length?n/have.length*100:0)+"%";if(tx)tx.innerHTML=`<b>${n}</b> de ${have.length} vistas`})}
+const LROW=s=>`<button class="lrow${SEEN.has(s.id)?" seen":""}" data-id="${s.id}" aria-label="Abrir ficha ${pad(s.numero)}: ${esc(T(s))}"><span class="ln">${pad(s.numero)}</span><span><b>${esc(T(s))}</b><small>${esc(G(s))} · ${esc(s.subcategoria)}</small></span>${chip(s.ubicacion.lado)}<span class="lck" aria-hidden="true">✓</span></button>`;
 
 /* =================== Ilustraciones SVG animadas =================== */
 const PLANE = "M20,0 C20,2 17,3 12,3 L4,3 L-6,22 L-9,22 L-4,3 L-13,3 L-18,9 L-20,9 L-18,0 L-20,-9 L-18,-9 L-13,-3 L-4,-3 L-9,-22 L-6,-22 L4,-3 L12,-3 C17,-3 20,-2 20,0Z";
@@ -2104,7 +2144,8 @@ function glossify(root){
     while((m=GLOS_RE.exec(t))){if(seen.has(m[1]))continue;seen.add(m[1]);frag.appendChild(document.createTextNode(t.slice(last,m.index)));const a=document.createElement("abbr");a.className="gl";a.tabIndex=0;a.dataset.def=GLOS[m[1]];a.title=GLOS[m[1]];a.textContent=m[1];frag.appendChild(a);last=m.index+m[1].length}
     if(last){frag.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(frag,n)}});
 }
-const st={q:"",cat:"",lado:"",zona:"",rng:null};
+const st={q:"",cat:"",lado:"",zona:"",rng:null,lim:24,sig:"",shown:0,view:(()=>{try{return localStorage.getItem("servae-vista")||"cards"}catch(e){return "cards"}})()};
+const PAGE=24;
 const GRUPOS_ORD=[...new Set(DATA.map(G))];
 const IDX=DATA.map(s=>({s,t:norm([s.titulo||"",s.nombreTecnico,s.nombreIngles,G(s),s.categoria,s.subcategoria,s.descripcion.queEs,s.descripcion.paraQueSirve,s.equipos.join(" "),pad(s.numero),String(s.numero)].join(" "))}));
 const zoneById=id=>ZONES.find(z=>z.id===id);
@@ -2124,26 +2165,33 @@ function renderCatalog(){
   if(st.zona)tags.push(`<button class="tag" data-x="zona">Zona: ${esc(zoneById(st.zona).n)} ✕</button>`);
   if(st.rng)tags.push(`<button class="tag" data-x="rng">Fichas ${pad(st.rng[0])}–${pad(st.rng[1])} ✕</button>`);
   const active=st.q||st.cat||st.lado||st.zona||st.rng;
-  $("#count").innerHTML=`${tags.join("")}<span><b>${res.length}</b> de ${DATA.length} servicios</span>${active?'<button class="clear" id="clr">Limpiar filtros</button>':""}`;
+  $("#count").innerHTML=`${tags.join("")}<span><b>${res.length}</b> de ${DATA.length} servicios</span>${SEEN.size?`<span class="seenc" id="seenc">✓ Has visto <b>${SEEN.size}</b> de ${DATA.length}</span>`:""}${active?'<button class="clear" id="clr">Limpiar filtros</button>':""}`;
   window.__results=res;
   const ghead=$("#ghead");
   if(st.cat){ghead.hidden=false;ghead.innerHTML=`<b>${esc(st.cat)}</b><span>${esc(GDESC[st.cat]||"")}</span>`}else if(st.zona){const z=zoneById(st.zona);ghead.hidden=false;ghead.innerHTML=`<b>${esc(z.n)}</b><span>${esc(z.d)}</span>`}else ghead.hidden=true;
   let items=res.map(s=>({n:s.numero,s}));
   const showPh=!st.q&&!st.cat&&!st.lado&&!st.zona;
   if(showPh){const have=new Set(DATA.map(s=>s.numero));const [a,b]=st.rng||[1,TOTAL];for(let n=a;n<=b;n++)if(!have.has(n))items.push({n,s:null});items.sort((x,y)=>x.n-y.n)}
-  const g=$("#grid");
-  g.innerHTML=items.length?items.map(({n,s},i)=>s?`<button class="card" data-id="${s.id}" data-reveal style="--d:${(i%3*.08).toFixed(2)}s" aria-label="Abrir ficha ${pad(s.numero)}: ${esc(T(s))}">
+  const sig=JSON.stringify([st.q,st.cat,st.lado,st.zona,st.rng]);const same=sig===st.sig;if(!same){st.sig=sig;st.lim=PAGE}const prevShown=same?st.shown:0;
+  const totalItems=items.length;items=items.slice(0,st.lim);st.shown=items.length;
+  $("#vista").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===st.view));
+  const g=$("#grid");g.classList.toggle("as-list",st.view==="list");
+  g.innerHTML=items.length&&st.view==="list"?items.map(({s})=>s?LROW(s):"").join(""):items.length?items.map(({n,s},i)=>s?`<button class="card${SEEN.has(s.id)?" seen":""}" data-id="${s.id}" data-reveal style="--d:${(i%3*.08).toFixed(2)}s" aria-label="Abrir ficha ${pad(s.numero)}: ${esc(T(s))}">
     <div class="thumb${hasImg(s)?" has-img":""}">${thumb(s)}<span class="num">${pad(s.numero)}</span></div>
     <div class="cb"><h3>${esc(T(s))}</h3><div class="en">${esc(s.nombreIngles)}</div><p class="q justify">${esc(s.descripcion.queEs)}</p>
     <div class="meta"><div><b>${esc(G(s))}</b><span>${esc(s.subcategoria)}</span></div>${chip(s.ubicacion.lado)}</div></div></button>`:phCard(n)).join("")
    :`<div class="empty"><b>Ningún servicio coincide${st.q?` con “${esc(st.q)}”`:""}.</b><p>Prueba con otro término, por ejemplo “rodaje” o “taxiway”, o quita algún filtro.</p><button class="clear" id="clr2" style="margin-top:10px">Limpiar filtros</button></div>`;
   g.querySelectorAll(".card:not(.ph)").forEach(c=>{tilt(c,5);c.addEventListener("click",()=>openModal(c.dataset.id))});
-  observe(g);lazyAnim(g);
+  g.querySelectorAll(".lrow").forEach(c=>c.addEventListener("click",()=>openModal(c.dataset.id)));
+  observe(g);lazyAnim(g);g.querySelectorAll("[data-reveal]").forEach((c,j)=>{if(j<prevShown)c.classList.add("in")});
+  const rest=totalItems-items.length;$("#more-wrap").innerHTML=rest>0?`<button class="pill pill-line" id="more-btn">Ver ${Math.min(PAGE,rest)} fichas más</button><small>Mostrando ${items.length} de ${totalItems}</small>`:"";
   if(RM)g.querySelectorAll("svg").forEach(s=>s.pauseAnimations&&s.pauseAnimations());
 }
 const clearAll=()=>{st.q=st.cat=st.lado=st.zona="";st.rng=null;$("#q").value="";renderCatalog()};
 function goCatalog(f){Object.assign(st,{q:"",cat:"",lado:"",zona:"",rng:null},f||{});$("#q").value="";renderCatalog();const fb=$(".fbar"),el=$("#catalogo");if(!el)return;const top=el.getBoundingClientRect().top+scrollY+(fb?fb.offsetTop-el.offsetTop:0)-76;scrollTo({top,behavior:RM?"auto":"smooth"})}
 $("#q").addEventListener("input",e=>{st.q=e.target.value;renderCatalog()});
+$("#more-wrap").addEventListener("click",e=>{if(e.target.closest("#more-btn")){st.lim+=PAGE;renderCatalog()}});
+$("#vista").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===st.view)return;st.view=b.dataset.v;try{localStorage.setItem("servae-vista",st.view)}catch(x){}renderCatalog()});
 $("#gchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.cat=b.dataset.g===st.cat?"":b.dataset.g;renderCatalog()});
 $("#lado").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;st.lado=b.dataset.l===st.lado?"":b.dataset.l;renderCatalog()});
 $("#count").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(!b)return;if(b.dataset.x==="zona")st.zona="";else st.rng=null;renderCatalog()});
@@ -2188,8 +2236,10 @@ let MAP_BASE="";
   const g=$("#glos-grid"),q=$("#glos-q");if(!g)return;
   const keys=Object.keys(GLOS).sort((a,b)=>a.localeCompare(b,"es"));
   let all=false;const more=$("#glos-more");
+  const USE={};keys.forEach(k=>{const re=new RegExp("(^|[^A-Za-zÁÉÍÓÚÑ])"+k+"([^A-Za-zÁÉÍÓÚÑ]|$)");USE[k]=DATA.filter(s=>re.test([s.nombreTecnico,s.nombreIngles,s.descripcion.queEs,s.descripcion.paraQueSirve,s.ubicacion.zonaFisica,s.responsable.quienLoPresta,s.equipos.join(" "),s.normativa.map(n=>n.texto).join(" "),s.momentoOperativo,(s.secuencia||[]).join(" ")].join(" ")))});
+  g.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){openModal(o.dataset.open);return}const b=e.target.closest(".gu");if(!b)return;const l=b.nextElementSibling;l.hidden=!l.hidden;b.setAttribute("aria-expanded",!l.hidden)});
   const draw=()=>{const t=norm(q.value);let ks=keys.filter(k=>!t||norm(k+" "+GLOS[k]).includes(t));const cut=!t&&!all&&ks.length>12;if(cut)ks=ks.slice(0,12);
-    g.innerHTML=ks.length?ks.map(k=>`<div class="gi"><b>${k}</b><p>${esc(GLOS[k])}</p></div>`).join(""):`<p class="gempty">No hay términos con “${esc(q.value)}”.</p>`;
+    g.innerHTML=ks.length?ks.map(k=>{const u=USE[k]||[];return `<div class="gi"><b>${k}</b><p>${esc(GLOS[k])}</p>${u.length?`<button class="gu" data-k="${k}" aria-expanded="false">Aparece en ${u.length} ficha${u.length>1?"s":""}</button><div class="gl-list" hidden>${u.map(s=>`<button data-open="${s.id}">${pad(s.numero)} · ${esc(T(s))}</button>`).join("")}</div>`:""}</div>`}).join(""):`<p class="gempty">No hay términos con “${esc(q.value)}”.</p>`;
     more.hidden=!!t;more.textContent=all?"Mostrar menos":`Ver las ${keys.length} siglas`};
   q.addEventListener("input",draw);more.addEventListener("click",()=>{all=!all;draw();if(!all)$("#glosario").scrollIntoView({behavior:"smooth"})});draw();
 })();
@@ -2198,9 +2248,10 @@ let MAP_BASE="";
 (function(){
   const g=$("#teams-grid");if(!g)return;
   g.innerHTML=TEAMS.map((t,i)=>{const have=DATA.filter(s=>s.numero>=t.r[0]&&s.numero<=t.r[1]);const tot=t.r[1]-t.r[0]+1;const pct=Math.round(have.length/tot*100);const s=have[0];
-    return `<article class="team" data-reveal style="--d:${(i%3*.08).toFixed(2)}s"><div class="tt">${s?ilus(s):ILUS.fallback(null)}<span class="num">${pad(t.r[0])}–${pad(t.r[1])}</span></div><div class="tb"><h3>${esc(t.t)}<span class="tema"> · ${esc(t.tema)}</span></h3><div class="tp"><i style="width:${pct}%"></i></div><div class="tf"><span><b>${have.length}</b> de ${tot} fichas</span><button class="pill pill-line" data-rng="${t.r[0]}-${t.r[1]}">Ver fichas</button></div></div></article>`}).join("");
+    return `<article class="team" data-reveal style="--d:${(i%3*.08).toFixed(2)}s"><div class="tt">${s?ilus(s):ILUS.fallback(null)}<span class="num">${pad(t.r[0])}–${pad(t.r[1])}</span></div><div class="tb"><h3>${esc(t.t)}<span class="tema"> · ${esc(t.tema)}</span></h3><div class="tp"><i data-tp="${i}" style="width:0%"></i></div><div class="tf"><span data-tf="${i}"><b>0</b> de ${have.length} vistas</span><button class="pill pill-line" data-rng="${t.r[0]}-${t.r[1]}">Ver fichas</button></div></div></article>`}).join("");
   g.addEventListener("click",e=>{const b=e.target.closest("[data-rng]");if(!b)return;const [a,c]=b.dataset.rng.split("-").map(Number);goCatalog({rng:[a,c]})});
-  observe(g);if(ANIM_IO)g.querySelectorAll(".tt").forEach(t=>ANIM_IO.observe(t));
+  observe(g);if(ANIM_IO)g.querySelectorAll(".tt").forEach(t=>ANIM_IO.observe(t));refreshSeen();
+  const rb=$("#reset-av");if(rb)rb.addEventListener("click",()=>{if(!SEEN.size)return;if(!confirm("¿Borrar tu avance de fichas vistas en este navegador?"))return;SEEN.clear();saveSeen();renderCatalog();refreshSeen();toast("Avance reiniciado")});
 })();
 
 /* =================== Menú móvil =================== */
@@ -2238,7 +2289,7 @@ function openModal(id){
   if(!modal){lastFocus=document.activeElement;modal=document.createElement("div");modal.className="overlay";$("#modal-root").appendChild(modal);document.body.classList.add("locked");
     modal.addEventListener("mousedown",e=>{if(e.target===modal)closeModal()});
     const mm=modal;requestAnimationFrame(()=>mm.classList.add("open"))}
-  modal.innerHTML=sheetHTML(s,idx,list.length);modal.scrollTop=0;modal.dataset.id=id;
+  modal.innerHTML=sheetHTML(s,idx,list.length);markSeen(id);modal.scrollTop=0;modal.dataset.id=id;
   modal.querySelectorAll("[data-a]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.a;if(a==="close")closeModal();else if(a==="print")window.print();else if(a==="share")shareFicha(s);else openModal(list[idx+(a==="next"?1:-1)].id)}));
   modal.querySelectorAll("[data-rel]").forEach(b=>b.addEventListener("click",()=>openModal(b.dataset.rel)));
   try{glossify(modal.querySelector(".sheet"))}catch(e){}
@@ -2701,11 +2752,11 @@ function initRuta3D(){
 }
 
 (function(){const box=$("#rp-box"),cats=$("#rp-cats"),modes=$("#rp-modes");if(!box)return;
-  let mode="cards",cat="",deck=[],i=0,Q=[],qi=0,score=0;
+  let mode="cards",cat="",deck=[],i=0,Q=[],qi=0,score=0,fails=[];
   const shuf=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
   const pool=()=>DATA.filter(s=>!cat||G(s)===cat);
   cats.innerHTML=[["","Todas"],...GRUPOS.map(g=>[g,g.replace("Servicios ","")])].map(([v,l])=>`<button data-c="${esc(v)}" aria-pressed="${v===cat}">${esc(l[0].toUpperCase()+l.slice(1))}</button>`).join("");
-  function cards(){deck=shuf(pool());i=0;drawCard()}
+  function cards(custom){deck=custom&&custom.length?custom:shuf(pool());i=0;drawCard()}
   function drawCard(){const s=deck[i];if(!s){box.innerHTML="";return}
     box.innerHTML=`<div class="rp-stage"><div class="flip" id="flip" tabindex="0" role="button" aria-label="Voltear tarjeta"><div class="flip-in">
       <div class="face f1"><div><span class="k">Ficha ${pad(s.numero)} · ${esc(G(s))}</span><h3>${esc(T(s))}</h3></div><span class="hint2">¿Qué es, para qué sirve y cuáles son sus pasos? Toca para voltear.</span></div>
@@ -2715,25 +2766,29 @@ function initRuta3D(){
       <div class="row2"><button class="pill pill-line" data-x="flip">Voltear</button><button class="pill pill-line" data-x="open">Ver ficha</button><button class="pill pill-line" data-x="shuffle">Barajar</button></div></aside></div>`;
     const f=$("#flip");f.addEventListener("click",()=>f.classList.toggle("on"));f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f.classList.toggle("on")}})}
   const pickOther=(s,arr,k,key)=>shuf(arr.filter(x=>x.id!==s.id&&key(x)&&key(x)!==key(s))).filter((x,j,a)=>a.findIndex(y=>key(y)===key(x))===j).slice(0,k);
-  function makeQ(s,all){const t=Math.floor(Math.random()*4);
+  const short=t=>t.length>120?t.slice(0,117).replace(/\s+\S*$/,"")+"…":t;
+  function makeQ(s,all){const t=Math.floor(Math.random()*6);
+    if(t===4){const o=pickOther(s,all,3,x=>short(x.responsable.quienLoPresta));if(o.length===3)return {k:"Responsable",q:`¿Quién presta el servicio «${T(s)}»?`,o:shuf([s,...o].map(x=>short(x.responsable.quienLoPresta))),a:short(s.responsable.quienLoPresta),s}}
+    if(t===5&&s.zona){const z=ZONES.find(q=>q.id===s.zona);if(z){const o=shuf(ZONES.filter(q=>q.id!==s.zona)).slice(0,3).map(q=>q.n);return {k:"Zona del aeropuerto",q:`¿En qué zona del aeropuerto ocurre «${T(s)}»?`,o:shuf([z.n,...o]),a:z.n,s}}}
     if(t===0){const o=pickOther(s,all,3,x=>T(x));return {k:"¿Qué servicio es?",q:`"${s.descripcion.queEs}"`,o:shuf([s,...o].map(x=>T(x))),a:T(s),s}}
     if(t===1){return {k:"Ubicación",q:`¿En qué lado del aeropuerto ocurre «${T(s)}»?`,o:["Lado aire","Lado tierra","Aire y tierra"],a:(LADOS[s.ubicacion.lado]||LADOS.aire).l,s}}
     if(t===2&&s.nombreIngles){const o=pickOther(s,all,3,x=>x.nombreIngles);return {k:"Inglés técnico",q:`¿Cómo se dice «${T(s)}» en inglés?`,o:shuf([s,...o].map(x=>x.nombreIngles)),a:s.nombreIngles,s}}
     const st=s.secuencia||[];if(st.length>2){const j=Math.floor(Math.random()*(st.length-1));const others=shuf(all.flatMap(x=>x.id===s.id?[]:(x.secuencia||[])).filter(x=>!st.includes(x)));const o=[...new Set(others)].slice(0,2);const wrong=st.filter((x,m)=>m!==j+1&&m!==j).slice(0,1);
       return {k:"Orden de los pasos",q:`En «${T(s)}», ¿qué sigue después de «${st[j]}»?`,o:shuf([st[j+1],...wrong,...o].slice(0,4)),a:st[j+1],s}}
     const o=pickOther(s,all,3,x=>T(x));return {k:"¿Qué servicio es?",q:`"${s.descripcion.queEs}"`,o:shuf([s,...o].map(x=>T(x))),a:T(s),s}}
-  function quiz(){const p=pool();Q=shuf(p).slice(0,Math.min(10,p.length)).map(s=>makeQ(s,DATA));qi=0;score=0;drawQ()}
+  function quiz(){const p=pool();Q=shuf(p).slice(0,Math.min(10,p.length)).map(s=>makeQ(s,DATA));qi=0;score=0;fails=[];drawQ()}
   function drawQ(){if(qi>=Q.length){const pc=Math.round(score/Q.length*100);
-      box.innerHTML=`<div class="rp-stage"><div class="q"><span class="k">Resultado</span><h3 style="font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.9">${score} de ${Q.length}</h3><p style="color:var(--muted)">${pc>=80?"¡Excelente! Dominas este tema.":pc>=60?"Bien, pero repasa las fichas que fallaste.":"Vale la pena repasar con las tarjetas antes de intentarlo otra vez."}</p><div class="diag-act"><button class="pill pill-teal" data-x="again">Otro quiz</button><button class="pill pill-line" data-x="tocards">Repasar con tarjetas</button></div></div></div>`;return}
+      box.innerHTML=`<div class="rp-stage"><div class="q"><span class="k">Resultado</span><h3 style="font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.9">${score} de ${Q.length}</h3><p style="color:var(--muted)">${pc>=80?"¡Excelente! Dominas este tema.":pc>=60?"Bien, pero repasa las fichas que fallaste.":"Vale la pena repasar con las tarjetas antes de intentarlo otra vez."}</p>${fails.length?`<div class="q-fails"><b>Fichas para repasar</b>${fails.map(s=>`<button data-of="${s.id}">${pad(s.numero)} · ${esc(T(s))}</button>`).join("")}</div>`:""}<div class="diag-act">${fails.length?`<button class="pill pill-teal" data-x="fails">Repasar las que fallé</button>`:""}<button class="pill ${fails.length?"pill-line":"pill-teal"}" data-x="again">Otro quiz</button><button class="pill pill-line" data-x="tocards">Repasar con tarjetas</button></div></div></div>`;return}
     const q=Q[qi];box.innerHTML=`<div class="rp-stage"><div class="q"><span class="k">Pregunta ${qi+1} de ${Q.length} · ${q.k}</span><h3>${esc(q.q)}</h3><div class="opts">${q.o.map(o=>`<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div></div>
       <aside class="rp-side"><span class="k" style="font-weight:800;font-size:12px;letter-spacing:.2em;color:var(--teal)">ACIERTOS</span><span class="big">${score}<small style="font-size:22px;color:var(--muted)"> / ${Q.length}</small></span><div class="bar-p"><i style="width:${qi/Q.length*100}%"></i></div><button class="pill pill-line" data-x="again">Reiniciar quiz</button></aside></div>`}
   box.addEventListener("click",e=>{const o=e.target.closest(".opt");
-    if(o&&!o.disabled){const q=Q[qi];const ok=o.dataset.o===q.a;if(ok)score++;
+    if(o&&!o.disabled){const q=Q[qi];const ok=o.dataset.o===q.a;if(ok)score++;else if(!fails.includes(q.s))fails.push(q.s);
       box.querySelectorAll(".opt").forEach(b=>{b.disabled=true;if(b.dataset.o===q.a)b.classList.add("ok")});if(!ok)o.classList.add("bad");
       $("#fb").innerHTML=`<b>${ok?"¡Correcto!":"No exactamente."}</b> <a data-x="openq">Ver ficha ${pad(q.s.numero)}</a> <button class="pill pill-teal" data-x="nextq" style="padding:8px 16px;font-size:13.5px;margin-left:auto">${qi<Q.length-1?"Siguiente":"Ver resultado"}</button>`;return}
     const x=e.target.closest("[data-x]");if(!x)return;const a=x.dataset.x;
     if(a==="next"){i=i<deck.length-1?i+1:0;drawCard()}else if(a==="prev"&&i>0){i--;drawCard()}else if(a==="flip")$("#flip").classList.toggle("on");else if(a==="open")openModal(deck[i].id);else if(a==="shuffle")cards();
-    else if(a==="nextq"){qi++;drawQ()}else if(a==="openq")openModal(Q[qi].s.id);else if(a==="again")quiz();else if(a==="tocards")setMode("cards")});
+    else if(a==="nextq"){qi++;drawQ()}else if(a==="openq")openModal(Q[qi].s.id);else if(a==="again")quiz();else if(a==="tocards")setMode("cards");else if(a==="fails"){const f=fails.slice();mode="cards";modes.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==="cards"));cards(f)}});
+  box.addEventListener("click",e=>{const f=e.target.closest("[data-of]");if(f)openModal(f.dataset.of)});
   function setMode(m){mode=m;modes.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));m==="cards"?cards():quiz()}
   modes.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setMode(b.dataset.m)});
   cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));setMode(mode)});
