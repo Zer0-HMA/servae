@@ -495,20 +495,47 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 .diag-fig img{width:100%;height:auto;display:block;border-radius:14px;cursor:zoom-in;box-shadow:0 14px 30px -20px rgba(0,0,0,.6)}
 .diag-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .diag-act .pill{padding:9px 16px;font-size:13.5px}
-/* Flujos */
-.lanes{display:flex;flex-direction:column;gap:14px}
-.lane{display:grid;grid-template-columns:190px 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.lane-h{padding:18px 20px;background:var(--crow);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:4px}
-.lane-h b{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:28px;line-height:.95}
-.lane-h small{color:var(--leaf);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
-.lane-r{display:flex;align-items:stretch;gap:0;padding:18px 40px 18px 18px;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);scrollbar-width:thin;scroll-snap-type:x proximity}
-.node{all:unset;cursor:pointer;flex:0 0 auto;width:150px;min-height:92px;box-sizing:border-box;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);padding:10px 12px;display:flex;flex-direction:column;gap:6px;scroll-snap-align:start;transition:transform .25s,border-color .25s,background .25s}
-.node:hover,.node:focus-visible{transform:translateY(-3px);border-color:var(--teal);background:var(--utvt-soft)}
-.node .nn{font-family:var(--display);font-style:italic;font-weight:800;font-size:22px;line-height:1;color:var(--teal)}
-.node .nt{font-weight:700;font-size:13.5px;line-height:1.3}
-.arr{flex:0 0 34px;align-self:center;height:2px;background:var(--teal);position:relative;margin:0 2px}
-.arr::after{content:"";position:absolute;right:-1px;top:-5px;border:6px solid transparent;border-left:8px solid var(--teal);border-right:0}
-@media (max-width:720px){.lane{grid-template-columns:1fr}.lane-h{flex-direction:row;align-items:baseline;justify-content:space-between;padding:14px 18px}.lane-h b{font-size:24px}}
+/* Flujos: ruta sobre el plano */
+.rt-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.rt-tabs button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:9px;padding:10px 18px 10px 12px;border-radius:999px;font-weight:800;font-size:14.5px;border:1.5px solid var(--line);background:var(--surface);transition:background .2s,border-color .2s,color .2s}
+.rt-tabs button i{width:26px;height:26px;border-radius:50%;background:var(--c);display:inline-flex;align-items:center;justify-content:center}
+.rt-tabs button i svg{width:16px;height:16px}
+.rt-tabs button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.rt-tabs button[aria-pressed="true"] i{background:rgba(255,255,255,.22)}
+.rt{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
+.rt-map{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(0,0,0,.6);position:relative;background:#5C8C4F}
+.rt-map svg{display:block;width:100%;height:auto}
+.rt-map .zl{display:none}
+.rt-map .zh{fill:transparent;stroke:none}
+.rt-map .mt{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:13px;fill:#fff}
+.rt-map .stopc{cursor:pointer}
+.rt-map .stopc circle{transition:r .3s}
+.rt-map .stopc text{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:11px;pointer-events:none}
+.rt-map .pulse{animation:rtp 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rtp{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+.rt-map .ztag rect{fill:#fff}.rt-map .ztag text{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:14px;fill:#121612}
+.rt-panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.rt-panel::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--c)}
+.rt-k{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--c)}
+.rt-panel h3{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(30px,3vw,40px);line-height:.92}
+.rt-panel .tx{font-size:15.5px;line-height:1.55}
+.rt-who{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.rt-who b{display:block;color:var(--ink);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+.rt-open{all:unset;cursor:pointer;font-weight:800;font-size:14px;color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.rt-ctrl{margin-top:auto;display:flex;align-items:center;gap:8px}
+.rt-ctrl button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);display:inline-flex;align-items:center;justify-content:center;background:var(--surface)}
+.rt-ctrl button:disabled{opacity:.35;cursor:default}
+.rt-ctrl .play{background:var(--c);border-color:var(--c);color:#fff;width:52px;height:52px}
+.rt-dots{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto;max-width:150px;justify-content:flex-end}
+.rt-dots button{all:unset;cursor:pointer;width:9px;height:9px;border-radius:50%;background:var(--line)}
+.rt-dots button.done{background:color-mix(in srgb,var(--c) 45%,var(--line))}
+.rt-dots button.on{background:var(--c);transform:scale(1.35)}
+.rt-fade{animation:rtf .45s ease}
+@keyframes rtf{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.rt-map #rt-done{transition:stroke-dasharray .9s ease}
+.rt-hint{margin-top:10px;color:var(--muted);font-size:13px;text-align:center}
+@media (max-width:980px){.rt{grid-template-columns:1fr}.rt-map{overflow-x:auto}.rt-map svg{min-width:720px}}
+@media (prefers-reduced-motion:reduce){.rt-map .pulse{animation:none}}
 /* Repaso */
 .rp-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
 .rp-modes,.rp-cats{display:flex;gap:6px;flex-wrap:wrap}
@@ -560,14 +587,14 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 <nav class="nav" id="nav">
   <div class="wrap in">
     <a class="logo" href="#top"><svg viewBox="-24 -24 48 48" aria-hidden="true"><path fill="currentColor" d="M20,0 C20,2 17,3 12,3 L4,3 L-6,22 L-9,22 L-4,3 L-13,3 L-18,9 L-20,9 L-18,0 L-20,-9 L-18,-9 L-13,-3 L-4,-3 L-9,-22 L-6,-22 L4,-3 L12,-3 C17,-3 20,-2 20,0Z" transform="rotate(-45)"/></svg>SERVAE</a>
-    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Flujos</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#repaso">Repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
+    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Ruta</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#repaso">Repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
     <div class="right">
       <a class="nav-badge" href="#fuentes" aria-label="Cuervos UTVT"></a>
       <a class="pill pill-white" href="#catalogo">Explorar fichas</a><button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </nav>
-<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Flujos del aeropuerto</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#repaso">Modo repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
+<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Ruta por el aeropuerto</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#repaso">Modo repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
 
 <header class="hero" id="top">
   <canvas id="hero-canvas" aria-label="Escena 3D: un avión sobrevuela una isla con aeropuerto, pista, calles de rodaje, plataforma y torre de control"></canvas>
@@ -619,10 +646,12 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
   <section class="block" id="flujos" style="padding-top:0">
     <div class="wrap">
       <div class="head">
-        <h2 data-reveal>Flujos del<br>aeropuerto</h2>
-        <p class="justify" data-reveal style="--d:.15s">El aeropuerto visto como un solo sistema: por dónde pasan el pasajero, su equipaje, la carga y la aeronave durante una escala. Toca cualquier paso para abrir su ficha.</p>
+        <h2 data-reveal>Ruta por el<br>aeropuerto</h2>
+        <p class="justify" data-reveal style="--d:.15s">Elige quién viaja y dale play: verás en el plano por qué zonas pasa y qué servicio lo atiende en cada parada. Toca cualquier parada para saltar a ella.</p>
       </div>
-      <div class="lanes" id="lanes"></div>
+      <div class="rt-tabs" id="rt-tabs" role="group" aria-label="Elegir ruta"></div>
+      <div class="rt" id="rt"><div class="rt-map" id="rt-map"></div><aside class="rt-panel" id="rt-panel" aria-live="polite"></aside></div>
+      <p class="rt-hint">Plano esquemático con fines didácticos.</p>
     </div>
   </section>
 
@@ -2108,6 +2137,7 @@ $("#count").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if
 document.addEventListener("click",e=>{if(e.target.id==="clr"||e.target.id==="clr2")clearAll()});
 
 /* =================== Mapa interactivo =================== */
+let MAP_BASE="";
 (function(){
   const box=$("#mapa-svg");if(!box)return;
   const Z=(id,x,y,w,h,fill,inner="",lx,ly)=>{const z=zoneById(id);return `<g class="zone" data-z="${id}" tabindex="0" role="button" aria-label="${esc(z.n)}: ${z.f.length} fichas"><rect class="zb" x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${fill}"/>${inner}<rect class="zh" x="${x}" y="${y}" width="${w}" height="${h}" rx="10"/><g class="zl" transform="translate(${lx??x+w/2},${ly??y+h-16})"><rect x="${-((z.s+" · "+z.f.length).length*4.3+12)}" y="-13" width="${(z.s+" · "+z.f.length).length*8.6+24}" height="26" rx="13"/><text y="5" text-anchor="middle">${esc(z.s)} · ${z.f.length}</text></g></g>`};
@@ -2126,6 +2156,7 @@ document.addEventListener("click",e=>{if(e.target.id==="clr"||e.target.id==="clr
   o+=Z("tierra",245,424,490,116,"#565D65",`<rect x="245" y="444" width="490" height="34" fill="#4A5057"/><line x1="245" y1="461" x2="735" y2="461" stroke="#fff" stroke-dasharray="14 10"/>${Array.from({length:16},(_,i)=>`<line x1="${262+i*29}" y1="486" x2="${262+i*29}" y2="526" stroke="#fff" stroke-width="1.5"/>`).join("")}${[0,1,2].map(i=>`<g>${car(["#C4122F","#2B5D8A","#F2A900"][i],22,11)}<animateMotion dur="7s" begin="${-i*2.3}s" repeatCount="indefinite" rotate="auto" path="M235,452 L745,452"/></g>`).join("")}`,490,438);
   o+=Z("sei",750,344,220,72,"#E9E1D5",`<rect x="760" y="352" width="96" height="18" fill="#C4122F"/><text x="808" y="396" text-anchor="middle" class="mt" style="fill:#C4122F">SEI</text><g transform="translate(910,380)">${car("#E01E2B",32,15)}<circle class="lt" style="animation-duration:.5s" cx="6" cy="-4" r="2" fill="#4C7DFF"/></g>`,860,402);
   o+=Z("planta",750,424,220,116,"#9BA7A0",`${[[800,470],[870,470]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="24" fill="#6CA6C6" stroke="#3F5A3E" stroke-width="2"/>`).join("")}<rect x="910" y="450" width="40" height="40" rx="4" fill="#2BA94E"/>`,860,528);
+  MAP_BASE=o;
   box.innerHTML=`<svg viewBox="0 0 1000 560" role="group" aria-label="Mapa del aeropuerto por zonas">${o}</svg>`;
   const panel=$("#mapa-panel");
   function sel(id){
@@ -2439,16 +2470,97 @@ function shareFicha(s){const url=location.origin+location.pathname+"#ficha-"+s.i
   const done=()=>toast("Link de la ficha copiado");
   if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(done,()=>prompt("Copia el link:",url));else prompt("Copia el link:",url)}
 
-const FLOWS=[
- {t:"Pasajero",s:"Salida",n:[141,87,3,29,78,144,44,99,47]},
- {t:"Equipaje",s:"Documentado",n:[108,52,32,93,92,110,127]},
- {t:"Carga",s:"Exportación",n:[128,33,120,82,123,91,80]},
- {t:"Aeronave",s:"Escala",n:[62,70,125,97,95,116,132,90,111,106,129]}];
-(function(){const box=$("#lanes");if(!box)return;const byN=n=>DATA.find(d=>d.numero===n);
-  box.innerHTML=FLOWS.map(f=>{const ns=f.n.map(byN).filter(Boolean);
-    return `<div class="lane" data-reveal><div class="lane-h"><b>${f.t}</b><small>${f.s} · ${ns.length} pasos</small></div><div class="lane-r">${ns.map((s,i)=>`${i?'<span class="arr" aria-hidden="true"></span>':""}<button class="node" data-open="${s.id}" title="Abrir ficha ${pad(s.numero)}"><span class="nn">${pad(s.numero)}</span><span class="nt">${esc(T(s))}</span></button>`).join("")}</div></div>`}).join("");
-  box.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openModal(b.dataset.open)});
-  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.15});box.querySelectorAll("[data-reveal]").forEach(n=>io.observe(n))}else box.querySelectorAll("[data-reveal]").forEach(n=>n.classList.add("in"));
+/* ---------- Ruta por el aeropuerto ---------- */
+const ZR={pista:[30,40,940,90],rodaje:[30,138,940,50],carga:[30,196,200,140],plataforma:[245,196,490,140],hangares:[750,196,220,80],heli:[750,284,105,52],control:[863,284,107,52],combustible:[30,344,200,196],terminal:[245,344,355,72],comercios:[606,344,129,72],tierra:[245,424,490,116],sei:[750,344,220,72],planta:[750,424,220,116]};
+const ICO={
+ pas:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="3"/><path d="M8 10h8l-1 7h-2l-.5 5h-1L11 17H9z"/></svg>',
+ eq:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3h6v3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3zm2 2v1h2V5z"/></svg>',
+ ca:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7zm0 2.3L18.6 8 12 11.6 5.4 8z"/></svg>',
+ av:'<svg viewBox="-22 -24 44 48" fill="currentColor"><path d="'+PLANE+'"/></svg>'};
+const ROUTES=[
+ {k:"pas",t:"Pasajero",c:"#1F6FEB",st:[
+  {n:141,z:"tierra",x:330,y:505,t:"Llega y se estaciona",p:"El viaje empieza del lado tierra: deja el auto en el estacionamiento o baja del taxi frente a la terminal."},
+  {n:87,z:"terminal",x:285,y:388,v:[[330,452],[285,452]],t:"Documenta en quiosco",p:"Si ya tiene su reserva, puede imprimir su pase de abordar en un quiosco de autoservicio y evitar la fila."},
+  {n:3,z:"terminal",x:345,y:388,t:"Pasa al mostrador",p:"Si lleva maleta, la entrega en el mostrador de su aerolínea. Desde aquí la maleta toma otra ruta (mira la ruta del equipaje)."},
+  {n:29,z:"terminal",x:420,y:388,t:"Filtro de seguridad",p:"Aquí está la frontera: al pasar el arco detector y los rayos X, el pasajero cruza del lado tierra al lado aire."},
+  {n:78,z:"terminal",x:490,y:388,t:"Migración",p:"En vuelos internacionales, la autoridad migratoria revisa su pasaporte y visa antes de dejarlo salir del país."},
+  {n:144,z:"comercios",x:665,y:385,t:"Duty Free",p:"Ya en zona restringida, puede comprar productos libres de impuestos mostrando su pase de abordar internacional."},
+  {n:44,z:"terminal",x:575,y:385,t:"Revisa las pantallas",p:"Las pantallas FIDS y el voceo le indican su puerta, la hora de abordaje y cualquier cambio de último momento."},
+  {n:99,z:"terminal",x:560,y:358,t:"Aborda por grupos",p:"En la sala de última espera la aerolínea llama por grupos para que el abordaje sea ordenado y rápido."},
+  {n:47,z:"plataforma",x:560,y:300,v:[[560,330]],t:"Sube al avión",p:"Por el pasillo telescópico llega directo a la puerta de la aeronave, sin pisar la plataforma."}]},
+ {k:"eq",t:"Equipaje",c:"#8A3FFC",st:[
+  {n:108,z:"terminal",x:345,y:388,t:"Se etiqueta",p:"En el mostrador se pesa la maleta y se le pone una etiqueta con código de barras que dice su vuelo y destino."},
+  {n:52,z:"terminal",x:290,y:402,t:"Entra a las bandas",p:"El sistema de bandas (BHS) se la lleva por debajo de la terminal, fuera de la vista del pasajero."},
+  {n:32,z:"terminal",x:262,y:372,t:"Pasa por rayos X",p:"Equipos automáticos la revisan; si algo genera alarma, personal de seguridad la inspecciona a mano."},
+  {n:93,z:"plataforma",x:268,y:318,t:"Se clasifica",p:"Un lector identifica la etiqueta y la manda al carrito del vuelo correcto, ya del lado aire."},
+  {n:92,z:"plataforma",x:320,y:292,t:"Sube a la bodega",p:"El personal de rampa la lleva junto al avión y la acomoda en la bodega, suelta o dentro de un contenedor."},
+  {n:110,z:"terminal",x:440,y:398,v:[[320,330],[440,330]],t:"Llega a la banda",p:"Ya en el aeropuerto de destino, se descarga y se coloca en la banda de reclamo de llegadas."},
+  {n:127,z:"terminal",x:520,y:398,t:"Si se pierde, se rastrea",p:"Si no aparece, el pasajero levanta un reporte y la aerolínea la rastrea con el código de su etiqueta."}]},
+ {k:"ca",t:"Carga",c:"#E07A10",st:[
+  {n:128,z:"carga",x:70,y:232,t:"Se recibe la mercancía",p:"En la terminal de carga se recibe el envío con su guía aérea (AWB) y se registra."},
+  {n:33,z:"carga",x:130,y:232,t:"Se inspecciona",p:"La carga y el correo pasan por rayos X o detección de explosivos antes de aceptarse para el vuelo."},
+  {n:120,z:"carga",x:190,y:232,t:"Mercancías peligrosas",p:"Si el envío es peligroso (baterías, químicos), se revisa su clasificación, embalaje y etiquetas especiales."},
+  {n:82,z:"carga",x:200,y:300,t:"Se arma el pallet",p:"Los paquetes se agrupan sobre pallets o contenedores y se aseguran con redes."},
+  {n:123,z:"carga",x:195,y:326,t:"Se pesa",p:"Cada pallet se pesa: ese dato sirve para calcular el balance del avión."},
+  {n:91,z:"plataforma",x:420,y:300,v:[[238,326],[238,300]],t:"Se carga en el avión",p:"Con cargadores elevadores, los contenedores ULD entran a la bodega y se traban en su posición."},
+  {n:80,z:"carga",x:62,y:300,v:[[420,330],[238,330],[238,280],[62,280]],t:"Recinto fiscal en destino",p:"Al llegar, la carga internacional espera en un recinto fiscalizado hasta que la aduana la libera."}]},
+ {k:"av",t:"Avión",c:"#D7263D",st:[
+  {n:75,z:"pista",x:120,y:85,t:"Aterriza",p:"Con autorización de la torre toca tierra en la pista y frena para liberarla lo antes posible."},
+  {n:62,z:"rodaje",x:800,y:163,v:[[800,85]],t:"Rueda a la plataforma",p:"Sale de la pista por una calle de rodaje, con indicaciones de la torre y del servicio de dirección en plataforma."},
+  {n:70,z:"plataforma",x:680,y:212,v:[[680,163]],t:"Se estaciona guiado",p:"El sistema de guía visual (VDGS) le indica al piloto cómo alinearse y dónde frenar exactamente."},
+  {n:125,z:"plataforma",x:650,y:312,t:"Calzos y conos",p:"Apenas se apagan los motores, el personal de rampa pone calzos en las ruedas y conos alrededor."},
+  {n:97,z:"plataforma",x:712,y:312,t:"Energía y aire",p:"Se conecta la planta de energía (GPU) y el aire acondicionado para apagar la APU y ahorrar combustible."},
+  {n:116,z:"plataforma",x:714,y:250,t:"Limpieza de cabina",p:"Mientras bajan los pasajeros, el equipo de limpieza deja lista la cabina para el siguiente vuelo."},
+  {n:90,z:"plataforma",x:648,y:250,t:"Carga de combustible",p:"El combustible llega desde la planta por hidrante o autotanque; con el avión conectado a tierra se carga lo calculado."},
+  {n:111,z:"plataforma",x:620,y:282,t:"Catering",p:"Un camión elevador sube los carros con alimentos y bebidas a la cocina del avión."},
+  {n:106,z:"control",x:916,y:304,v:[[620,330],[740,330],[740,304]],t:"Peso y balance",p:"En operaciones se calcula el peso y su distribución con los datos de pasajeros, equipaje y carga."},
+  {n:129,z:"rodaje",x:900,y:163,v:[[916,190]],t:"Pushback y rodaje",p:"Un tractor empuja al avión hacia atrás desde su posición; después rueda por la calle de rodaje."},
+  {n:75,z:"pista",x:330,y:85,v:[[960,163],[960,85]],t:"Despega",p:"Con autorización de la torre, acelera en la pista y despega hacia su destino."}]}];
+(function(){const map=$("#rt-map"),panel=$("#rt-panel"),tabs=$("#rt-tabs");if(!map||!MAP_BASE)return;
+  let R=ROUTES[0],i=0,playing=false,timer=null,anim=null,seen=false,cur={x:0,y:0};
+  const byN=n=>DATA.find(d=>d.numero===n);
+  tabs.innerHTML=ROUTES.map((r,k)=>`<button data-r="${k}" style="--c:${r.c}" aria-pressed="${k===0}"><i style="color:#fff">${ICO[r.k]}</i>${r.t}</button>`).join("");
+  map.innerHTML=`<svg viewBox="0 0 1000 560" role="img" aria-label="Plano del aeropuerto con la ruta seleccionada"><defs><mask id="rtm"><rect width="1000" height="560" fill="#fff"/><rect id="rt-hole" rx="12" fill="#000"/></mask></defs>${MAP_BASE}<rect width="1000" height="560" fill="#06120b" opacity=".5" mask="url(#rtm)"/><rect id="rt-zone" rx="12" fill="none" stroke="#fff" stroke-width="4"/><g id="rt-ztag" class="ztag"><rect height="28" rx="14"/><text y="19" text-anchor="middle"></text></g><g id="rt-path"></g><g id="rt-stops"></g><g id="rt-mk"></g></svg>`;
+  const $m=id=>map.querySelector(id);
+  let PTS=[],IDX=[],CUM=[];
+  function build(){PTS=[];IDX=[];R.st.forEach((s,k)=>{if(k)(s.v||[]).forEach(q=>PTS.push(q));IDX.push(PTS.length);PTS.push([s.x,s.y])});CUM=[0];for(let j=1;j<PTS.length;j++)CUM.push(CUM[j-1]+Math.hypot(PTS[j][0]-PTS[j-1][0],PTS[j][1]-PTS[j-1][1]))}
+  const lens=()=>IDX.map(j=>CUM[j]);
+  function draw(){build();const pts=PTS.map(q=>q[0]+","+q[1]).join(" ");
+    $m("#rt-path").innerHTML=`<polyline points="${pts}" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/><polyline points="${pts}" fill="none" stroke="${R.c}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 9" opacity=".75"/><polyline id="rt-done" points="${pts}" fill="none" stroke="${R.c}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+    $m("#rt-stops").innerHTML=R.st.map((s,k)=>`<g class="stopc" data-k="${k}" tabindex="0" role="button" aria-label="Parada ${k+1}: ${esc(s.t)}"><circle class="ring" cx="${s.x}" cy="${s.y}" r="11" fill="#fff" stroke="${R.c}" stroke-width="3"/><text x="${s.x}" y="${s.y+4}" text-anchor="middle" fill="${R.c}">${k+1}</text></g>`).join("");
+    $m("#rt-mk").innerHTML=`<circle class="pulse" r="16" fill="${R.c}"/><circle r="17" fill="${R.c}" stroke="#fff" stroke-width="3"/><g color="#fff" transform="translate(-10,-10)"><svg width="20" height="20" viewBox="${R.k==="av"?"-22 -24 44 48":"0 0 24 24"}">${ICO[R.k].replace(/^<svg[^>]*>|<\/svg>$/g,"")}</svg></g>`;
+    const tot=lens().at(-1)||1;$m("#rt-done").style.strokeDasharray=`0 ${tot+5}`;$m("#rt-done").dataset.tot=tot}
+  function place(x,y){cur={x,y};$m("#rt-mk").setAttribute("transform",`translate(${x},${y})`)}
+  function zone(z){const r=ZR[z];const hole=$m("#rt-hole"),zr=$m("#rt-zone");[hole,zr].forEach(e=>{e.setAttribute("x",r[0]);e.setAttribute("y",r[1]);e.setAttribute("width",r[2]);e.setAttribute("height",r[3])});
+    const zn=(ZONES.find(q=>q.id===z)||{}).n||z;const tg=$m("#rt-ztag"),tw=zn.length*8.2+30;tg.querySelector("text").textContent=zn;tg.querySelector("text").setAttribute("x",tw/2);tg.querySelector("rect").setAttribute("width",tw);
+    let tx=Math.min(Math.max(r[0]+8,6),1000-tw-6),ty=r[1]-34;if(ty<4)ty=r[1]+r[3]+6;tg.setAttribute("transform",`translate(${tx},${ty})`)}
+  function progress(k){const d=lens(),tot=+$m("#rt-done").dataset.tot;$m("#rt-done").style.strokeDasharray=`${d[k]} ${tot+5}`;
+    map.querySelectorAll(".stopc").forEach((g,j)=>{const c=g.querySelector("circle"),t=g.querySelector("text");const on=j<=k;c.setAttribute("fill",on?R.c:"#fff");t.setAttribute("fill",on?"#fff":R.c);c.setAttribute("r",j===k?14:11)})}
+  function move(k,instant,from){cancelAnimationFrame(anim);const s=R.st[k];
+    if(instant||RM){place(s.x,s.y);return}
+    const seg=(from===k-1)?PTS.slice(IDX[k-1],IDX[k]+1):[[cur.x,cur.y],[s.x,s.y]];
+    const c=[0];for(let j=1;j<seg.length;j++)c.push(c[j-1]+Math.hypot(seg[j][0]-seg[j-1][0],seg[j][1]-seg[j-1][1]));const L=c.at(-1)||1;
+    const t0=performance.now(),D=Math.min(1600,320+L*2);
+    const step=t=>{let q=Math.min(1,(t-t0)/D);q=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;const d=q*L;let j=1;while(j<c.length-1&&c[j]<d)j++;const f=(d-c[j-1])/((c[j]-c[j-1])||1);place(seg[j-1][0]+(seg[j][0]-seg[j-1][0])*f,seg[j-1][1]+(seg[j][1]-seg[j-1][1])*f);if(q<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)}
+  function scrollMap(s){if(map.scrollWidth>map.clientWidth){const sc=map.scrollWidth/1000;map.scrollTo({left:s.x*sc-map.clientWidth/2,behavior:RM?"auto":"smooth"})}}
+  function panelHTML(k){const s=R.st[k],f=byN(s.n),last=k===R.st.length-1;const who=f?f.responsable.quienLoPresta:"";
+    return `<div class="rt-fade" style="display:flex;flex-direction:column;gap:12px"><span class="rt-k">Parada ${k+1} de ${R.st.length} · ${esc((ZONES.find(q=>q.id===s.z)||{}).n||"")}</span><h3>${esc(s.t)}</h3><p class="tx">${esc(s.p)}</p>${f?`<div>${chip(f.ubicacion.lado)}</div><div class="rt-who"><b>¿Quién lo presta?</b>${esc(who.length>150?who.slice(0,147)+"…":who)}</div><button class="rt-open" data-open="${f.id}">Abrir ficha ${pad(f.numero)}: ${esc(T(f))} →</button>`:""}</div>
+    <div class="rt-ctrl"><button data-c="prev" aria-label="Parada anterior" ${k?"":"disabled"}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button class="play" data-c="play" aria-label="${playing?"Pausar":last?"Repetir ruta":"Reproducir ruta"}">${playing?'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>':last?'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>':'<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>'}</button><button data-c="next" aria-label="Parada siguiente" ${last?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="rt-dots">${R.st.map((_,j)=>`<button data-j="${j}" class="${j===k?"on":j<k?"done":""}" aria-label="Ir a parada ${j+1}"></button>`).join("")}</div></div>`}
+  function go(k,opt={}){clearTimeout(timer);const prev=i;i=k;const s=R.st[k];zone(s.z);progress(k);move(k,opt.instant,prev);scrollMap(s);
+    panel.style.setProperty("--c",R.c);panel.innerHTML=panelHTML(k);
+    if(playing){if(k<R.st.length-1)timer=setTimeout(()=>go(i+1),5200);else{playing=false;panel.innerHTML=panelHTML(k)}}}
+  function setRoute(k){R=ROUTES[k];tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.r===k));draw();const s=R.st[0];place(s.x,s.y);go(0,{instant:true})}
+  tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;playing=seen;setRoute(+b.dataset.r)});
+  panel.addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){playing=false;clearTimeout(timer);go(i,{instant:true});openModal(o.dataset.open);return}
+    const d=e.target.closest("[data-j]");if(d){playing=false;go(+d.dataset.j);return}
+    const c=e.target.closest("[data-c]");if(!c||c.disabled)return;const a=c.dataset.c;
+    if(a==="play"){if(playing){playing=false;go(i,{instant:true})}else{playing=true;if(i>=R.st.length-1){const s=R.st[0];place(s.x,s.y);go(0,{instant:true})}else go(i+1)}}
+    else{playing=false;go(a==="next"?i+1:i-1)}});
+  map.addEventListener("click",e=>{const g=e.target.closest(".stopc");if(g){playing=false;go(+g.dataset.k)}});
+  map.addEventListener("keydown",e=>{const g=e.target.closest(".stopc");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();playing=false;go(+g.dataset.k)}});
+  setRoute(0);
+  if("IntersectionObserver" in window&&!RM){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!seen){seen=true;playing=true;go(0);io.disconnect()}},{threshold:.45});io.observe(map)}
 })();
 
 (function(){const box=$("#rp-box"),cats=$("#rp-cats"),modes=$("#rp-modes");if(!box)return;
