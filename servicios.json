@@ -8,7 +8,7 @@
     "subcategoria": "Servicios a la navegación/ navegación aérea",
     "descripcion": {
       "queEs": "Conserva, clasifica y protege registros de operaciones aéreas para consulta, auditoría y trazabilidad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite reconstruir lo que pasó en cada vuelo para auditorías, investigaciones de incidentes y mejora de la operación.",
       "general": ""
     },
     "ubicacion": {
@@ -37,7 +37,15 @@
     ],
     "momentoOperativo": "Se realiza antes, durante y después del vuelo o de forma continua. La duración depende del ciclo de planificación, autorización, actualización o seguimiento; algunas son permanentes.",
     "ilus": 68,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Captura de registros del vuelo",
+      "Clasificación por fecha y vuelo",
+      "Resguardo físico o digital",
+      "Respaldo y control de acceso",
+      "Consulta y auditoría"
+    ],
+    "diagrama": "diagramas/almacenamiento-de-registros-operacionales-de-vuelo.webp"
   },
   {
     "id": "apoyo-terrestre-para-aeronaves-de-desvio-de-emergencia",
@@ -48,7 +56,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Servicio que proporciona asistencia en tierra a las aeronaves que, debido a una emergencia, deben aterrizar en un aeropuerto diferente al de su destino original. Su finalidad es facilitar el estacionamiento seguro de la aeronave, atender las necesidades de pasajeros y tripulación y coordinar los recursos necesarios para continuar, retrasar o cancelar la operación.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da a una aeronave desviada o en emergencia lo necesario en tierra para atender a pasajeros y reanudar la operación con seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -79,7 +87,15 @@
     ],
     "momentoOperativo": "Se activa cuando una aeronave debe desviarse por condiciones meteorológicas, fallas técnicas, emergencias médicas u otras situaciones extraordinarias. Primero se recibe el aviso de desvío, posteriormente se coordina una posición de estacionamiento y se prepara al personal y los equipos necesarios. Al aterrizar, se proporciona asistencia a pasajeros y tripulación y se atienden las necesidades operativas de la aeronave. Su duración depende de las características de la emergencia.",
     "ilus": 80,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Aviso de desvío o emergencia",
+      "Asignación de posición",
+      "Despliegue de equipos de apoyo",
+      "Atención a pasajeros y aeronave",
+      "Coordinación de la salida"
+    ],
+    "diagrama": "diagramas/apoyo-terrestre-para-aeronaves-de-desvio-de-emergencia.webp"
   },
   {
     "id": "asignacion-de-mostradores-de-documentos",
@@ -90,7 +106,7 @@
     "subcategoria": "Servicios en terminal",
     "descripcion": {
       "queEs": "Consiste en distribuir y asignar los mostradores del edificio terminal a las diferentes aerolíneas para realizar la documentación de pasajeros, revisión de documentos de viaje, registro de equipaje y emisión de pases de abordar.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ordena el uso de los mostradores para que cada aerolínea documente a sus pasajeros sin saturar la terminal.",
       "general": ""
     },
     "ubicacion": {
@@ -120,7 +136,15 @@
     ],
     "momentoOperativo": "Se consulta la programación de vuelos, se verifica la disponibilidad de mostradores y se asignan los espacios de acuerdo con los horarios y necesidades de cada aerolínea. Posteriormente, se informa la asignación y se supervisa el uso de las instalaciones.",
     "ilus": 30,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Recepción de horarios de vuelos",
+      "Cálculo de mostradores necesarios",
+      "Asignación por aerolínea",
+      "Publicación en pantallas",
+      "Ajuste por cambios de itinerario"
+    ],
+    "diagrama": "diagramas/asignacion-de-mostradores-de-documentos.webp"
   },
   {
     "id": "asignacion-de-posiciones-de-contacto",
@@ -131,7 +155,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Es el proceso mediante el cual el aeropuerto asigna a las aeronaves posiciones de estacionamiento que cuentan con acceso directo al edificio terminal mediante pasillos telescópicos o aeropuentes. Facilita el embarque y desembarque de pasajeros y reduce los traslados por plataforma.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Aprovecha las posiciones con pasillo telescópico para que más pasajeros embarquen directo desde la terminal.",
       "general": ""
     },
     "ubicacion": {
@@ -159,7 +183,15 @@
     ],
     "momentoOperativo": "Se consulta la programación de vuelos, se verifica la disponibilidad de posiciones y se revisan las dimensiones de la aeronave. Se asigna una posición compatible, se comunica a las áreas involucradas y se supervisa el estacionamiento y uso del aeropuente.",
     "ilus": 9,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Revisión del programa de vuelos",
+      "Compatibilidad aeronave–posición",
+      "Asignación de la posición",
+      "Aviso a torre y handling",
+      "Reasignación ante demoras"
+    ],
+    "diagrama": "diagramas/asignacion-de-posiciones-de-contacto.webp"
   },
   {
     "id": "atencion-medica-de-emergencia",
@@ -170,7 +202,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Consiste en proporcionar atención médica inmediata a pasajeros, trabajadores, tripulantes y visitantes que presenten enfermedades, lesiones o situaciones que pongan en riesgo su salud dentro de las instalaciones aeroportuarias. Su finalidad es estabilizar al paciente y coordinar su traslado a un hospital cuando sea necesario.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Atiende de inmediato cualquier urgencia médica dentro del aeropuerto y estabiliza al paciente antes de trasladarlo.",
       "general": ""
     },
     "ubicacion": {
@@ -201,7 +233,15 @@
     ],
     "momentoOperativo": "Se recibe el reporte de emergencia, se identifica la ubicación del paciente y se moviliza al personal médico. Se realiza una valoración inicial, se proporcionan primeros auxilios y estabilización y, si es necesario, se coordina el traslado a una unidad hospitalaria.",
     "ilus": 103,
-    "zona": "sei"
+    "zona": "sei",
+    "secuencia": [
+      "Reporte de la emergencia",
+      "Llegada del equipo médico",
+      "Evaluación del paciente",
+      "Primeros auxilios y estabilización",
+      "Traslado a hospital si se requiere"
+    ],
+    "diagrama": "diagramas/atencion-medica-de-emergencia.webp"
   },
   {
     "id": "auditoria-y-control-de-sellos",
@@ -212,7 +252,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Consiste en verificar, registrar y supervisar la colocación, integridad y utilización de sellos de seguridad en equipajes, contenedores, mercancías, almacenes y áreas restringidas del aeropuerto. Su finalidad es prevenir manipulaciones no autorizadas y mantener la seguridad y trazabilidad de los bienes.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Garantiza que carga, equipos y accesos sellados no se abran sin autorización, conservando la cadena de custodia.",
       "general": ""
     },
     "ubicacion": {
@@ -242,7 +282,15 @@
     ],
     "momentoOperativo": "Se reciben y registran los sellos de seguridad, se asigna un número de identificación y se verifica su colocación. Posteriormente, se inspecciona su integridad, se registran los movimientos y se realizan auditorías periódicas. Si se detectan irregularidades, se genera un reporte.",
     "ilus": 88,
-    "zona": "carga"
+    "zona": "carga",
+    "secuencia": [
+      "Asignación de sellos numerados",
+      "Colocación y registro",
+      "Verificación de integridad",
+      "Reporte de anomalías",
+      "Auditoría de bitácoras"
+    ],
+    "diagrama": "diagramas/auditoria-y-control-de-sellos.webp"
   },
   {
     "id": "barrido-y-limpieza-de-areas",
@@ -253,7 +301,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Consiste en realizar actividades de limpieza, barrido y retiro de residuos en las diferentes instalaciones y superficies del aeropuerto para mantener condiciones adecuadas de higiene y seguridad. En las áreas operacionales también permite retirar objetos extraños (FOD) que puedan ocasionar daños a las aeronaves o equipos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene limpias las áreas del aeropuerto, evita objetos sueltos y da una buena imagen a pasajeros y usuarios.",
       "general": ""
     },
     "ubicacion": {
@@ -284,7 +332,15 @@
     ],
     "momentoOperativo": "Se establece un programa de limpieza por áreas y horarios, se inspeccionan las superficies para identificar residuos y objetos extraños y se realiza el barrido correspondiente. Finalmente, se retiran los desechos y se verifica que las áreas estén limpias y libres de objetos peligrosos.",
     "ilus": 107,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Programación de rutas de limpieza",
+      "Barrido y recolección",
+      "Retiro de residuos",
+      "Inspección del área",
+      "Registro del servicio"
+    ],
+    "diagrama": "diagramas/barrido-y-limpieza-de-areas.webp"
   },
   {
     "id": "calibracion-de-radioayudas",
@@ -295,7 +351,7 @@
     "subcategoria": "Servicios a la navegación/ navegación aérea",
     "descripcion": {
       "queEs": "Es el proceso de inspección, comprobación y ajuste de los sistemas electrónicos que proporcionan información de navegación a las aeronaves. Su finalidad es verificar que las señales transmitidas sean precisas y confiables para garantizar operaciones de navegación, aproximación y aterrizaje seguros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que las radioayudas den a los pilotos información de guía exacta y confiable para aproximar y aterrizar.",
       "general": ""
     },
     "ubicacion": {
@@ -324,7 +380,15 @@
     ],
     "momentoOperativo": "Se programa la inspección de los sistemas, se realizan pruebas terrestres de funcionamiento y se comprueba la transmisión de señales. Posteriormente, se realizan vuelos de inspección para verificar su precisión. Si se detectan desviaciones, se efectúan ajustes y mantenimiento y se documentan los resultados",
     "ilus": 12,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Programación de la calibración",
+      "Vuelo de inspección o medición en tierra",
+      "Análisis de señales",
+      "Ajuste de los equipos",
+      "Certificación y registro"
+    ],
+    "diagrama": "diagramas/calibracion-de-radioayudas.webp"
   },
   {
     "id": "control-de-accesos-a-zonas-de-carga-y-almacenes",
@@ -335,7 +399,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Autoriza y registra el ingreso de personas y vehículos a instalaciones de carga y almacenamiento.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Evita el ingreso de personas o vehículos no autorizados a la carga, protegiendo mercancías y la seguridad de los vuelos.",
       "general": ""
     },
     "ubicacion": {
@@ -362,7 +426,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 29,
-    "zona": "carga"
+    "zona": "carga",
+    "secuencia": [
+      "Solicitud de acceso",
+      "Verificación de credencial y permiso",
+      "Revisión de persona y vehículo",
+      "Registro del ingreso",
+      "Control de la salida"
+    ],
+    "diagrama": "diagramas/control-de-accesos-a-zonas-de-carga-y-almacenes.webp"
   },
   {
     "id": "control-de-accesos-a-zonas-restringidas-zrs",
@@ -373,7 +445,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Controla credenciales, autorizaciones e ingresos a zonas de seguridad restringida.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Protege las zonas de seguridad restringida para que solo entre personal acreditado y revisado.",
       "general": ""
     },
     "ubicacion": {
@@ -400,7 +472,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 116,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Presentación de credencial",
+      "Validación en el sistema",
+      "Inspección de seguridad",
+      "Autorización de ingreso",
+      "Registro y monitoreo"
+    ],
+    "diagrama": "diagramas/control-de-accesos-a-zonas-restringidas-zrs.webp"
   },
   {
     "id": "control-de-peligro-aviario",
@@ -411,7 +491,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Detecta y mitiga la presencia de aves y fauna que representan riesgos para las aeronaves.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Reduce el riesgo de choques con aves y fauna, que pueden dañar motores y estructuras de las aeronaves.",
       "general": ""
     },
     "ubicacion": {
@@ -438,7 +518,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 105,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Observación y monitoreo de fauna",
+      "Identificación del riesgo",
+      "Aplicación de medidas de dispersión",
+      "Reporte a la torre",
+      "Registro y análisis de incidentes"
+    ],
+    "diagrama": "diagramas/control-de-peligro-aviario.webp"
   },
   {
     "id": "control-de-obstaculos-en-las-superficies-limitadoras",
@@ -449,7 +537,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Identifica y supervisa obstáculos que puedan penetrar las superficies de protección del aeródromo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene libre el espacio aéreo cercano al aeródromo para que las aeronaves operen sin riesgo de colisión con obstáculos.",
       "general": ""
     },
     "ubicacion": {
@@ -476,7 +564,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 19,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Levantamiento de obstáculos",
+      "Comparación con superficies limitadoras",
+      "Marcado o iluminación",
+      "Notificación a la autoridad",
+      "Seguimiento periódico"
+    ],
+    "diagrama": "diagramas/control-de-obstaculos-en-las-superficies-limitadoras.webp"
   },
   {
     "id": "control-y-remocion-de-fod",
@@ -487,7 +583,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Inspecciona y retira objetos extraños en plataforma y áreas de movimiento para prevenir daños.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Previene que objetos sueltos en el área de movimiento dañen motores, llantas o fuselajes.",
       "general": ""
     },
     "ubicacion": {
@@ -514,7 +610,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 20,
-    "zona": "rodaje"
+    "zona": "rodaje",
+    "secuencia": [
+      "Inspección programada",
+      "Detección de FOD",
+      "Retiro del objeto",
+      "Reporte y clasificación",
+      "Análisis de causas"
+    ],
+    "diagrama": "diagramas/control-y-remocion-de-fod.webp"
   },
   {
     "id": "control-y-resguardo-de-armamento-transportado",
@@ -525,7 +629,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Verifica, custodia y documenta el traslado autorizado de armas conforme a protocolos de seguridad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite transportar armas autorizadas sin que lleguen a la cabina ni a manos no autorizadas.",
       "general": ""
     },
     "ubicacion": {
@@ -552,7 +656,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 118,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Declaración del arma",
+      "Verificación de permisos",
+      "Aseguramiento y embalaje",
+      "Custodia hasta la bodega",
+      "Entrega en destino"
+    ],
+    "diagrama": "diagramas/control-y-resguardo-de-armamento-transportado.webp"
   },
   {
     "id": "control-y-supervision-en-zona-aeronautica",
@@ -563,7 +675,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Supervisa trabajos y actividades en zona aeronáutica para prevenir riesgos e interferencias operativas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Evita que obras y actividades en la zona aeronáutica interfieran con aeronaves o pongan en riesgo la operación.",
       "general": ""
     },
     "ubicacion": {
@@ -590,7 +702,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 101,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Autorización del trabajo",
+      "Delimitación del área",
+      "Supervisión en sitio",
+      "Coordinación con la torre",
+      "Cierre y liberación"
+    ],
+    "diagrama": "diagramas/control-y-supervision-en-zona-aeronautica.webp"
   },
   {
     "id": "coordinacion-de-slots-de-mantenimiento",
@@ -601,7 +721,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Programa ventanas de mantenimiento y uso de recursos para minimizar conflictos con la operación.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite dar mantenimiento sin afectar vuelos, al acomodar los trabajos en horarios de baja operación.",
       "general": ""
     },
     "ubicacion": {
@@ -628,7 +748,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 126,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Solicitud de mantenimiento",
+      "Análisis de la operación",
+      "Asignación de la ventana",
+      "Aviso a usuarios",
+      "Ejecución y cierre"
+    ],
+    "diagrama": "diagramas/coordinacion-de-slots-de-mantenimiento.webp"
   },
   {
     "id": "estacionamiento-de-aeronaves-en-plataformas-y-estancias-prolongadas",
@@ -639,7 +767,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Es dar al avión un lugar en la plataforma (la explanada donde se estacionan los aviones) para estar detenido. Puede ser por poco tiempo, para embarque y desembarque, o por más tiempo (estancia prolongada), por ejemplo una pernocta o un mantenimiento. Sirve para que el avión esté seguro y no estorbe otras operaciones.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da a la aeronave un lugar seguro para esperar entre vuelos, pernoctar o quedarse por periodos largos.",
       "general": ""
     },
     "ubicacion": {
@@ -664,7 +792,15 @@
     ],
     "momentoOperativo": "Se asigna antes de que llegue el avión. La estancia corta dura lo que el turnaround (el tiempo entre un vuelo y el siguiente). La prolongada puede durar horas o días, según lo acordado con el aeropuerto.",
     "ilus": 7,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Solicitud de estacionamiento",
+      "Asignación de posición",
+      "Guiado de la aeronave",
+      "Aseguramiento con calzos",
+      "Control de la estancia"
+    ],
+    "diagrama": "diagramas/estacionamiento-de-aeronaves-en-plataformas-y-estancias-prolongadas.webp"
   },
   {
     "id": "deteccion-de-trazas-explosivas-etd",
@@ -675,7 +811,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "ETD es la detección de trazas de explosivos. Se pasa un papel por una superficie (manos, equipaje) y un equipo analiza si hay rastros de explosivos. Se usa como revisión adicional.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Detecta restos microscópicos de explosivos en personas y equipaje sin necesidad de abrir todo.",
       "general": ""
     },
     "ubicacion": {
@@ -699,7 +835,15 @@
     ],
     "momentoOperativo": "Durante la inspección de seguridad. Cada análisis tarda segundos a minutos.",
     "ilus": 117,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Selección del pasajero o bulto",
+      "Toma de muestra",
+      "Análisis en el equipo ETD",
+      "Interpretación del resultado",
+      "Revisión adicional si hay alarma"
+    ],
+    "diagrama": "diagramas/deteccion-de-trazas-explosivas-etd.webp"
   },
   {
     "id": "disposicion-ecologica-de-residuos-organicos-de-aviacion",
@@ -710,7 +854,7 @@
     "subcategoria": "Gestión ambiental",
     "descripcion": {
       "queEs": "Es la eliminación controlada de residuos orgánicos que vienen de aeronaves, como restos de comida (catering) de vuelos. Sirve para evitar riesgos sanitarios y ambientales.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Elimina los residuos orgánicos de los vuelos sin contaminar ni introducir plagas o enfermedades.",
       "general": ""
     },
     "ubicacion": {
@@ -735,7 +879,15 @@
     ],
     "momentoOperativo": "Cada vez que se retiran residuos de aeronaves. El ciclo depende de la capacidad del equipo.",
     "ilus": 113,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Recolección en la aeronave",
+      "Separación y contención",
+      "Traslado controlado",
+      "Tratamiento o incineración",
+      "Registro de disposición"
+    ],
+    "diagrama": "diagramas/disposicion-ecologica-de-residuos-organicos-de-aviacion.webp"
   },
   {
     "id": "enlaces-de-comunicacion-aire-tierra",
@@ -746,7 +898,7 @@
     "subcategoria": "Navegación aérea",
     "descripcion": {
       "queEs": "Es la coordinación por radio con los aviones y vehículos que se mueven en la plataforma. Sirve para ordenar quién se mueve, cuándo y por dónde, y evitar choques.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene coordinados por radio a aeronaves y vehículos en plataforma para evitar conflictos de movimiento.",
       "general": ""
     },
     "ubicacion": {
@@ -771,7 +923,15 @@
     ],
     "momentoOperativo": "Continuo mientras haya movimientos en plataforma. Cada coordinación dura segundos o minutos",
     "ilus": 8,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Establecer contacto por radio",
+      "Emisión de instrucciones",
+      "Confirmación (colación)",
+      "Seguimiento del movimiento",
+      "Cierre de la comunicación"
+    ],
+    "diagrama": "diagramas/enlaces-de-comunicacion-aire-tierra.webp"
   },
   {
     "id": "evaluacion-de-vulnerabilidad-en-areas-publicas",
@@ -782,7 +942,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Es un análisis de los puntos débiles de seguridad en las áreas públicas (a las que puede entrar cualquiera): accesos, estacionamientos y terminal. Sirve para detectar riesgos y proponer medidas antes de que ocurra algo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Identifica los puntos débiles de las áreas públicas para prevenir actos que pongan en riesgo a las personas.",
       "general": ""
     },
     "ubicacion": {
@@ -806,7 +966,15 @@
     ],
     "momentoOperativo": "Periódico, y después de incidentes o cambios. Una evaluación puede tomar días.",
     "ilus": 120,
-    "zona": "tierra"
+    "zona": "tierra",
+    "secuencia": [
+      "Recorrido de las áreas públicas",
+      "Identificación de vulnerabilidades",
+      "Evaluación del riesgo",
+      "Propuesta de medidas",
+      "Seguimiento de mejoras"
+    ],
+    "diagrama": "diagramas/evaluacion-de-vulnerabilidad-en-areas-publicas.webp"
   },
   {
     "id": "gestion-de-objetos-olvidados-en-terminales-y-aeronaves",
@@ -817,7 +985,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Es la recepción, el registro, el resguardo y la entrega de objetos que los pasajeros olvidan en la terminal o en los aviones. Sirve para devolverlos a su dueño con orden y control.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ayuda a que los pasajeros recuperen sus pertenencias olvidadas de forma ordenada y segura.",
       "general": ""
     },
     "ubicacion": {
@@ -841,7 +1009,15 @@
     ],
     "momentoOperativo": "Se recibe durante la operación. El tiempo de resguardo lo fija cada aeropuerto.",
     "ilus": 87,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Recepción del objeto",
+      "Registro e inventario",
+      "Resguardo en bodega",
+      "Identificación del dueño",
+      "Entrega o disposición final"
+    ],
+    "diagrama": "diagramas/gestion-de-objetos-olvidados-en-terminales-y-aeronaves.webp"
   },
   {
     "id": "gestion-de-planes-de-vuelo-con-control-de-trafico-aereo",
@@ -852,7 +1028,7 @@
     "subcategoria": "Navegación aérea",
     "descripcion": {
       "queEs": "El plan de vuelo es el documento con los datos del vuelo: origen, destino, ruta, hora y aeronave. Se presenta al control de tránsito aéreo, que lo revisa y lo usa para coordinar el vuelo con los demás aviones. Sirve para que el vuelo sea ordenado y para localizar el avión si hay una emergencia.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite que el control de tránsito aéreo conozca y autorice cada vuelo antes de que salga.",
       "general": ""
     },
     "ubicacion": {
@@ -876,7 +1052,15 @@
     ],
     "momentoOperativo": "Antes de la salida, con la anticipación que fijan las reglas de tránsito aéreo. Se puede ajustar durante el vuelo.",
     "ilus": 68,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Elaboración del plan de vuelo",
+      "Presentación a la oficina ARO",
+      "Validación de datos",
+      "Transmisión a los centros ATC",
+      "Activación y cierre"
+    ],
+    "diagrama": "diagramas/gestion-de-planes-de-vuelo-con-control-de-trafico-aereo.webp"
   },
   {
     "id": "gestion-del-suministro-electrico",
@@ -887,7 +1071,7 @@
     "subcategoria": "Coordinación y servicios en edificio terminal",
     "descripcion": {
       "queEs": "Mantiene que el edificio terminal tenga luz y aire acondicionado todo el tiempo, para que pasajeros y personal estén seguros y cómodos y los sistemas funcionen.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene la terminal con energía y climatización continuas para pasajeros, personal y sistemas.",
       "general": ""
     },
     "ubicacion": {
@@ -911,7 +1095,15 @@
     ],
     "momentoOperativo": "Continuo, 24 horas, con mantenimiento programado.",
     "ilus": 133,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Monitoreo de la red eléctrica",
+      "Distribución de la carga",
+      "Mantenimiento preventivo",
+      "Atención de fallas",
+      "Respaldo con plantas de emergencia"
+    ],
+    "diagrama": "diagramas/gestion-del-suministro-electrico.webp"
   },
   {
     "id": "gestion-y-asignacion-de-slots-de-llegada-y-salida",
@@ -922,7 +1114,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Coordina franjas horarias de llegada y salida de acuerdo con capacidad y restricciones operativas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Evita la saturación del aeropuerto repartiendo los horarios de llegadas y salidas según su capacidad.",
       "general": ""
     },
     "ubicacion": {
@@ -943,7 +1135,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 17,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Declaración de capacidad",
+      "Solicitud de slots",
+      "Asignación de franjas",
+      "Confirmación a aerolíneas",
+      "Monitoreo del cumplimiento"
+    ],
+    "diagrama": "diagramas/gestion-y-asignacion-de-slots-de-llegada-y-salida.webp"
   },
   {
     "id": "iluminacion-de-plataforma",
@@ -954,7 +1154,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Opera y mantiene la iluminación de posiciones y zonas de trabajo en plataforma.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite trabajar con seguridad en plataforma durante la noche o con poca visibilidad.",
       "general": ""
     },
     "ubicacion": {
@@ -981,7 +1181,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 15,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Encendido programado",
+      "Verificación de luminarias",
+      "Reporte de fallas",
+      "Reparación o reemplazo",
+      "Registro de mantenimiento"
+    ],
+    "diagrama": "diagramas/iluminacion-de-plataforma.webp"
   },
   {
     "id": "inspeccion-canina-k9",
@@ -992,7 +1200,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Utiliza binomios caninos para detectar sustancias u objetos prohibidos en áreas designadas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Aprovecha el olfato de los perros para detectar explosivos, drogas u otras sustancias de forma rápida.",
       "general": ""
     },
     "ubicacion": {
@@ -1019,7 +1227,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 119,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Asignación del binomio",
+      "Recorrido de inspección",
+      "Marcaje del perro",
+      "Revisión del hallazgo",
+      "Reporte a la autoridad"
+    ],
+    "diagrama": "diagramas/inspeccion-canina-k9.webp"
   },
   {
     "id": "inspeccion-de-equipaje-rayos-x-de-mano",
@@ -1030,7 +1246,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Examina equipaje de cabina mediante equipos de rayos X para detectar artículos prohibidos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Detecta artículos prohibidos en el equipaje de mano antes de que entren a la zona de embarque.",
       "general": ""
     },
     "ubicacion": {
@@ -1057,7 +1273,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 26,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Colocación del equipaje en banda",
+      "Escaneo por rayos X",
+      "Análisis de la imagen",
+      "Revisión manual si se requiere",
+      "Liberación o retención"
+    ],
+    "diagrama": "diagramas/inspeccion-de-equipaje-rayos-x-de-mano.webp"
   },
   {
     "id": "inspeccion-de-seguridad-a-pasajeros",
@@ -1068,7 +1292,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Aplica controles de revisión a pasajeros antes del acceso a áreas de embarque.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que ningún pasajero lleve objetos peligrosos a la zona de embarque ni a la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -1095,7 +1319,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 25,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Presentación del pase",
+      "Paso por arco detector",
+      "Revisión complementaria",
+      "Inspección del equipaje de mano",
+      "Acceso a sala de última espera"
+    ],
+    "diagrama": "diagramas/inspeccion-de-seguridad-a-pasajeros.webp"
   },
   {
     "id": "inspeccion-de-seguridad-a-personal-y-tripulacion",
@@ -1106,7 +1338,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Verifica al personal y tripulaciones mediante controles de acceso y revisión de seguridad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Aplica los mismos controles de seguridad a quienes trabajan en el aeropuerto para cerrar posibles brechas.",
       "general": ""
     },
     "ubicacion": {
@@ -1133,7 +1365,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 117,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Presentación de credencial",
+      "Verificación de identidad",
+      "Inspección de la persona",
+      "Revisión de pertenencias",
+      "Autorización de acceso"
+    ],
+    "diagrama": "diagramas/inspeccion-de-seguridad-a-personal-y-tripulacion.webp"
   },
   {
     "id": "inspeccion-de-seguridad-de-vehiculos-en-rampa",
@@ -1144,7 +1384,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Revisa vehículos y autorizaciones antes o durante su operación en el lado aire.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Evita que vehículos no autorizados o con objetos peligrosos ingresen al lado aire.",
       "general": ""
     },
     "ubicacion": {
@@ -1171,7 +1411,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 99,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Llegada al punto de control",
+      "Verificación de permisos",
+      "Inspección del vehículo",
+      "Registro del acceso",
+      "Liberación al lado aire"
+    ],
+    "diagrama": "diagramas/inspeccion-de-seguridad-de-vehiculos-en-rampa.webp"
   },
   {
     "id": "inspeccion-de-seguridad-rayos-x-equipaje-documentado",
@@ -1182,7 +1430,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Examina equipaje facturado con sistemas de inspección para detectar amenazas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Revisa el equipaje facturado para que no viaje nada peligroso en la bodega de la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -1209,7 +1457,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 118,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Ingreso del equipaje al BHS",
+      "Escaneo automático",
+      "Revisión de imágenes",
+      "Inspección manual si hay alarma",
+      "Liberación al vuelo"
+    ],
+    "diagrama": "diagramas/inspeccion-de-seguridad-rayos-x-equipaje-documentado.webp"
   },
   {
     "id": "inspeccion-de-seguridad-de-carga-y-correos",
@@ -1220,7 +1476,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Es el proceso mediante el cual se revisan las mercancías, paquetes y envíos postales que serán transportados en aeronaves, con el objetivo de comprobar que cumplen con las medidas de seguridad y que no representan un riesgo para la aviación. Se busca detectar artículos prohibidos, mercancías no declaradas y posibles amenazas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Garantiza que la carga y el correo no lleven amenazas antes de subir a la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -1249,7 +1505,15 @@
     ],
     "momentoOperativo": "Se recibe y registra la carga, se verifica la documentación correspondiente, se realiza la inspección de seguridad, se registran los resultados, se clasifica y resguarda la mercancía y finalmente se entrega para su preparación y transporte.",
     "ilus": 90,
-    "zona": "carga"
+    "zona": "carga",
+    "secuencia": [
+      "Recepción del envío",
+      "Revisión documental",
+      "Inspección por rayos X o ETD",
+      "Liberación con registro",
+      "Resguardo hasta el embarque"
+    ],
+    "diagrama": "diagramas/inspeccion-de-seguridad-de-carga-y-correos.webp"
   },
   {
     "id": "inspeccion-y-mantenimiento-de-pistas-calles-de-rodaje-y-plataformas",
@@ -1260,7 +1524,7 @@
     "subcategoria": "Mantenimiento e inspección de infraestructura del área de movimiento",
     "descripcion": {
       "queEs": "Consiste en revisar y conservar las superficies del área de movimiento de aeronaves para garantizar que se encuentren en condiciones adecuadas de operación. Se identifican daños, grietas, objetos extraños y acumulación de agua que puedan afectar la seguridad de las operaciones aéreas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene pistas, rodajes y plataformas en buen estado para que las aeronaves operen sin riesgos.",
       "general": ""
     },
     "ubicacion": {
@@ -1289,7 +1553,15 @@
     ],
     "momentoOperativo": "Se realizan inspecciones periódicas de las superficies, se identifican daños y condiciones de riesgo, se reportan las anomalías, se programan trabajos de mantenimiento preventivo o correctivo, se delimitan las zonas en reparación y finalmente se verifica que las superficies estén en condiciones adecuadas antes de habilitarlas nuevamente.",
     "ilus": 108,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Inspección diaria",
+      "Detección de daños",
+      "Programación de trabajos",
+      "Reparación y limpieza",
+      "Liberación del área"
+    ],
+    "diagrama": "diagramas/inspeccion-y-mantenimiento-de-pistas-calles-de-rodaje-y-plataformas.webp"
   },
   {
     "id": "inspeccion-fitosanitaria-y-zoosanitaria-de-equipajes-y-cargas",
@@ -1300,7 +1572,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Es la revisión de equipajes, mercancías y productos de origen animal y vegetal que ingresan o salen del país. Su finalidad es evitar la introducción y propagación de plagas, enfermedades y organismos que puedan afectar la agricultura, la ganadería y la salud pública.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Impide la entrada de plagas y enfermedades que afecten la agricultura, la ganadería o la salud.",
       "general": ""
     },
     "ubicacion": {
@@ -1329,7 +1601,15 @@
     ],
     "momentoOperativo": "Se reciben los equipajes y mercancías sujetos a revisión, se identifican los productos de origen animal o vegetal, se revisa la documentación y las condiciones físicas de los productos, se verifican los certificados sanitarios y finalmente se autoriza su ingreso o se aplican las medidas correspondientes cuando no cumplen los requisitos.",
     "ilus": 34,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Selección de equipajes y carga",
+      "Revisión documental",
+      "Inspección física",
+      "Toma de muestras",
+      "Liberación, tratamiento o retención"
+    ],
+    "diagrama": "diagramas/inspeccion-fitosanitaria-y-zoosanitaria-de-equipajes-y-cargas.webp"
   },
   {
     "id": "mantenimiento-de-bandas-transportadoras-de-equipaje",
@@ -1340,7 +1620,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Consiste en revisar, reparar y conservar los sistemas de bandas transportadoras que permiten trasladar el equipaje de los pasajeros desde los mostradores de documentación hasta las áreas de clasificación y posteriormente hacia las aeronaves. También permiten transportar el equipaje de llegada hacia las bandas de reclamo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene funcionando las bandas para que el equipaje llegue a tiempo a su vuelo o a su dueño.",
       "general": ""
     },
     "ubicacion": {
@@ -1370,7 +1650,15 @@
     ],
     "momentoOperativo": "Se inspecciona el funcionamiento de las bandas, se revisan los motores, rodillos y conexiones eléctricas, se identifican fallas o atascamientos, se realiza el mantenimiento preventivo o correctivo y finalmente se comprueba que el sistema funcione correctamente antes de ponerlo nuevamente en servicio.",
     "ilus": 86,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Inspección de bandas",
+      "Mantenimiento preventivo",
+      "Detección de fallas",
+      "Reparación de componentes",
+      "Pruebas de funcionamiento"
+    ],
+    "diagrama": "diagramas/mantenimiento-de-bandas-transportadoras-de-equipaje.webp"
   },
   {
     "id": "mantenimiento-de-senalizacion-horizontal-y-vertical",
@@ -1381,7 +1669,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Consiste en conservar y revisar las señales que orientan a pilotos, conductores de vehículos aeroportuarios y personal de tierra. La señalización permite identificar pistas, calles de rodaje, posiciones de estacionamiento, rutas de circulación y zonas restringidas, evitando confusiones durante las operaciones aeroportuarias.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Conserva legibles las señales que orientan a pilotos, conductores y peatones dentro del aeropuerto.",
       "general": ""
     },
     "ubicacion": {
@@ -1410,7 +1698,15 @@
     ],
     "momentoOperativo": "Se realizan inspecciones de las señales existentes, se identifican las que están desgastadas o dañadas, se programan trabajos de reparación o sustitución, se delimitan las áreas de trabajo, se aplica pintura o se instalan nuevas señales y finalmente se verifica que sean visibles y cumplan con las características correspondientes.",
     "ilus": 111,
-    "zona": "rodaje"
+    "zona": "rodaje",
+    "secuencia": [
+      "Inspección de señales",
+      "Identificación de desgaste",
+      "Programación de trabajos",
+      "Pintado o reemplazo",
+      "Verificación final"
+    ],
+    "diagrama": "diagramas/mantenimiento-de-senalizacion-horizontal-y-vertical.webp"
   },
   {
     "id": "mantenimiento-del-sistema-de-luces-de-ayuda-a-la-navegacion",
@@ -1421,7 +1717,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Es el conjunto de actividades destinadas a conservar en buen estado las luces que ayudan a los pilotos a identificar las pistas, calles de rodaje y zonas de aproximación. Estos sistemas facilitan las operaciones durante la noche y en condiciones de poca visibilidad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que las luces guíen correctamente a los pilotos de día, de noche y con baja visibilidad.",
       "general": ""
     },
     "ubicacion": {
@@ -1452,7 +1748,15 @@
     ],
     "momentoOperativo": "Se revisa periódicamente el funcionamiento de las luminarias, se detectan luces apagadas o dañadas, se inspeccionan las conexiones eléctricas, se sustituyen los componentes defectuosos y se realizan pruebas para comprobar que el sistema funcione correctamente.",
     "ilus": 112,
-    "zona": "rodaje"
+    "zona": "rodaje",
+    "secuencia": [
+      "Inspección de luces",
+      "Detección de fallas",
+      "Reemplazo de lámparas",
+      "Prueba de circuitos",
+      "Registro del mantenimiento"
+    ],
+    "diagrama": "diagramas/mantenimiento-del-sistema-de-luces-de-ayuda-a-la-navegacion.webp"
   },
   {
     "id": "medicion-del-coeficiente-de-friccion-en-pistas",
@@ -1463,7 +1767,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Es una evaluación que permite conocer las condiciones de adherencia de la superficie de una pista. Su objetivo es determinar si existe suficiente fricción entre los neumáticos de las aeronaves y el pavimento para favorecer el frenado y mantener condiciones adecuadas de seguridad, especialmente cuando la pista está mojada o presenta contaminantes.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Indica qué tan adherente está la pista para saber si las aeronaves pueden frenar con seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -1491,7 +1795,15 @@
     ],
     "momentoOperativo": "Se programan las evaluaciones de la pista, se revisan las condiciones superficiales del pavimento, se realizan las mediciones con equipos especializados, se registran los resultados obtenidos, se identifican las zonas con baja fricción y se informa al área de operaciones para programar trabajos de limpieza o mantenimiento cuando sea necesario.",
     "ilus": 19,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Programación de la medición",
+      "Recorrido con equipo medidor",
+      "Registro de datos",
+      "Análisis de resultados",
+      "Reporte y acciones correctivas"
+    ],
+    "diagrama": "diagramas/medicion-del-coeficiente-de-friccion-en-pistas.webp"
   },
   {
     "id": "monitoreo-mediante-el-sistema-de-vigilancia",
@@ -1502,7 +1814,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Consiste en supervisar las instalaciones aeroportuarias mediante cámaras de videovigilancia y sistemas de monitoreo. Su finalidad es mantener la seguridad de pasajeros, trabajadores, aeronaves, equipajes y mercancías, así como detectar situaciones inusuales y apoyar la atención de incidentes.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite vigilar el aeropuerto en tiempo real y conservar evidencia de cualquier incidente.",
       "general": ""
     },
     "ubicacion": {
@@ -1531,7 +1843,15 @@
     ],
     "momentoOperativo": "Se supervisan las imágenes transmitidas por las cámaras, se observan las actividades dentro de las instalaciones, se identifican situaciones inusuales o incidentes, se informa al personal de seguridad correspondiente, se registran las grabaciones y se coordina la atención de cualquier situación con las áreas responsables.",
     "ilus": 115,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Monitoreo de cámaras",
+      "Detección de eventos",
+      "Aviso a seguridad",
+      "Grabación y resguardo",
+      "Revisión de evidencias"
+    ],
+    "diagrama": "diagramas/monitoreo-mediante-el-sistema-de-vigilancia.webp"
   },
   {
     "id": "monitoreo-meteorologico-aeronautico-en-aerodromo",
@@ -1542,7 +1862,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Recopila y comunica datos meteorológicos relevantes para la seguridad de las operaciones.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da a pilotos y controladores datos del clima en el aeródromo para decidir con seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -1569,7 +1889,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 96,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Medición de variables",
+      "Observación del clima",
+      "Elaboración de reportes METAR",
+      "Difusión a torre y pilotos",
+      "Alertas de fenómenos peligrosos"
+    ],
+    "diagrama": "diagramas/monitoreo-meteorologico-aeronautico-en-aerodromo.webp"
   },
   {
     "id": "monitoreo-perimetral-y-deteccion-de-intrusiones",
@@ -1580,7 +1908,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Vigila cercas, accesos y sensores perimetrales para detectar ingresos no autorizados.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Detecta a tiempo intentos de entrar al aeropuerto por cercas o accesos no autorizados.",
       "general": ""
     },
     "ubicacion": {
@@ -1607,7 +1935,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 97,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Monitoreo de sensores y cámaras",
+      "Detección de intrusión",
+      "Envío de patrulla",
+      "Atención del evento",
+      "Reporte y reparación"
+    ],
+    "diagrama": "diagramas/monitoreo-perimetral-y-deteccion-de-intrusiones.webp"
   },
   {
     "id": "notificacion-de-avisos-a-los-aviadores-notam",
@@ -1618,7 +1954,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Emite o gestiona avisos sobre cambios, peligros y restricciones relevantes para la navegación aérea.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Avisa a los pilotos sobre cambios o peligros temporales que pueden afectar su vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -1643,7 +1979,15 @@
     ],
     "momentoOperativo": "Validar novedad, coordinar emisión, vigencia y cancelación del aviso",
     "ilus": 100,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Detección del cambio o peligro",
+      "Redacción del NOTAM",
+      "Validación",
+      "Publicación",
+      "Cancelación al terminar"
+    ],
+    "diagrama": "diagramas/notificacion-de-avisos-a-los-aviadores-notam.webp"
   },
   {
     "id": "operacion-de-sistemas-de-voceo-y-pantallas-fids",
@@ -1654,7 +1998,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Difunde avisos y actualiza información de vuelos mediante altavoces y pantallas informativas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene informados a los pasajeros sobre sus vuelos, puertas y cambios de última hora.",
       "general": ""
     },
     "ubicacion": {
@@ -1681,7 +2025,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 94,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Recepción de datos de vuelos",
+      "Actualización de pantallas",
+      "Emisión de avisos por voceo",
+      "Verificación de la información",
+      "Corrección de errores"
+    ],
+    "diagrama": "diagramas/operacion-de-sistemas-de-voceo-y-pantallas-fids.webp"
   },
   {
     "id": "operacion-de-estacionamientos-de-pasajeros-o-empleados",
@@ -1692,7 +2044,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Administra accesos, espacios y circulación en estacionamientos de usuarios y trabajadores.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ordena el estacionamiento de pasajeros y empleados para un acceso ágil y seguro a la terminal.",
       "general": ""
     },
     "ubicacion": {
@@ -1719,7 +2071,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 37,
-    "zona": "tierra"
+    "zona": "tierra",
+    "secuencia": [
+      "Ingreso y emisión de boleto",
+      "Asignación de espacio",
+      "Vigilancia del área",
+      "Cobro",
+      "Salida del vehículo"
+    ],
+    "diagrama": "diagramas/operacion-de-estacionamientos-de-pasajeros-o-empleados.webp"
   },
   {
     "id": "operacion-del-centro-de-control-de-operaciones-occ",
@@ -1730,7 +2090,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Centraliza el seguimiento de vuelos, recursos e incidencias para coordinar la operación aeroportuaria.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Centraliza la información del aeropuerto para coordinar recursos y responder rápido a incidencias.",
       "general": ""
     },
     "ubicacion": {
@@ -1757,7 +2117,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 101,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Monitoreo de vuelos y recursos",
+      "Detección de incidencias",
+      "Coordinación con áreas",
+      "Toma de decisiones",
+      "Registro y seguimiento"
+    ],
+    "diagrama": "diagramas/operacion-del-centro-de-control-de-operaciones-occ.webp"
   },
   {
     "id": "operacion-de-pasillos-telescopicos-de-acceso-a-aeronaves",
@@ -1768,7 +2136,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Posiciona y opera pasarelas telescópicas para el acceso seguro entre terminal y aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite que los pasajeros suban y bajen de la aeronave directo desde la terminal, sin pisar la plataforma.",
       "general": ""
     },
     "ubicacion": {
@@ -1795,7 +2163,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 52,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Verificación de la aeronave detenida",
+      "Aproximación de la pasarela",
+      "Acoplamiento a la puerta",
+      "Paso de pasajeros",
+      "Retiro de la pasarela"
+    ],
+    "diagrama": "diagramas/operacion-de-pasillos-telescopicos-de-acceso-a-aeronaves.webp"
   },
   {
     "id": "patrullaje-y-vigilancia-en-perimetro-y-area-de-maniobras",
@@ -1806,7 +2182,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Realiza recorridos preventivos para identificar intrusiones, peligros y anomalías operativas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Detecta de forma preventiva intrusiones, peligros y anomalías en el perímetro y el área de maniobras.",
       "general": ""
     },
     "ubicacion": {
@@ -1833,7 +2209,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 98,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Programación de rondas",
+      "Recorrido de vigilancia",
+      "Detección de anomalías",
+      "Reporte a la central",
+      "Atención y seguimiento"
+    ],
+    "diagrama": "diagramas/patrullaje-y-vigilancia-en-perimetro-y-area-de-maniobras.webp"
   },
   {
     "id": "plan-de-emergencia-del-aerodromo-y-simulacros",
@@ -1844,7 +2228,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Coordinación, ejecución y evaluación de simulacros y planes de emergencia para preparar el personal ante incidentes reales.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Prepara al personal para responder rápido y coordinado ante un accidente o emergencia.",
       "general": ""
     },
     "ubicacion": {
@@ -1870,7 +2254,15 @@
     ],
     "momentoOperativo": "Programado (simulacros) o activación inmediata (emergencia real).",
     "ilus": 102,
-    "zona": "sei"
+    "zona": "sei",
+    "secuencia": [
+      "Elaboración del plan",
+      "Programación del simulacro",
+      "Ejecución del ejercicio",
+      "Evaluación de la respuesta",
+      "Mejoras al plan"
+    ],
+    "diagrama": "diagramas/plan-de-emergencia-del-aerodromo-y-simulacros.webp"
   },
   {
     "id": "planificacion-y-mantenimiento-de-pavimentos-en-campo-de-vuelo",
@@ -1881,7 +2273,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Inspección, planificación y ejecución de reparaciones en pistas, calles de rodaje y plataformas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene los pavimentos del campo de vuelo resistentes y seguros durante toda su vida útil.",
       "general": ""
     },
     "ubicacion": {
@@ -1908,7 +2300,15 @@
     ],
     "momentoOperativo": "Programado en ventanas de baja actividad operativa o por fallas.",
     "ilus": 109,
-    "zona": "rodaje"
+    "zona": "rodaje",
+    "secuencia": [
+      "Inspección de pavimentos",
+      "Evaluación del estado",
+      "Planeación de trabajos",
+      "Ejecución de reparaciones",
+      "Verificación y liberación"
+    ],
+    "diagrama": "diagramas/planificacion-y-mantenimiento-de-pavimentos-en-campo-de-vuelo.webp"
   },
   {
     "id": "planta-de-tratamiento-de-aguas-residuales-del-aeropuerto",
@@ -1919,7 +2319,7 @@
     "subcategoria": "Gestión ambiental",
     "descripcion": {
       "queEs": "Operación y mantenimiento de la planta de tratamiento de aguas residuales del aeropuerto.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Limpia las aguas residuales del aeropuerto para reutilizarlas o descargarlas sin contaminar.",
       "general": ""
     },
     "ubicacion": {
@@ -1946,7 +2346,15 @@
     ],
     "momentoOperativo": "Continuo durante la operación, con mantenimientos programados.",
     "ilus": 131,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Captación del agua residual",
+      "Pretratamiento",
+      "Tratamiento biológico",
+      "Desinfección",
+      "Reúso o descarga controlada"
+    ],
+    "diagrama": "diagramas/planta-de-tratamiento-de-aguas-residuales-del-aeropuerto.webp"
   },
   {
     "id": "procesamiento-y-entrega-de-equipaje-facturado-bhs",
@@ -1957,7 +2365,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Recepción, clasificación a través del sistema de bandas (BHS) y entrega del equipaje en las bandas de llegada.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Lleva el equipaje facturado desde el mostrador hasta su vuelo y luego a la banda de llegadas.",
       "general": ""
     },
     "ubicacion": {
@@ -1984,7 +2392,15 @@
     ],
     "momentoOperativo": "Durante la documentación (salida) y tras el desembarque (llegada).",
     "ilus": 31,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Recepción en mostrador",
+      "Etiquetado e ingreso al BHS",
+      "Clasificación por vuelo",
+      "Carga en la aeronave",
+      "Entrega en bandas de llegada"
+    ],
+    "diagrama": "diagramas/procesamiento-y-entrega-de-equipaje-facturado-bhs.webp"
   },
   {
     "id": "proteccion-contra-incendios-y-rescate-ssei",
@@ -1995,7 +2411,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Respuesta especializada para rescatar ocupantes y controlar incendios de aeronaves o incidentes en el aeródromo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Rescata ocupantes y controla incendios de aeronaves en el menor tiempo posible.",
       "general": ""
     },
     "ubicacion": {
@@ -2021,7 +2437,15 @@
     ],
     "momentoOperativo": "Continuo (en estado de alerta); respuesta inmediata ante emergencias.",
     "ilus": 18,
-    "zona": "sei"
+    "zona": "sei",
+    "secuencia": [
+      "Alerta de emergencia",
+      "Salida de vehículos SEI",
+      "Arribo al lugar",
+      "Extinción y rescate",
+      "Entrega del área"
+    ],
+    "diagrama": "diagramas/proteccion-contra-incendios-y-rescate-ssei.webp"
   },
   {
     "id": "protocolo-de-respuesta-ante-interferencia-ilicita",
@@ -2032,7 +2456,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Activación de protocolos y coordinación de recursos para responder ante actos de interferencia ilícita.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite responder de forma ordenada ante secuestros, amenazas de bomba u otros actos ilícitos.",
       "general": ""
     },
     "ubicacion": {
@@ -2058,7 +2482,15 @@
     ],
     "momentoOperativo": "Inmediato ante el evento; duración según la resolución de la crisis.",
     "ilus": 123,
-    "zona": "sei"
+    "zona": "sei",
+    "secuencia": [
+      "Detección de la amenaza",
+      "Activación del protocolo",
+      "Aislamiento del área",
+      "Coordinación con autoridades",
+      "Restablecimiento de la operación"
+    ],
+    "diagrama": "diagramas/protocolo-de-respuesta-ante-interferencia-ilicita.webp"
   },
   {
     "id": "pruebas-de-funcionamiento-de-plantas-de-emergencia-del-aeropuerto",
@@ -2069,7 +2501,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Pruebas periódicas a las plantas eléctricas de emergencia para asegurar el suministro eléctrico ante fallas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que las plantas de emergencia arranquen cuando falle la energía y mantengan los sistemas críticos.",
       "general": ""
     },
     "ubicacion": {
@@ -2095,7 +2527,15 @@
     ],
     "momentoOperativo": "Programado en ventanas de baja actividad operativa.",
     "ilus": 127,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Programación de la prueba",
+      "Arranque de la planta",
+      "Transferencia de carga",
+      "Medición de parámetros",
+      "Registro y corrección de fallas"
+    ],
+    "diagrama": "diagramas/pruebas-de-funcionamiento-de-plantas-de-emergencia-del-aeropuerto.webp"
   },
   {
     "id": "recoleccion-y-tratamiento-de-residuos-solidos",
@@ -2106,7 +2546,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Manejo integral de residuos sólidos generados en el aeropuerto, desde su recolección hasta su clasificación y disposición final.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Maneja los residuos sólidos del aeropuerto de forma ordenada, reduciendo la contaminación.",
       "general": ""
     },
     "ubicacion": {
@@ -2132,7 +2572,15 @@
     ],
     "momentoOperativo": "Programado por turnos según el volumen generado.",
     "ilus": 130,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Recolección en áreas",
+      "Separación por tipo",
+      "Almacenamiento temporal",
+      "Traslado",
+      "Disposición o reciclaje"
+    ],
+    "diagrama": "diagramas/recoleccion-y-tratamiento-de-residuos-solidos.webp"
   },
   {
     "id": "registro-y-control-de-aeronaves-en-plataforma",
@@ -2143,7 +2591,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Registra movimientos, posiciones y permanencia de aeronaves en las plataformas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite saber en todo momento qué aeronaves hay en plataforma, dónde están y cuánto tiempo llevan.",
       "general": ""
     },
     "ubicacion": {
@@ -2170,7 +2618,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 4,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Registro de llegada",
+      "Asignación de posición",
+      "Control de permanencia",
+      "Registro de salida",
+      "Reporte de ocupación"
+    ],
+    "diagrama": "diagramas/registro-y-control-de-aeronaves-en-plataforma.webp"
   },
   {
     "id": "regulacion-y-control-de-trafico-vehicular-en-lado-aire",
@@ -2181,7 +2637,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Ordena la circulación de vehículos autorizados para reducir conflictos con aeronaves y peatones.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ordena el tránsito de vehículos en el lado aire para evitar choques con aeronaves y personas.",
       "general": ""
     },
     "ubicacion": {
@@ -2208,7 +2664,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 21,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Autorización del vehículo",
+      "Definición de rutas",
+      "Vigilancia de velocidades",
+      "Atención de infracciones",
+      "Registro de incidentes"
+    ],
+    "diagrama": "diagramas/regulacion-y-control-de-trafico-vehicular-en-lado-aire.webp"
   },
   {
     "id": "reparacion-y-parcheo-de-pavimento-en-caliente",
@@ -2219,7 +2683,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Corrige daños localizados en pavimentos mediante aplicación de mezcla asfáltica en caliente.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Repara rápido baches y daños puntuales del pavimento para que el área vuelva a operar.",
       "general": ""
     },
     "ubicacion": {
@@ -2246,7 +2710,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 110,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Detección del daño",
+      "Delimitación del área",
+      "Limpieza y preparación",
+      "Aplicación de mezcla en caliente",
+      "Compactación y liberación"
+    ],
+    "diagrama": "diagramas/reparacion-y-parcheo-de-pavimento-en-caliente.webp"
   },
   {
     "id": "reportes-de-friccion-y-condicion-de-pista",
@@ -2257,7 +2729,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Documenta y comunica el estado de la pista y los resultados de evaluación de fricción.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Informa a pilotos y controladores el estado de la pista para planear despegues y aterrizajes.",
       "general": ""
     },
     "ubicacion": {
@@ -2284,7 +2756,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 13,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Evaluación de la pista",
+      "Medición de fricción",
+      "Elaboración del reporte",
+      "Difusión a torre y pilotos",
+      "Actualización ante cambios"
+    ],
+    "diagrama": "diagramas/reportes-de-friccion-y-condicion-de-pista.webp"
   },
   {
     "id": "seguimiento-y-monitoreo-de-posicion-de-vuelo-en-ruta",
@@ -2295,7 +2775,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Da seguimiento a la ubicación y progreso de vuelos para apoyar decisiones operativas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite conocer dónde va cada vuelo para tomar decisiones a tiempo ante demoras o desvíos.",
       "general": ""
     },
     "ubicacion": {
@@ -2322,7 +2802,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 81,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Recepción de datos de posición",
+      "Seguimiento del vuelo",
+      "Detección de desviaciones",
+      "Aviso a operaciones",
+      "Cierre al aterrizar"
+    ],
+    "diagrama": "diagramas/seguimiento-y-monitoreo-de-posicion-de-vuelo-en-ruta.webp"
   },
   {
     "id": "servicio-de-direccion-en-plataforma",
@@ -2333,7 +2821,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Proporciona indicaciones para el movimiento y posicionamiento seguro de aeronaves en plataforma.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Guía el movimiento de aeronaves en plataforma para que lleguen y salgan de su posición sin conflictos.",
       "general": ""
     },
     "ubicacion": {
@@ -2360,7 +2848,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 54,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Recepción de la aeronave",
+      "Instrucciones de rodaje",
+      "Guiado a la posición",
+      "Autorización de salida",
+      "Entrega a la torre"
+    ],
+    "diagrama": "diagramas/servicio-de-direccion-en-plataforma.webp"
   },
   {
     "id": "servicio-de-informacion-al-viajero-y-atencion-al-cliente",
@@ -2371,7 +2867,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Orienta a pasajeros sobre vuelos, instalaciones, servicios y resolución de incidencias.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Orienta a los pasajeros y resuelve sus dudas o problemas durante su paso por el aeropuerto.",
       "general": ""
     },
     "ubicacion": {
@@ -2398,7 +2894,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 93,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Recepción de la consulta",
+      "Identificación de la necesidad",
+      "Orientación o canalización",
+      "Solución del caso",
+      "Registro de la atención"
+    ],
+    "diagrama": "diagramas/servicio-de-informacion-al-viajero-y-atencion-al-cliente.webp"
   },
   {
     "id": "servicio-de-monitoreo-y-prueba-de-deteccion-de-fuego-en-rampa",
@@ -2409,7 +2913,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Comprueba sensores y sistemas de alerta de incendio en áreas de rampa.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Confirma que los detectores de fuego en rampa funcionen para alertar a tiempo ante un incendio.",
       "general": ""
     },
     "ubicacion": {
@@ -2436,7 +2940,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 129,
-    "zona": "sei"
+    "zona": "sei",
+    "secuencia": [
+      "Programación de pruebas",
+      "Prueba de sensores",
+      "Verificación de alarmas",
+      "Corrección de fallas",
+      "Registro de resultados"
+    ],
+    "diagrama": "diagramas/servicio-de-monitoreo-y-prueba-de-deteccion-de-fuego-en-rampa.webp"
   },
   {
     "id": "servicios-de-telecomunicaciones",
@@ -2447,7 +2959,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Mantiene redes y medios de comunicación que soportan la operación aeroportuaria.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene las redes de voz y datos que conectan a todas las áreas de la operación aeroportuaria.",
       "general": ""
     },
     "ubicacion": {
@@ -2474,7 +2986,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 156,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Monitoreo de redes",
+      "Detección de fallas",
+      "Mantenimiento de equipos",
+      "Restablecimiento del servicio",
+      "Registro de incidencias"
+    ],
+    "diagrama": "diagramas/servicios-de-telecomunicaciones.webp"
   },
   {
     "id": "servicio-de-abastecimiento-de-combustible-de-aviacion",
@@ -2485,7 +3005,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Coordina y ejecuta el suministro seguro de combustible a aeronaves.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Suministra a la aeronave el combustible que necesita, sin derrames ni riesgos de incendio.",
       "general": ""
     },
     "ubicacion": {
@@ -2512,7 +3032,15 @@
     ],
     "momentoOperativo": "Verificar autorización y seguridad del área, ejecutar abastecimiento o contención, documentar y reportar incidentes",
     "ilus": 70,
-    "zona": "combustible"
+    "zona": "combustible",
+    "secuencia": [
+      "Orden de abastecimiento",
+      "Posicionamiento del equipo",
+      "Puesta a tierra y conexión",
+      "Suministro de combustible",
+      "Desconexión y registro"
+    ],
+    "diagrama": "diagramas/servicio-de-abastecimiento-de-combustible-de-aviacion.webp"
   },
   {
     "id": "sistema-de-mitigacion-y-contencion-de-derrames-de-combustible",
@@ -2523,7 +3051,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Despliega barreras, absorbentes y procedimientos para contener y controlar derrames.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Contiene los derrames de combustible para evitar incendios, daños al pavimento y contaminación.",
       "general": ""
     },
     "ubicacion": {
@@ -2550,7 +3078,15 @@
     ],
     "momentoOperativo": "Verificar autorización y seguridad del área, ejecutar abastecimiento o contención, documentar y reportar incidentes",
     "ilus": 78,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Detección del derrame",
+      "Aviso a SEI y operaciones",
+      "Contención con barreras",
+      "Absorción y limpieza",
+      "Disposición de residuos"
+    ],
+    "diagrama": "diagramas/sistema-de-mitigacion-y-contencion-de-derrames-de-combustible.webp"
   },
   {
     "id": "servicio-de-informacion-de-vuelo-de-aerodromo-afis",
@@ -2561,7 +3097,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Proporciona información de tránsito y condiciones del aeródromo a las aeronaves.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Informa a las aeronaves sobre el tránsito y las condiciones del aeródromo donde no hay torre de control.",
       "general": ""
     },
     "ubicacion": {
@@ -2586,7 +3122,15 @@
     ],
     "momentoOperativo": "Proporcionar información de vuelo y alertamiento conforme al servicio autorizado",
     "ilus": 17,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Contacto por radio",
+      "Información de tránsito",
+      "Información meteorológica",
+      "Condiciones del aeródromo",
+      "Registro de operaciones"
+    ],
+    "diagrama": "diagramas/servicio-de-informacion-de-vuelo-de-aerodromo-afis.webp"
   },
   {
     "id": "servicios-de-escala-y-asistencia-en-tierra-handling",
@@ -2597,7 +3141,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Coordina atención en tierra, equipaje, equipos y apoyo operativo durante la escala.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Coordina todo lo que la aeronave necesita en tierra para salir a tiempo en su siguiente vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -2624,7 +3168,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 44,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Recepción de la aeronave",
+      "Descarga de pasajeros y equipaje",
+      "Servicios a la aeronave",
+      "Carga y embarque",
+      "Despacho del vuelo"
+    ],
+    "diagrama": "diagramas/servicios-de-escala-y-asistencia-en-tierra-handling.webp"
   },
   {
     "id": "sistema-de-guia-visual-para-el-atraque",
@@ -2635,7 +3187,7 @@
     "subcategoria": "Orientación visual",
     "descripcion": {
       "queEs": "Proporciona indicaciones visuales para alinear y detener aeronaves en posiciones de estacionamiento.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Guía al piloto para detenerse en el punto exacto de la posición, sin necesidad de señalero.",
       "general": ""
     },
     "ubicacion": {
@@ -2662,7 +3214,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 16,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Activación del sistema",
+      "Detección de la aeronave",
+      "Indicación de alineación",
+      "Indicación de parada",
+      "Confirmación de estacionamiento"
+    ],
+    "diagrama": "diagramas/sistema-de-guia-visual-para-el-atraque.webp"
   },
   {
     "id": "servicios-sanitarios-y-gestion-de-agua-potable-para-aeronaves",
@@ -2673,7 +3233,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Abastece agua potable y presta servicios sanitarios a aeronaves con controles higiénicos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Abastece agua potable a la aeronave y retira las aguas residuales con controles de higiene.",
       "general": ""
     },
     "ubicacion": {
@@ -2701,7 +3261,15 @@
     ],
     "momentoOperativo": "Recolectar o suministrar de forma controlada, evitar contaminación, registrar volúmenes y disponer conforme a permisos",
     "ilus": 59,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "secuencia": [
+      "Verificación de la calidad del agua",
+      "Conexión del equipo",
+      "Abastecimiento de agua",
+      "Vaciado de sanitarios",
+      "Limpieza del equipo"
+    ],
+    "diagrama": "diagramas/servicios-sanitarios-y-gestion-de-agua-potable-para-aeronaves.webp"
   },
   {
     "id": "transmision-de-mensajes-operacionales",
@@ -2712,7 +3280,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Envía y recibe mensajes operacionales sobre vuelos, movimientos y coordinación aeroportuaria.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene a todas las áreas al tanto de horarios, movimientos y cambios de cada vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -2739,7 +3307,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 81,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Generación del mensaje",
+      "Formato estandarizado",
+      "Transmisión por la red",
+      "Recepción y confirmación",
+      "Archivo del mensaje"
+    ],
+    "diagrama": "diagramas/transmision-de-mensajes-operacionales.webp"
   },
   {
     "id": "tramitacion-de-permisos-de-sobrevuelo-y-aterrizaje",
@@ -2750,7 +3326,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Gestiona autorizaciones requeridas para sobrevolar o aterrizar conforme a la normativa aplicable.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que cada vuelo tenga los permisos para sobrevolar o aterrizar antes de despegar.",
       "general": ""
     },
     "ubicacion": {
@@ -2777,7 +3353,15 @@
     ],
     "momentoOperativo": "Planificar y autorizar la tarea, verificar condiciones, ejecutar controles, registrar y reportar resultados",
     "ilus": 68,
-    "zona": "control"
+    "zona": "control",
+    "secuencia": [
+      "Solicitud del permiso",
+      "Revisión documental",
+      "Evaluación de la autoridad",
+      "Emisión del permiso",
+      "Confirmación al operador"
+    ],
+    "diagrama": "diagramas/tramitacion-de-permisos-de-sobrevuelo-y-aterrizaje.webp"
   },
   {
     "id": "tratamiento-de-aguas-residuales-y-pluviales-del-aerodromo",
@@ -2788,7 +3372,7 @@
     "subcategoria": "Gestión de residuos",
     "descripcion": {
       "queEs": "Administra captación, conducción y tratamiento de aguas residuales y escurrimientos pluviales.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Conduce y trata las aguas del aeródromo para evitar inundaciones y contaminación.",
       "general": ""
     },
     "ubicacion": {
@@ -2816,7 +3400,15 @@
     ],
     "momentoOperativo": "Recolectar o suministrar de forma controlada, evitar contaminación, registrar volúmenes y disponer conforme a permisos",
     "ilus": 114,
-    "zona": "planta"
+    "zona": "planta",
+    "secuencia": [
+      "Captación de escurrimientos",
+      "Conducción por drenajes",
+      "Separación de contaminantes",
+      "Tratamiento",
+      "Descarga o reúso"
+    ],
+    "diagrama": "diagramas/tratamiento-de-aguas-residuales-y-pluviales-del-aerodromo.webp"
   },
   {
     "id": "uso-de-pistas-y-calles-de-rodaje-para-aterrizaje-y-despegue",
@@ -2827,7 +3419,7 @@
     "subcategoria": "Circulación en superficies",
     "descripcion": {
       "queEs": "Gestiona la disponibilidad y utilización de pistas y calles de rodaje para operaciones aéreas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Organiza el uso de pistas y rodajes para que despegues y aterrizajes sean seguros y fluidos.",
       "general": ""
     },
     "ubicacion": {
@@ -2854,7 +3446,15 @@
     ],
     "momentoOperativo": "Inspeccionar condiciones, coordinar con ATS, registrar resultados y emitir avisos o restricciones si procede",
     "ilus": 1,
-    "zona": "pista"
+    "zona": "pista",
+    "secuencia": [
+      "Selección de pista en uso",
+      "Autorización de la torre",
+      "Rodaje a la pista",
+      "Aterrizaje o despegue",
+      "Liberación de la pista"
+    ],
+    "diagrama": "diagramas/uso-de-pistas-y-calles-de-rodaje-para-aterrizaje-y-despegue.webp"
   },
   {
     "id": "verificacion-de-credenciales-e-identificacion-del-personal",
@@ -2865,7 +3465,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Comprueba identidad, vigencia de credenciales y permisos de acceso del personal.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Confirma que solo personal identificado y con permiso vigente acceda a cada área.",
       "general": ""
     },
     "ubicacion": {
@@ -2892,7 +3492,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 116,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Presentación de credencial",
+      "Verificación de identidad",
+      "Revisión de vigencia y permisos",
+      "Autorización o rechazo",
+      "Registro del acceso"
+    ],
+    "diagrama": "diagramas/verificacion-de-credenciales-e-identificacion-del-personal.webp"
   },
   {
     "id": "verificacion-de-calibracion-de-balanzas-y-basculas-de-equipaje",
@@ -2903,7 +3511,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Comprueba la precisión de equipos de pesaje utilizados para equipaje.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Asegura que las básculas pesen bien el equipaje, para cobrar correctamente y calcular el peso del vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -2930,7 +3538,15 @@
     ],
     "momentoOperativo": "Programar recursos, verificar condiciones de seguridad, ejecutar servicio y cerrar registros operacionales",
     "ilus": 83,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Programación de la verificación",
+      "Prueba con pesas patrón",
+      "Comparación de lecturas",
+      "Ajuste o calibración",
+      "Certificación y registro"
+    ],
+    "diagrama": "diagramas/verificacion-de-calibracion-de-balanzas-y-basculas-de-equipaje.webp"
   },
   {
     "id": "verificacion-de-visados-y-documentacion-migratoria",
@@ -2941,7 +3557,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Revisa documentos de viaje y requisitos migratorios aplicables a pasajeros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Confirma que cada pasajero cumpla los requisitos migratorios para entrar o salir del país.",
       "general": ""
     },
     "ubicacion": {
@@ -2968,7 +3584,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 33,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Presentación de documentos",
+      "Revisión de pasaporte y visa",
+      "Consulta en sistemas",
+      "Autorización o rechazo",
+      "Registro migratorio"
+    ],
+    "diagrama": "diagramas/verificacion-de-visados-y-documentacion-migratoria.webp"
   },
   {
     "id": "verificacion-de-la-seguridad-en-la-cadena-de-suministro",
@@ -2979,7 +3603,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Evalúa controles y trazabilidad de seguridad en proveedores, carga y suministros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Protege la cadena de suministro para que mercancías y provisiones lleguen sin manipulaciones.",
       "general": ""
     },
     "ubicacion": {
@@ -3006,7 +3630,15 @@
     ],
     "momentoOperativo": "Aplicar procedimientos AVSEC aprobados, verificar autorizaciones, registrar incidencias y escalar hallazgos",
     "ilus": 89,
-    "zona": "carga"
+    "zona": "carga",
+    "secuencia": [
+      "Evaluación de proveedores",
+      "Verificación de controles",
+      "Inspección de envíos",
+      "Trazabilidad documental",
+      "Auditoría periódica"
+    ],
+    "diagrama": "diagramas/verificacion-de-la-seguridad-en-la-cadena-de-suministro.webp"
   },
   {
     "id": "almacenamiento-fiscalizado-y-deposito-aduanal-de-carga",
@@ -3017,7 +3649,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Resguarda mercancías bajo control aduanero hasta cumplir los requisitos para su retiro o despacho.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Resguarda mercancías bajo control aduanero mientras se completan los trámites de importación o exportación.",
       "general": ""
     },
     "ubicacion": {
@@ -3045,15 +3677,15 @@
     ],
     "momentoOperativo": "Recepción, registro, clasificación, resguardo y entrega de mercancías.",
     "secuencia": [
-      "Recepción",
-      "Registro",
+      "Recepción de la mercancía",
+      "Registro aduanal",
       "Clasificación",
-      "Resguardo",
-      "Entrega de mercancías"
+      "Resguardo fiscalizado",
+      "Entrega liberada"
     ],
     "ilus": 88,
     "zona": "carga",
-    "diagrama": "diagramas/almacenamiento-fiscalizado-y-deposito-aduanal-de-carga.svg"
+    "diagrama": "diagramas/almacenamiento-fiscalizado-y-deposito-aduanal-de-carga.webp"
   },
   {
     "id": "almacenamiento-temporal-de-equipaje-en-transito",
@@ -3064,7 +3696,7 @@
     "subcategoria": "Resguardo y mantenimiento",
     "descripcion": {
       "queEs": "Guarda temporalmente el equipaje de pasajeros que continúa su viaje en otro vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Guarda el equipaje en conexión para que llegue a su siguiente vuelo sin perderse.",
       "general": ""
     },
     "ubicacion": {
@@ -3091,13 +3723,14 @@
     ],
     "momentoOperativo": "Recepción, identificación, resguardo y traslado al vuelo correspondiente",
     "secuencia": [
-      "Recepción",
-      "Identificación",
-      "Resguardo",
-      "Traslado al vuelo correspondiente"
+      "Recepción del equipaje",
+      "Identificación del vuelo de conexión",
+      "Resguardo temporal",
+      "Traslado a la aeronave"
     ],
     "ilus": 87,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/almacenamiento-temporal-de-equipaje-en-transito.webp"
   },
   {
     "id": "armado-y-desarmado-de-pallets-de-carga-aerea",
@@ -3108,7 +3741,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Agrupa o separa mercancías en pallets para facilitar su transporte y distribución.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Agrupa la carga en pallets para cargarla más rápido y protegerla durante el vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -3136,13 +3769,15 @@
     ],
     "momentoOperativo": "Recepción, agrupación, aseguramiento y separación de mercancías.",
     "secuencia": [
-      "Recepción",
-      "Agrupación",
-      "Aseguramiento",
-      "Separación de mercancías"
+      "Recepción de mercancías",
+      "Agrupación en pallet",
+      "Aseguramiento con redes",
+      "Pesaje y etiquetado",
+      "Desarmado en destino"
     ],
-    "ilus": 49,
-    "zona": "carga"
+    "ilus": 23,
+    "zona": "carga",
+    "diagrama": "diagramas/armado-y-desarmado-de-pallets-de-carga-aerea.webp"
   },
   {
     "id": "asistencia-a-menores-no-acompanados",
@@ -3153,7 +3788,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Brinda acompañamiento y supervisión a menores que viajan sin sus padres o tutores.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Cuida a los menores que viajan solos desde que los entregan hasta que llegan con quien los recibe.",
       "general": ""
     },
     "ubicacion": {
@@ -3179,13 +3814,14 @@
     ],
     "momentoOperativo": "Registro, entrega documentada, acompañamiento y recepción del menor.",
     "secuencia": [
-      "Registro",
+      "Registro y autorización",
       "Entrega documentada",
-      "Acompañamiento",
-      "Recepción del menor"
+      "Acompañamiento en el viaje",
+      "Entrega al receptor autorizado"
     ],
     "ilus": 93,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/asistencia-a-menores-no-acompanados.webp"
   },
   {
     "id": "asistencia-a-pasajeros-con-movilidad-reducida",
@@ -3196,7 +3832,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Facilita el desplazamiento y embarque de pasajeros con movilidad reducida.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ayuda a pasajeros con movilidad reducida a moverse por el aeropuerto y abordar con seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -3222,14 +3858,15 @@
     ],
     "momentoOperativo": "Solicitud, asistencia, traslado, embarque y desembarque.",
     "secuencia": [
-      "Solicitud",
-      "Asistencia",
-      "Traslado",
-      "Embarque",
-      "Desembarque"
+      "Solicitud de asistencia",
+      "Recepción del pasajero",
+      "Traslado por la terminal",
+      "Embarque asistido",
+      "Desembarque asistido"
     ],
     "ilus": 95,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/asistencia-a-pasajeros-con-movilidad-reducida.webp"
   },
   {
     "id": "asistencia-a-pasajeros-deportados-o-no-admitidos",
@@ -3240,7 +3877,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Atiende a pasajeros deportados o no admitidos, siguiendo procedimientos de seguridad y control migratorio.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Atiende de forma ordenada a pasajeros deportados o no admitidos, en coordinación con las autoridades.",
       "general": ""
     },
     "ubicacion": {
@@ -3266,13 +3903,14 @@
     ],
     "momentoOperativo": "Identificación, coordinación con autoridades, custodia cuando corresponda y traslado al vuelo.",
     "secuencia": [
-      "Identificación",
-      "Coordinación con autoridades",
+      "Identificación del pasajero",
+      "Coordinación con migración",
       "Custodia cuando corresponda",
-      "Traslado al vuelo"
+      "Traslado al vuelo de retorno"
     ],
-    "ilus": 93,
-    "zona": "terminal"
+    "ilus": 33,
+    "zona": "terminal",
+    "diagrama": "diagramas/asistencia-a-pasajeros-deportados-o-no-admitidos.webp"
   },
   {
     "id": "asistencia-de-arranque-de-motores",
@@ -3283,7 +3921,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Proporciona asistencia técnica para el arranque de motores de una aeronave cuando es necesario.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ayuda a arrancar los motores de aeronaves que no pueden hacerlo con sus propios sistemas.",
       "general": ""
     },
     "ubicacion": {
@@ -3309,13 +3947,15 @@
     ],
     "momentoOperativo": "Verificación, autorización de cabina, conexión y asistencia durante el arranque.",
     "secuencia": [
-      "Verificación",
-      "Autorización de cabina",
-      "Conexión",
-      "Asistencia durante el arranque"
+      "Verificación del área",
+      "Autorización desde cabina",
+      "Conexión del equipo",
+      "Asistencia en el arranque",
+      "Desconexión y retiro"
     ],
     "ilus": 56,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/asistencia-de-arranque-de-motores.webp"
   },
   {
     "id": "asistencia-y-documentacion-en-autoservicio-quioscos",
@@ -3326,7 +3966,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Permite que los pasajeros realicen su documentación y obtengan su pase de abordar mediante quioscos automatizados.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite que el pasajero documente por su cuenta y evite filas en los mostradores.",
       "general": ""
     },
     "ubicacion": {
@@ -3353,13 +3993,14 @@
     ],
     "momentoOperativo": "Identificación, selección de asiento, impresión del pase y emisión de etiquetas.",
     "secuencia": [
-      "Identificación",
+      "Identificación del pasajero",
       "Selección de asiento",
       "Impresión del pase",
-      "Emisión de etiquetas"
+      "Emisión de etiquetas de equipaje"
     ],
     "ilus": 30,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/asistencia-y-documentacion-en-autoservicio-quioscos.webp"
   },
   {
     "id": "atencion-y-reprogramacion-de-pasajeros-por-vuelos-cancelados-demorados",
@@ -3370,7 +4011,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Informa y atiende a pasajeros afectados por cancelaciones o demoras, ofreciendo alternativas de viaje.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Reacomoda a los pasajeros afectados por cancelaciones o demoras y les da la atención que les corresponde.",
       "general": ""
     },
     "ubicacion": {
@@ -3397,13 +4038,14 @@
     ],
     "momentoOperativo": "Comunicación de incidencias, revisión de reservaciones, reprogramación y atención al pasajero.",
     "secuencia": [
-      "Comunicación de incidencias",
+      "Aviso de la incidencia",
       "Revisión de reservaciones",
-      "Reprogramación",
-      "Atención al pasajero"
+      "Reprogramación del vuelo",
+      "Atención y compensación"
     ],
     "ilus": 94,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/atencion-y-reprogramacion-de-pasajeros-por-vuelos-cancelados-demorados.webp"
   },
   {
     "id": "briefing-operacional-a-tripulaciones-de-mando",
@@ -3414,7 +4056,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Proporciona información operativa a los pilotos antes de realizar un vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da a la tripulación toda la información del vuelo antes de salir, para operar con seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -3440,14 +4082,15 @@
     ],
     "momentoOperativo": "Revisión de ruta, meteorología, combustible, NOTAM y condiciones del vuelo.",
     "secuencia": [
-      "Revisión de ruta",
-      "Meteorología",
-      "Combustible",
-      "NOTAM",
-      "Condiciones del vuelo"
+      "Revisión de la ruta",
+      "Análisis meteorológico",
+      "Cálculo de combustible",
+      "Revisión de NOTAM",
+      "Confirmación de condiciones"
     ],
     "ilus": 101,
-    "zona": "control"
+    "zona": "control",
+    "diagrama": "diagramas/briefing-operacional-a-tripulaciones-de-mando.webp"
   },
   {
     "id": "carga-de-combustible",
@@ -3458,7 +4101,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Abastece de combustible a las aeronaves para realizar sus operaciones de vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Suministra combustible a la aeronave en plataforma siguiendo los controles de seguridad.",
       "general": ""
     },
     "ubicacion": {
@@ -3486,13 +4129,14 @@
     ],
     "momentoOperativo": "Verificación de combustible, conexión, abastecimiento y desconexión segura.",
     "secuencia": [
-      "Verificación de combustible",
-      "Conexión",
+      "Verificación del combustible",
+      "Puesta a tierra y conexión",
       "Abastecimiento",
       "Desconexión segura"
     ],
     "ilus": 69,
-    "zona": "combustible"
+    "zona": "combustible",
+    "diagrama": "diagramas/carga-de-combustible.webp"
   },
   {
     "id": "carga-y-descarga-de-contenedores-uld",
@@ -3503,7 +4147,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Realiza la carga y descarga de contenedores ULD que transportan equipaje o mercancías.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Carga y descarga contenedores ULD de forma rápida y segura en la bodega de la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -3530,14 +4174,14 @@
     ],
     "momentoOperativo": "Traslado, posicionamiento, carga, descarga y aseguramiento de contenedores.",
     "secuencia": [
-      "Traslado",
-      "Posicionamiento",
-      "Carga",
-      "Descarga",
-      "Aseguramiento de contenedores"
+      "Traslado de contenedores",
+      "Posicionamiento del cargador",
+      "Carga o descarga",
+      "Aseguramiento en bodega"
     ],
     "ilus": 91,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/carga-y-descarga-de-contenedores-uld.webp"
   },
   {
     "id": "carga-y-descarga-de-equipaje-a-granel",
@@ -3548,7 +4192,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Carga y descarga equipaje transportado individualmente en los compartimentos de la aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mueve el equipaje suelto entre la terminal y la bodega de aeronaves que no usan contenedores.",
       "general": ""
     },
     "ubicacion": {
@@ -3574,14 +4218,15 @@
     ],
     "momentoOperativo": "Recepción, traslado, carga, descarga y entrega de equipaje.",
     "secuencia": [
-      "Recepción",
-      "Traslado",
-      "Carga",
-      "Descarga",
-      "Entrega de equipaje"
+      "Recepción del equipaje",
+      "Traslado a la aeronave",
+      "Carga en bodega",
+      "Descarga en destino",
+      "Entrega a bandas"
     ],
     "ilus": 47,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/carga-y-descarga-de-equipaje-a-granel.webp"
   },
   {
     "id": "clasificacion-de-equipaje-documentado",
@@ -3592,7 +4237,7 @@
     "subcategoria": "Manejo de equipaje",
     "descripcion": {
       "queEs": "Separa y organiza el equipaje documentado según el vuelo, destino y conexión.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Envía cada maleta al vuelo correcto leyendo su etiqueta y clasificándola por destino.",
       "general": ""
     },
     "ubicacion": {
@@ -3618,13 +4263,14 @@
     ],
     "momentoOperativo": "Lectura, identificación, clasificación y envío del equipaje al vuelo correspondiente.",
     "secuencia": [
-      "Lectura",
-      "Identificación",
+      "Lectura de la etiqueta",
+      "Identificación del vuelo",
       "Clasificación",
-      "Envío del equipaje al vuelo correspondiente"
+      "Envío al punto de carga"
     ],
     "ilus": 86,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/clasificacion-de-equipaje-documentado.webp"
   },
   {
     "id": "colocacion-y-retiro-de-seguros-de-tren-de-aterrizaje",
@@ -3635,7 +4281,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Coloca y retira dispositivos de seguridad para inmovilizar el tren de aterrizaje durante determinadas operaciones de mantenimiento o estacionamiento.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Bloquea el tren de aterrizaje para evitar que se retraiga por accidente mientras la aeronave está en tierra.",
       "general": ""
     },
     "ubicacion": {
@@ -3661,13 +4307,14 @@
     ],
     "momentoOperativo": "Verificación, colocación, comprobación y retiro de seguros conforme al procedimiento técnico.",
     "secuencia": [
-      "Verificación",
-      "Colocación",
+      "Verificación de la aeronave",
+      "Colocación de seguros",
       "Comprobación",
-      "Retiro de seguros conforme al procedimiento técnico"
+      "Retiro antes del vuelo"
     ],
-    "ilus": 74,
-    "zona": "plataforma"
+    "ilus": 79,
+    "zona": "plataforma",
+    "diagrama": "diagramas/colocacion-y-retiro-de-seguros-de-tren-de-aterrizaje.webp"
   },
   {
     "id": "conexion-de-aire-acondicionado",
@@ -3678,7 +4325,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Proporciona aire acondicionado externo para regular la temperatura dentro de la aeronave mientras permanece en tierra.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene la cabina a temperatura agradable sin encender los motores ni la APU.",
       "general": ""
     },
     "ubicacion": {
@@ -3704,13 +4351,14 @@
     ],
     "momentoOperativo": "Posicionamiento, conexión, suministro y desconexión del sistema.",
     "secuencia": [
-      "Posicionamiento",
-      "Conexión",
-      "Suministro",
-      "Desconexión del sistema"
+      "Posicionamiento del equipo",
+      "Conexión a la aeronave",
+      "Suministro de aire",
+      "Desconexión"
     ],
     "ilus": 57,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/conexion-de-aire-acondicionado.webp"
   },
   {
     "id": "conexion-de-arrancador-de-aire-neumatico",
@@ -3721,7 +4369,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Proporciona aire a presión para facilitar el arranque de motores de aeronaves que requieren asistencia neumática.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Suministra aire a presión para arrancar los motores cuando la aeronave no puede hacerlo sola.",
       "general": ""
     },
     "ubicacion": {
@@ -3754,7 +4402,7 @@
     ],
     "ilus": 58,
     "zona": "plataforma",
-    "diagrama": "diagramas/conexion-de-arrancador-de-aire-neumatico.svg"
+    "diagrama": "diagramas/conexion-de-arrancador-de-aire-neumatico.webp"
   },
   {
     "id": "conexion-de-planta-de-energia-externa",
@@ -3765,7 +4413,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Proporciona energía eléctrica externa a la aeronave durante su estancia en tierra.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da energía eléctrica a la aeronave en tierra para ahorrar combustible y reducir ruido y emisiones.",
       "general": ""
     },
     "ubicacion": {
@@ -3792,13 +4440,14 @@
     ],
     "momentoOperativo": "Inspección, conexión, suministro eléctrico y desconexión.",
     "secuencia": [
-      "Inspección",
+      "Inspección del equipo",
       "Conexión",
       "Suministro eléctrico",
       "Desconexión"
     ],
-    "ilus": 56,
-    "zona": "plataforma"
+    "ilus": 133,
+    "zona": "plataforma",
+    "diagrama": "diagramas/conexion-de-planta-de-energia-externa.webp"
   },
   {
     "id": "control-de-calidad-e-inocuidad-alimentaria-aeroportuaria",
@@ -3809,7 +4458,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Verifica que los alimentos preparados para los vuelos cumplan las condiciones de higiene, conservación e inocuidad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Garantiza que los alimentos servidos a bordo sean seguros y no causen enfermedades.",
       "general": ""
     },
     "ubicacion": {
@@ -3835,14 +4484,15 @@
     ],
     "momentoOperativo": "Recepción, inspección, almacenamiento, preparación y control de temperatura.",
     "secuencia": [
-      "Recepción",
-      "Inspección",
+      "Recepción de insumos",
+      "Inspección sanitaria",
       "Almacenamiento",
       "Preparación",
       "Control de temperatura"
     ],
-    "ilus": 64,
-    "zona": "planta"
+    "ilus": 96,
+    "zona": "planta",
+    "diagrama": "diagramas/control-de-calidad-e-inocuidad-alimentaria-aeroportuaria.webp"
   },
   {
     "id": "control-de-flujo-de-filas-y-gestion-de-abordaje-por-grupos",
@@ -3853,7 +4503,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Organiza el flujo de pasajeros en filas y coordina el abordaje de acuerdo con los grupos asignados.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ordena el abordaje por grupos para que sea más rápido y sin aglomeraciones en la puerta.",
       "general": ""
     },
     "ubicacion": {
@@ -3879,11 +4529,13 @@
     "momentoOperativo": "Formación de filas, verificación de documentos y abordaje por grupos.",
     "secuencia": [
       "Formación de filas",
+      "Llamado por grupos",
       "Verificación de documentos",
-      "Abordaje por grupos"
+      "Abordaje"
     ],
     "ilus": 42,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/control-de-flujo-de-filas-y-gestion-de-abordaje-por-grupos.webp"
   },
   {
     "id": "control-de-inventario-de-suministros-de-bar-y-alimentos",
@@ -3894,7 +4546,7 @@
     "subcategoria": "Coordinación y servicios en edificio terminal",
     "descripcion": {
       "queEs": "Registra y supervisa las existencias de alimentos, bebidas y suministros utilizados durante los vuelos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene el control de alimentos y bebidas para que cada vuelo salga con lo necesario.",
       "general": ""
     },
     "ubicacion": {
@@ -3921,14 +4573,15 @@
     ],
     "momentoOperativo": "Recepción, almacenamiento, registro, surtido y reposición de suministros.",
     "secuencia": [
-      "Recepción",
+      "Recepción de insumos",
       "Almacenamiento",
-      "Registro",
-      "Surtido",
-      "Reposición de suministros"
+      "Registro de inventario",
+      "Surtido por vuelo",
+      "Reposición"
     ],
-    "ilus": 64,
-    "zona": "planta"
+    "ilus": 88,
+    "zona": "planta",
+    "diagrama": "diagramas/control-de-inventario-de-suministros-de-bar-y-alimentos.webp"
   },
   {
     "id": "control-de-lista-de-espera",
@@ -3939,7 +4592,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Administra los pasajeros que esperan disponibilidad de lugares en un vuelo cuando no existe confirmación inmediata.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Aprovecha los asientos que quedan libres asignándolos a pasajeros en espera.",
       "general": ""
     },
     "ubicacion": {
@@ -3964,13 +4617,14 @@
     ],
     "momentoOperativo": "Registro, actualización, asignación de lugares y confirmación de embarque.",
     "secuencia": [
-      "Registro",
-      "Actualización",
+      "Registro en lista de espera",
+      "Actualización de disponibilidad",
       "Asignación de lugares",
       "Confirmación de embarque"
     ],
-    "ilus": 94,
-    "zona": "terminal"
+    "ilus": 38,
+    "zona": "terminal",
+    "diagrama": "diagramas/control-de-lista-de-espera.webp"
   },
   {
     "id": "control-de-tiempos-de-turno-de-aeronave",
@@ -3981,7 +4635,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Supervisa los tiempos de las actividades realizadas a una aeronave durante su permanencia en tierra.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Controla los tiempos de la escala para que la aeronave salga puntual en su siguiente vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -4009,13 +4663,13 @@
     "secuencia": [
       "Coordinación de llegada",
       "Descarga",
-      "Limpieza",
-      "Abastecimiento",
-      "Carga",
-      "Salida"
+      "Limpieza y servicios",
+      "Carga y embarque",
+      "Salida a tiempo"
     ],
     "ilus": 8,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/control-de-tiempos-de-turno-de-aeronave.webp"
   },
   {
     "id": "descongelamiento-y-deshielo-de-aeronave",
@@ -4026,7 +4680,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Elimina hielo, nieve o escarcha de las superficies de la aeronave y evita su acumulación antes del vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Retira hielo y nieve de la aeronave para que vuele con seguridad en clima frío.",
       "general": ""
     },
     "ubicacion": {
@@ -4052,13 +4706,14 @@
     ],
     "momentoOperativo": "Inspección, aplicación de fluidos, verificación de superficies y liberación para el vuelo.",
     "secuencia": [
-      "Inspección",
+      "Inspección de superficies",
       "Aplicación de fluidos",
-      "Verificación de superficies",
+      "Verificación final",
       "Liberación para el vuelo"
     ],
     "ilus": 66,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/descongelamiento-y-deshielo-de-aeronave.webp"
   },
   {
     "id": "desembarque-y-retiro-de-desechos-de-catering",
@@ -4069,7 +4724,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Retira de la aeronave los residuos y materiales desechables generados durante el servicio de alimentos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Retira los restos de catering de la aeronave de forma segura y sanitaria.",
       "general": ""
     },
     "ubicacion": {
@@ -4096,14 +4751,15 @@
     ],
     "momentoOperativo": "Recolección, separación, retiro, traslado y disposición de residuos.",
     "secuencia": [
-      "Recolección",
-      "Separación",
-      "Retiro",
+      "Recolección a bordo",
+      "Separación de residuos",
+      "Retiro de la aeronave",
       "Traslado",
-      "Disposición de residuos"
+      "Disposición final"
     ],
-    "ilus": 64,
-    "zona": "plataforma"
+    "ilus": 130,
+    "zona": "plataforma",
+    "diagrama": "diagramas/desembarque-y-retiro-de-desechos-de-catering.webp"
   },
   {
     "id": "drenado-y-extraccion-de-combustible",
@@ -4114,7 +4770,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Extrae o retira combustible de los tanques de la aeronave cuando se requiere por mantenimiento, seguridad u operación.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Extrae combustible de la aeronave cuando se requiere por mantenimiento o contaminación.",
       "general": ""
     },
     "ubicacion": {
@@ -4143,13 +4799,14 @@
     "momentoOperativo": "Autorización, conexión, extracción, almacenamiento o disposición controlada y verificación.",
     "secuencia": [
       "Autorización",
-      "Conexión",
+      "Conexión del equipo",
       "Extracción",
-      "Almacenamiento o disposición controlada",
+      "Almacenamiento o disposición",
       "Verificación"
     ],
     "ilus": 73,
-    "zona": "combustible"
+    "zona": "combustible",
+    "diagrama": "diagramas/drenado-y-extraccion-de-combustible.webp"
   },
   {
     "id": "elaboracion-de-hojas-de-peso-y-balance",
@@ -4160,7 +4817,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Calcula y registra el peso de la aeronave y la distribución de la carga para garantizar su equilibrio antes del vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Calcula cómo se distribuye el peso en la aeronave para que vuele estable y segura.",
       "general": ""
     },
     "ubicacion": {
@@ -4187,12 +4844,13 @@
     "momentoOperativo": "Recopilación de pesos, distribución de carga, cálculo del centro de gravedad y elaboración de la hoja de carga.",
     "secuencia": [
       "Recopilación de pesos",
-      "Distribución de carga",
+      "Distribución de la carga",
       "Cálculo del centro de gravedad",
-      "Elaboración de la hoja de carga"
+      "Hoja de peso y balance"
     ],
     "ilus": 68,
-    "zona": "control"
+    "zona": "control",
+    "diagrama": "diagramas/elaboracion-de-hojas-de-peso-y-balance.webp"
   },
   {
     "id": "embarque-y-desembarque-por-escaleras-mecanicas-portatiles",
@@ -4203,7 +4861,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en permitir el ascenso y descenso de pasajeros entre la aeronave y la plataforma mediante escaleras móviles, principalmente cuando la aeronave se encuentra en una posición remota o no dispone de pasarela telescópica",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite subir y bajar pasajeros en posiciones remotas, sin pasillo telescópico.",
       "general": ""
     },
     "ubicacion": {
@@ -4231,15 +4889,15 @@
     ],
     "momentoOperativo": "Se verifica que la aeronave esté estacionada y asegurada, se inspeccionan las escaleras, se posicionan junto a la puerta de la aeronave y se aseguran antes de permitir el ascenso o descenso de pasajeros. Al finalizar, se retiran siguiendo los procedimientos de seguridad.",
     "secuencia": [
-      "Se verifica que la aeronave esté estacionada",
-      "Asegurada",
-      "Se inspeccionan las escaleras",
-      "Se posicionan junto a la puerta de la aeronave",
-      "Se aseguran antes de permitir el ascenso o descenso de pasajeros. Al finalizar",
-      "Se retiran siguiendo los procedimientos de seguridad"
+      "Verificación de aeronave asegurada",
+      "Inspección de escaleras",
+      "Posicionamiento en la puerta",
+      "Ascenso o descenso",
+      "Retiro de escaleras"
     ],
     "ilus": 53,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/embarque-y-desembarque-por-escaleras-mecanicas-portatiles.webp"
   },
   {
     "id": "emision-de-pases-de-abordar-y-etiquetas-de-equipaje",
@@ -4250,7 +4908,7 @@
     "subcategoria": "Coordinación y servicios en edificio terminal",
     "descripcion": {
       "queEs": "Consiste en registrar al pasajero en un vuelo, emitir su pase de abordar y generar etiquetas para identificar y dar seguimiento al equipaje documentado.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Entrega al pasajero su pase de abordar y etiqueta su equipaje para que llegue al destino correcto.",
       "general": ""
     },
     "ubicacion": {
@@ -4277,17 +4935,15 @@
     ],
     "momentoOperativo": "Se verifica la reservación y los documentos del pasajero, se confirma su vuelo, se emite el pase de abordar y, cuando documenta equipaje, se pesa, registra e imprime la etiqueta correspondiente para identificarlo y enviarlo al sistema de manejo de equipaje.",
     "secuencia": [
-      "Se verifica la reservación",
-      "Los documentos del pasajero",
-      "Se confirma su vuelo",
-      "Se emite el pase de abordar y",
-      "Cuando documenta equipaje",
-      "Se pesa",
-      "Registra e imprime la etiqueta correspondiente para identificarlo",
-      "Enviarlo al sistema de manejo de equipaje"
+      "Verificación de reservación",
+      "Revisión de documentos",
+      "Emisión del pase",
+      "Pesaje y etiquetado",
+      "Envío al BHS"
     ],
-    "ilus": 30,
-    "zona": "terminal"
+    "ilus": 82,
+    "zona": "terminal",
+    "diagrama": "diagramas/emision-de-pases-de-abordar-y-etiquetas-de-equipaje.webp"
   },
   {
     "id": "empaque-de-raciones-para-tripulantes",
@@ -4298,7 +4954,7 @@
     "subcategoria": "Coordinación y servicios en edificio terminal",
     "descripcion": {
       "queEs": "Consiste en preparar, empacar y organizar los alimentos destinados a los pilotos y demás integrantes de la tripulación durante el vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Prepara las comidas de la tripulación de forma higiénica y lista para el vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -4328,13 +4984,13 @@
     "secuencia": [
       "Recepción de alimentos",
       "Preparación",
-      "Porcionado",
-      "Empaque",
+      "Porcionado y empaque",
       "Etiquetado",
-      "Entrega para su traslado a la aeronave"
+      "Entrega a la aeronave"
     ],
-    "ilus": 64,
-    "zona": "planta"
+    "ilus": 122,
+    "zona": "planta",
+    "diagrama": "diagramas/empaque-de-raciones-para-tripulantes.webp"
   },
   {
     "id": "entrega-de-equipaje-en-bandas-de-reclamo-de-llegada",
@@ -4345,7 +5001,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en trasladar y colocar el equipaje de los pasajeros en las bandas correspondientes del área de llegadas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Entrega el equipaje al pasajero en la banda correcta de llegadas.",
       "general": ""
     },
     "ubicacion": {
@@ -4372,14 +5028,14 @@
     ],
     "momentoOperativo": "Descarga, clasificación, traslado, identificación y colocación del equipaje en la banda correspondiente.",
     "secuencia": [
-      "Descarga",
+      "Descarga de la aeronave",
       "Clasificación",
       "Traslado",
-      "Identificación",
-      "Colocación del equipaje en la banda correspondiente"
+      "Colocación en la banda"
     ],
     "ilus": 31,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/entrega-de-equipaje-en-bandas-de-reclamo-de-llegada.webp"
   },
   {
     "id": "estiba-y-abordaje-de-carros-de-servicio",
@@ -4390,7 +5046,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Consiste en organizar, cargar y trasladar los carros con alimentos, bebidas y suministros necesarios para atender a los pasajeros durante el vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Carga los carros de servicio a bordo para que la tripulación atienda a los pasajeros.",
       "general": ""
     },
     "ubicacion": {
@@ -4417,14 +5073,15 @@
     ],
     "momentoOperativo": "Preparación, distribución, carga, verificación y entrega de los carros a la aeronave.",
     "secuencia": [
-      "Preparación",
-      "Distribución",
-      "Carga",
+      "Preparación de carros",
+      "Distribución por vuelo",
+      "Carga en camión",
       "Verificación",
-      "Entrega de los carros a la aeronave"
+      "Entrega a la aeronave"
     ],
-    "ilus": 64,
-    "zona": "plataforma"
+    "ilus": 49,
+    "zona": "plataforma",
+    "diagrama": "diagramas/estiba-y-abordaje-de-carros-de-servicio.webp"
   },
   {
     "id": "inspeccion-visual-exterior-pre-post-vuelo",
@@ -4435,7 +5092,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en revisar visualmente el exterior de la aeronave antes y después del vuelo para detectar daños o anomalías visibles.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Detecta daños o anomalías visibles en la aeronave antes y después de cada vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -4461,12 +5118,14 @@
     ],
     "momentoOperativo": "Revisión visual, registro de observaciones y comunicación de cualquier anomalía al área de mantenimiento.",
     "secuencia": [
+      "Recorrido exterior",
       "Revisión visual",
       "Registro de observaciones",
-      "Comunicación de cualquier anomalía al área de mantenimiento"
+      "Aviso a mantenimiento"
     ],
-    "ilus": 74,
-    "zona": "plataforma"
+    "ilus": 100,
+    "zona": "plataforma",
+    "diagrama": "diagramas/inspeccion-visual-exterior-pre-post-vuelo.webp"
   },
   {
     "id": "inspeccion-y-mantenimiento-de-linea",
@@ -4477,7 +5136,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Comprende las revisiones y trabajos de mantenimiento necesarios para conservar la aeronave en condiciones seguras de operación.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene la aeronave en condición de vuelo entre operaciones, corrigiendo fallas menores.",
       "general": ""
     },
     "ubicacion": {
@@ -4508,10 +5167,11 @@
       "Identificación de fallas",
       "Mantenimiento autorizado",
       "Registro de trabajos",
-      "Liberación de la aeronave por personal facultado"
+      "Liberación de la aeronave"
     ],
     "ilus": 74,
-    "zona": "hangares"
+    "zona": "hangares",
+    "diagrama": "diagramas/inspeccion-y-mantenimiento-de-linea.webp"
   },
   {
     "id": "instalacion-de-cubiertas-de-tubos-pitot-y-sensores-de-aire",
@@ -4522,7 +5182,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Consiste en colocar cubiertas protectoras en los tubos Pitot y sensores de aire para evitar la entrada de polvo, insectos y otros elementos.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Protege los tubos pitot y sensores de polvo, insectos o agua mientras la aeronave está estacionada.",
       "general": ""
     },
     "ubicacion": {
@@ -4547,12 +5207,14 @@
     ],
     "momentoOperativo": "Colocación y control de las cubiertas durante el estacionamiento, con verificación documentada de su retiro antes de liberar la aeronave para el vuelo",
     "secuencia": [
-      "Colocación",
-      "Control de las cubiertas durante el estacionamiento",
-      "Con verificación documentada de su retiro antes de liberar la aeronave para el vuelo"
+      "Colocación de cubiertas",
+      "Control durante el estacionamiento",
+      "Retiro antes del vuelo",
+      "Verificación documentada"
     ],
-    "ilus": 74,
-    "zona": "plataforma"
+    "ilus": 75,
+    "zona": "plataforma",
+    "diagrama": "diagramas/instalacion-de-cubiertas-de-tubos-pitot-y-sensores-de-aire.webp"
   },
   {
     "id": "lavado-y-esterilizacion-de-vajilla-y-equipo-de-vuelo",
@@ -4563,7 +5225,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en lavar, desinfectar y preparar la vajilla y los utensilios utilizados durante el servicio de alimentos a bordo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Deja la vajilla y el equipo de vuelo limpios y desinfectados para su siguiente uso.",
       "general": ""
     },
     "ubicacion": {
@@ -4592,16 +5254,15 @@
     ],
     "momentoOperativo": "Recepción, separación, lavado, desinfección, secado, inspección y almacenamiento del equipo.",
     "secuencia": [
-      "Recepción",
+      "Recepción del equipo",
       "Separación",
-      "Lavado",
-      "Desinfección",
-      "Secado",
-      "Inspección",
-      "Almacenamiento del equipo"
+      "Lavado y desinfección",
+      "Secado e inspección",
+      "Almacenamiento"
     ],
     "ilus": 64,
-    "zona": "planta"
+    "zona": "planta",
+    "diagrama": "diagramas/lavado-y-esterilizacion-de-vajilla-y-equipo-de-vuelo.webp"
   },
   {
     "id": "limpieza-interior-de-cabina-de-pasajeros",
@@ -4612,7 +5273,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en limpiar y ordenar el interior de la aeronave para mantener un espacio higiénico y agradable para los pasajeros",
-      "paraQueSirve": "",
+      "paraQueSirve": "Deja la cabina limpia y en orden para recibir a los siguientes pasajeros.",
       "general": ""
     },
     "ubicacion": {
@@ -4639,14 +5300,14 @@
     "momentoOperativo": "Recolección de residuos, limpieza de asientos, mesas, pisos, baños y revisión final de la cabina.",
     "secuencia": [
       "Recolección de residuos",
-      "Limpieza de asientos",
-      "Mesas",
-      "Pisos",
-      "Baños",
-      "Revisión final de la cabina"
+      "Limpieza de asientos y mesas",
+      "Limpieza de pisos",
+      "Limpieza de baños",
+      "Revisión final"
     ],
     "ilus": 62,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/limpieza-interior-de-cabina-de-pasajeros.webp"
   },
   {
     "id": "limpieza-profunda-e-higienizacion-de-aeronaves",
@@ -4657,7 +5318,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en realizar una limpieza detallada y desinfección de las diferentes áreas interiores de la aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Higieniza a fondo la aeronave para eliminar suciedad acumulada y agentes infecciosos.",
       "general": ""
     },
     "ubicacion": {
@@ -4684,14 +5345,15 @@
     ],
     "momentoOperativo": "Evaluación de las áreas, limpieza profunda, desinfección de superficies, eliminación de residuos y revisión final.",
     "secuencia": [
-      "Evaluación de las áreas",
+      "Evaluación de áreas",
       "Limpieza profunda",
       "Desinfección de superficies",
-      "Eliminación de residuos",
+      "Retiro de residuos",
       "Revisión final"
     ],
     "ilus": 63,
-    "zona": "hangares"
+    "zona": "hangares",
+    "diagrama": "diagramas/limpieza-profunda-e-higienizacion-de-aeronaves.webp"
   },
   {
     "id": "manejo-de-animales-vivos",
@@ -4702,7 +5364,7 @@
     "subcategoria": "Coordinación y servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en recibir, revisar, trasladar y entregar animales vivos para su transporte aéreo, procurando su bienestar y seguridad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Transporta animales vivos en condiciones seguras y cumpliendo los requisitos sanitarios.",
       "general": ""
     },
     "ubicacion": {
@@ -4728,15 +5390,15 @@
     ],
     "momentoOperativo": "Recepción, verificación documental, identificación, revisión de condiciones de transporte, traslado y entrega del animal",
     "secuencia": [
-      "Recepción",
+      "Recepción del animal",
       "Verificación documental",
-      "Identificación",
-      "Revisión de condiciones de transporte",
+      "Revisión de condiciones",
       "Traslado",
-      "Entrega del animal"
+      "Entrega en destino"
     ],
-    "ilus": 90,
-    "zona": "carga"
+    "ilus": 105,
+    "zona": "carga",
+    "diagrama": "diagramas/manejo-de-animales-vivos.webp"
   },
   {
     "id": "manejo-de-equipaje-sobredimensionado-o-especial",
@@ -4747,7 +5409,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Consiste en recibir, identificar y transportar equipaje que por su tamaño, peso o características requiere un manejo especial.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Maneja equipaje voluminoso o frágil por un circuito especial para evitar daños.",
       "general": ""
     },
     "ubicacion": {
@@ -4774,14 +5436,14 @@
     ],
     "momentoOperativo": "Se recibe, identifica, etiqueta y transporta el equipaje hasta la aeronave, evitando daños.",
     "secuencia": [
-      "Se recibe",
-      "Identifica",
-      "Etiqueta",
-      "Transporta el equipaje hasta la aeronave",
-      "Evitando daños"
+      "Recepción",
+      "Identificación y etiquetado",
+      "Traslado especial",
+      "Carga en la aeronave"
     ],
-    "ilus": 87,
-    "zona": "terminal"
+    "ilus": 48,
+    "zona": "terminal",
+    "diagrama": "diagramas/manejo-de-equipaje-sobredimensionado-o-especial.webp"
   },
   {
     "id": "manejo-de-mercancias-peligrosas",
@@ -4792,7 +5454,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Consiste en identificar, clasificar y manejar materiales que pueden representar riesgos para las personas, aeronaves o instalaciones.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite transportar mercancías peligrosas cumpliendo las normas para que no pongan en riesgo el vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -4817,14 +5479,15 @@
     ],
     "momentoOperativo": "Se revisa la mercancía, se verifica su clasificación, embalaje, etiquetado y documentación antes de su transporte.",
     "secuencia": [
-      "Se revisa la mercancía",
-      "Se verifica su clasificación",
-      "Embalaje",
-      "Etiquetado",
-      "Documentación antes de su transporte"
+      "Revisión de la mercancía",
+      "Verificación de clasificación",
+      "Embalaje y etiquetado",
+      "Documentación",
+      "Aceptación para transporte"
     ],
-    "ilus": 90,
-    "zona": "carga"
+    "ilus": 106,
+    "zona": "carga",
+    "diagrama": "diagramas/manejo-de-mercancias-peligrosas.webp"
   },
   {
     "id": "operacion-de-montacargas-y-elevadores-de-carga",
@@ -4835,7 +5498,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Consiste en conectar el edificio terminal con la aeronave para permitir el embarque y desembarque de pasajeros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mueve y eleva carga pesada de forma segura entre almacenes, vehículos y aeronaves.",
       "general": ""
     },
     "ubicacion": {
@@ -4861,12 +5524,15 @@
     ],
     "momentoOperativo": "Se verifica la posición de la aeronave, se aproxima la pasarela y se comprueba su conexión antes del acceso.",
     "secuencia": [
-      "Se verifica la posición de la aeronave",
-      "Se aproxima la pasarela",
-      "Se comprueba su conexión antes del acceso"
+      "Inspección del equipo",
+      "Verificación de la carga",
+      "Levantamiento y traslado",
+      "Colocación segura",
+      "Registro de la operación"
     ],
-    "ilus": 91,
-    "zona": "carga"
+    "ilus": 90,
+    "zona": "carga",
+    "diagrama": "diagramas/operacion-de-montacargas-y-elevadores-de-carga.webp"
   },
   {
     "id": "operacion-de-pasillos-de-acceso-a-aeronaves",
@@ -4877,7 +5543,7 @@
     "subcategoria": "Coordinación y servicios en edificio terminal",
     "descripcion": {
       "queEs": "Conectar el edificio terminal con la aeronave para permitir el embarque y desembarque de pasajeros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Permite el paso directo de pasajeros entre la terminal y la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -4903,12 +5569,14 @@
     ],
     "momentoOperativo": "Se verifica la posición de la aeronave, se aproxima la pasarela y se comprueba su conexión antes del acceso.",
     "secuencia": [
-      "Se verifica la posición de la aeronave",
-      "Se aproxima la pasarela",
-      "Se comprueba su conexión antes del acceso"
+      "Verificación de posición",
+      "Aproximación de la pasarela",
+      "Comprobación de conexión",
+      "Paso de pasajeros"
     ],
-    "ilus": 42,
-    "zona": "terminal"
+    "ilus": 35,
+    "zona": "terminal",
+    "diagrama": "diagramas/operacion-de-pasillos-de-acceso-a-aeronaves.webp"
   },
   {
     "id": "pesaje-y-balance-de-pallets-y-contenedores-de-carga",
@@ -4919,7 +5587,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Pesar y distribuir correctamente la carga para mantener el equilibrio y la estabilidad de la aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Confirma el peso real de pallets y contenedores para calcular el balance de la aeronave.",
       "general": ""
     },
     "ubicacion": {
@@ -4946,12 +5614,14 @@
     ],
     "momentoOperativo": "Se pesa la carga, se verifica su distribución y se registra la información para elaborar el balance de la aeronave.",
     "secuencia": [
-      "Se pesa la carga",
-      "Se verifica su distribución",
-      "Se registra la información para elaborar el balance de la aeronave"
+      "Pesaje de la carga",
+      "Verificación de distribución",
+      "Registro de datos",
+      "Envío a peso y balance"
     ],
     "ilus": 29,
-    "zona": "carga"
+    "zona": "carga",
+    "diagrama": "diagramas/pesaje-y-balance-de-pallets-y-contenedores-de-carga.webp"
   },
   {
     "id": "planificacion-y-despacho-de-vuelo",
@@ -4962,7 +5632,7 @@
     "subcategoria": "Navegación aérea",
     "descripcion": {
       "queEs": "Preparar y coordinar la información necesaria para que un vuelo se realice de manera segura y eficiente.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Prepara cada vuelo con la información y documentos necesarios antes de autorizar su salida.",
       "general": ""
     },
     "ubicacion": {
@@ -4988,14 +5658,15 @@
     ],
     "momentoOperativo": "Se revisan las condiciones meteorológicas, ruta, combustible, peso y documentación antes de autorizar la salida.",
     "secuencia": [
-      "Se revisan las condiciones meteorológicas",
-      "Ruta",
-      "Combustible",
-      "Peso",
-      "Documentación antes de autorizar la salida"
+      "Revisión meteorológica",
+      "Planeación de ruta",
+      "Cálculo de combustible",
+      "Peso y documentación",
+      "Despacho del vuelo"
     ],
-    "ilus": 68,
-    "zona": "control"
+    "ilus": 81,
+    "zona": "control",
+    "diagrama": "diagramas/planificacion-y-despacho-de-vuelo.webp"
   },
   {
     "id": "posicionamiento-de-calzos-y-conos-de-seguridad",
@@ -5006,7 +5677,7 @@
     "subcategoria": "Seguridad operacional",
     "descripcion": {
       "queEs": "Consiste en colocar calzos en las ruedas y conos alrededor de la aeronave para prevenir movimientos y señalar zonas de seguridad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Inmoviliza la aeronave y delimita su área de seguridad mientras está estacionada.",
       "general": ""
     },
     "ubicacion": {
@@ -5031,12 +5702,14 @@
     ],
     "momentoOperativo": "Después de estacionar la aeronave, se colocan los calzos y conos en los puntos establecidos.",
     "secuencia": [
-      "Después de estacionar la aeronave",
-      "Se colocan los calzos",
-      "Conos en los puntos establecidos"
+      "Aeronave estacionada",
+      "Colocación de calzos",
+      "Colocación de conos",
+      "Retiro antes de la salida"
     ],
     "ilus": 54,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/posicionamiento-de-calzos-y-conos-de-seguridad.webp"
   },
   {
     "id": "preparacion-y-suministro-de-alimentos-y-bebidas-para-vuelos",
@@ -5047,7 +5720,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en preparar, organizar y entregar alimentos y bebidas que serán utilizados durante el vuelo.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Prepara y entrega los alimentos y bebidas que se sirven a bordo.",
       "general": ""
     },
     "ubicacion": {
@@ -5073,12 +5746,14 @@
     ],
     "momentoOperativo": "Se preparan los alimentos, se conservan en condiciones adecuadas y se transportan hasta la aeronave.",
     "secuencia": [
-      "Se preparan los alimentos",
-      "Se conservan en condiciones adecuadas",
-      "Se transportan hasta la aeronave"
+      "Preparación de alimentos",
+      "Conservación en frío",
+      "Carga en camiones",
+      "Entrega a la aeronave"
     ],
     "ilus": 64,
-    "zona": "planta"
+    "zona": "planta",
+    "diagrama": "diagramas/preparacion-y-suministro-de-alimentos-y-bebidas-para-vuelos.webp"
   },
   {
     "id": "rastreo-de-equipaje-demorado-o-extraviado",
@@ -5089,7 +5764,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Consiste en localizar y dar seguimiento al equipaje que no llegó con el pasajero o que fue extraviado.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Localiza y devuelve el equipaje demorado o extraviado a su dueño.",
       "general": ""
     },
     "ubicacion": {
@@ -5115,13 +5790,14 @@
     ],
     "momentoOperativo": "Se registra el reporte, se rastrea el equipaje y se coordina su recuperación y entrega al pasajero.",
     "secuencia": [
-      "Se registra el reporte",
-      "Se rastrea el equipaje",
-      "Se coordina su recuperación",
+      "Registro del reporte",
+      "Rastreo del equipaje",
+      "Coordinación de recuperación",
       "Entrega al pasajero"
     ],
     "ilus": 83,
-    "zona": "terminal"
+    "zona": "terminal",
+    "diagrama": "diagramas/rastreo-de-equipaje-demorado-o-extraviado.webp"
   },
   {
     "id": "recepcion-y-maniobra-de-carga",
@@ -5132,7 +5808,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Consiste en recibir, revisar, clasificar y trasladar mercancías que serán transportadas por vía aérea.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Recibe y prepara la carga para que viaje con su documentación completa.",
       "general": ""
     },
     "ubicacion": {
@@ -5159,13 +5835,14 @@
     ],
     "momentoOperativo": "Se recibe la mercancía, se verifica su documentación, se registra y se prepara para su traslado.",
     "secuencia": [
-      "Se recibe la mercancía",
-      "Se verifica su documentación",
-      "Se registra",
-      "Se prepara para su traslado"
+      "Recepción de mercancía",
+      "Verificación documental",
+      "Registro",
+      "Preparación para traslado"
     ],
     "ilus": 50,
-    "zona": "carga"
+    "zona": "carga",
+    "diagrama": "diagramas/recepcion-y-maniobra-de-carga.webp"
   },
   {
     "id": "remolque-y-empuje-de-aeronaves",
@@ -5176,7 +5853,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en mover las aeronaves desde su posición de estacionamiento mediante tractores especializados.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mueve la aeronave en tierra sin usar sus motores, para sacarla de la posición o llevarla al hangar.",
       "general": ""
     },
     "ubicacion": {
@@ -5201,13 +5878,14 @@
     ],
     "momentoOperativo": "Se verifica el área, se conecta el equipo y se mueve la aeronave siguiendo las instrucciones del personal autorizado.",
     "secuencia": [
-      "Se verifica el área",
-      "Se conecta el equipo",
-      "Se mueve la aeronave siguiendo las instrucciones del personal autorizado"
+      "Verificación del área",
+      "Conexión del tractor",
+      "Empuje o remolque",
+      "Desconexión"
     ],
     "ilus": 43,
     "zona": "rodaje",
-    "diagrama": "diagramas/remolque-y-empuje-de-aeronaves.svg"
+    "diagrama": "diagramas/remolque-y-empuje-de-aeronaves.webp"
   },
   {
     "id": "resguardo-y-escolta-de-valores-y-mercancias-sensibles",
@@ -5218,7 +5896,7 @@
     "subcategoria": "Seguridad",
     "descripcion": {
       "queEs": "Consiste en proteger y vigilar el traslado de dinero, documentos y mercancías de alto valor.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Protege valores y mercancías sensibles con custodia y control durante todo su traslado.",
       "general": ""
     },
     "ubicacion": {
@@ -5243,13 +5921,14 @@
     ],
     "momentoOperativo": "Se verifica la mercancía, se controla su acceso y se realiza el traslado bajo vigilancia y registro.",
     "secuencia": [
-      "Se verifica la mercancía",
-      "Se controla su acceso",
-      "Se realiza el traslado bajo vigilancia",
-      "Registro"
+      "Verificación de la mercancía",
+      "Control de acceso",
+      "Traslado vigilado",
+      "Registro de entrega"
     ],
-    "ilus": 89,
-    "zona": "carga"
+    "ilus": 116,
+    "zona": "carga",
+    "diagrama": "diagramas/resguardo-y-escolta-de-valores-y-mercancias-sensibles.webp"
   },
   {
     "id": "retiro-y-disposicion-de-basura-comercial-de-cabina",
@@ -5260,7 +5939,7 @@
     "subcategoria": "Gestión de residuos",
     "descripcion": {
       "queEs": "Consiste en retirar y separar los residuos generados por los servicios comerciales y alimentos consumidos dentro de la aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Retira la basura de la cabina y la separa para su disposición correcta.",
       "general": ""
     },
     "ubicacion": {
@@ -5285,12 +5964,14 @@
     ],
     "momentoOperativo": "Se recolectan los residuos, se separan según su tipo y se trasladan a las áreas autorizadas para su disposición.",
     "secuencia": [
-      "Se recolectan los residuos",
-      "Se separan según su tipo",
-      "Se trasladan a las áreas autorizadas para su disposición"
+      "Recolección a bordo",
+      "Separación por tipo",
+      "Traslado",
+      "Disposición autorizada"
     ],
     "ilus": 113,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/retiro-y-disposicion-de-basura-comercial-de-cabina.webp"
   },
   {
     "id": "servicios-de-agua-potable-a-la-aeronave",
@@ -5301,7 +5982,7 @@
     "subcategoria": "Servicios en plataforma",
     "descripcion": {
       "queEs": "Consiste en suministrar agua potable a los depósitos de la aeronave para el uso de pasajeros y tripulación.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Abastece agua potable a la aeronave sin riesgo de contaminación.",
       "general": ""
     },
     "ubicacion": {
@@ -5327,12 +6008,14 @@
     ],
     "momentoOperativo": "Se verifica la calidad del agua, se conecta el equipo y se realiza el abastecimiento evitando cualquier contaminación.",
     "secuencia": [
-      "Se verifica la calidad del agua",
-      "Se conecta el equipo",
-      "Se realiza el abastecimiento evitando cualquier contaminación"
+      "Verificación de calidad",
+      "Conexión del equipo",
+      "Abastecimiento",
+      "Desconexión"
     ],
     "ilus": 60,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/servicios-de-agua-potable-a-la-aeronave.webp"
   },
   {
     "id": "servicio-de-atencion-al-sistema-de-drenaje-y-residuos-biologicos",
@@ -5343,7 +6026,7 @@
     "subcategoria": "Gestión de residuos",
     "descripcion": {
       "queEs": "Consiste en vaciar, limpiar y dar mantenimiento a los depósitos de aguas residuales y desechos de los sanitarios de la aeronave.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Vacía los sanitarios de la aeronave y trata los desechos de forma higiénica.",
       "general": ""
     },
     "ubicacion": {
@@ -5369,13 +6052,14 @@
     ],
     "momentoOperativo": "Se conecta el equipo, se extraen los residuos, se limpia el sistema y se trasladan los desechos para su tratamiento.",
     "secuencia": [
-      "Se conecta el equipo",
-      "Se extraen los residuos",
-      "Se limpia el sistema",
-      "Se trasladan los desechos para su tratamiento"
+      "Conexión del equipo",
+      "Extracción de residuos",
+      "Limpieza del sistema",
+      "Traslado a tratamiento"
     ],
     "ilus": 61,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/servicio-de-atencion-al-sistema-de-drenaje-y-residuos-biologicos.webp"
   },
   {
     "id": "transporte-de-pasajeros-en-autobus-de-plataforma",
@@ -5386,7 +6070,7 @@
     "subcategoria": "Atención al pasajero",
     "descripcion": {
       "queEs": "Consiste en trasladar pasajeros entre la terminal y las aeronaves que se encuentran en posiciones remotas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Traslada pasajeros entre la terminal y aeronaves en posiciones remotas.",
       "general": ""
     },
     "ubicacion": {
@@ -5412,12 +6096,14 @@
     ],
     "momentoOperativo": "Se coordina el abordaje, se verifica la cantidad de pasajeros y se realiza el traslado por rutas autorizadas.",
     "secuencia": [
-      "Se coordina el abordaje",
-      "Se verifica la cantidad de pasajeros",
-      "Se realiza el traslado por rutas autorizadas"
+      "Coordinación del abordaje",
+      "Conteo de pasajeros",
+      "Traslado por ruta autorizada",
+      "Descenso junto a la aeronave"
     ],
     "ilus": 92,
-    "zona": "plataforma"
+    "zona": "plataforma",
+    "diagrama": "diagramas/transporte-de-pasajeros-en-autobus-de-plataforma.webp"
   },
   {
     "id": "transporte-y-resguardo-de-productos-perecederos",
@@ -5428,7 +6114,7 @@
     "subcategoria": "Manejo de carga",
     "descripcion": {
       "queEs": "Consiste en almacenar y transportar productos que requieren temperaturas controladas para conservar su calidad.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Conserva la cadena de frío de productos perecederos para que lleguen en buen estado.",
       "general": ""
     },
     "ubicacion": {
@@ -5454,13 +6140,14 @@
     ],
     "momentoOperativo": "Se reciben los productos, se verifica su temperatura, se almacenan y se trasladan manteniendo la cadena de frío.",
     "secuencia": [
-      "Se reciben los productos",
-      "Se verifica su temperatura",
-      "Se almacenan",
-      "Se trasladan manteniendo la cadena de frío"
+      "Recepción de productos",
+      "Verificación de temperatura",
+      "Almacenamiento en frío",
+      "Traslado refrigerado"
     ],
     "ilus": 89,
-    "zona": "carga"
+    "zona": "carga",
+    "diagrama": "diagramas/transporte-y-resguardo-de-productos-perecederos.webp"
   },
   {
     "id": "administracion-de-sala-de-descanso-para-tripulaciones",
@@ -5471,7 +6158,7 @@
     "subcategoria": "Apoyo y coordinación aerolíneas",
     "descripcion": {
       "queEs": "Gestión y operación de salas de descanso destinadas a tripulaciones de aerolíneas.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ofrece a las tripulaciones un espacio para descansar entre vuelos y cumplir sus tiempos de descanso.",
       "general": ""
     },
     "ubicacion": {
@@ -5498,7 +6185,15 @@
     ],
     "momentoOperativo": "Continuo o por turnos según los horarios de las tripulaciones.",
     "ilus": 38,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Solicitud de la aerolínea",
+      "Asignación de espacio",
+      "Control de acceso",
+      "Limpieza y mantenimiento",
+      "Registro de uso"
+    ],
+    "diagrama": "diagramas/administracion-de-sala-de-descanso-para-tripulaciones.webp"
   },
   {
     "id": "alquiler-de-carritos-porta-equipaje",
@@ -5509,7 +6204,7 @@
     "subcategoria": "Servicio al pasajero",
     "descripcion": {
       "queEs": "Suministro y alquiler de carritos para el transporte de equipaje dentro de la terminal.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Facilita al pasajero mover su equipaje dentro de la terminal y genera un ingreso al aeropuerto.",
       "general": ""
     },
     "ubicacion": {
@@ -5535,7 +6230,15 @@
     ],
     "momentoOperativo": "Continuo durante el horario de operación de la terminal.",
     "ilus": 28,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Distribución de carritos",
+      "Renta o liberación",
+      "Uso por el pasajero",
+      "Recolección",
+      "Mantenimiento"
+    ],
+    "diagrama": "diagramas/alquiler-de-carritos-porta-equipaje.webp"
   },
   {
     "id": "atencion-a-pasajeros-vip-y-gestion-de-salas-vip",
@@ -5546,7 +6249,7 @@
     "subcategoria": "Servicios preferenciales y atención al pasajero",
     "descripcion": {
       "queEs": "Atención personalizada a pasajeros VIP y gestión de salas de espera preferenciales.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Da a pasajeros VIP una atención preferente y un espacio cómodo para esperar su vuelo.",
       "general": ""
     },
     "ubicacion": {
@@ -5574,7 +6277,15 @@
     ],
     "momentoOperativo": "Por vuelo o por membresía; horario según la operación de la terminal.",
     "ilus": 24,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Validación de acceso",
+      "Recepción del pasajero",
+      "Servicios en sala",
+      "Aviso de abordaje",
+      "Acompañamiento"
+    ],
+    "diagrama": "diagramas/atencion-a-pasajeros-vip-y-gestion-de-salas-vip.webp"
   },
   {
     "id": "cobro-de-sobreequipaje-y-servicios-adicionales",
@@ -5585,7 +6296,7 @@
     "subcategoria": "Servicio y coordinación en el edificio terminal",
     "descripcion": {
       "queEs": "Cobro de exceso de equipaje y venta de servicios adicionales de la aerolínea en mostradores.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Cobra el exceso de equipaje y vende servicios extra de la aerolínea al documentar.",
       "general": ""
     },
     "ubicacion": {
@@ -5612,7 +6323,15 @@
     ],
     "momentoOperativo": "Por vuelo o por pasajero; durante el proceso de documentación.",
     "ilus": 82,
-    "zona": "terminal"
+    "zona": "terminal",
+    "secuencia": [
+      "Pesaje del equipaje",
+      "Cálculo del excedente",
+      "Cobro",
+      "Emisión de comprobante",
+      "Etiquetado"
+    ],
+    "diagrama": "diagramas/cobro-de-sobreequipaje-y-servicios-adicionales.webp"
   },
   {
     "id": "control-de-arrendamiento-de-oficinas-para-lineas-aereas",
@@ -5623,7 +6342,7 @@
     "subcategoria": "Gestión inmobiliaria",
     "descripcion": {
       "queEs": "Administración y control de los espacios arrendados a las aerolíneas dentro del aeropuerto.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Administra los espacios rentados a aerolíneas para aprovecharlos y cobrar correctamente.",
       "general": ""
     },
     "ubicacion": {
@@ -5649,7 +6368,15 @@
     ],
     "momentoOperativo": "Según los términos del contrato de arrendamiento; generalmente a largo plazo.",
     "ilus": 157,
-    "zona": "comercios"
+    "zona": "comercios",
+    "secuencia": [
+      "Solicitud de espacio",
+      "Firma de contrato",
+      "Entrega del local",
+      "Cobro de rentas",
+      "Supervisión del uso"
+    ],
+    "diagrama": "diagramas/control-de-arrendamiento-de-oficinas-para-lineas-aereas.webp"
   },
   {
     "id": "operacion-de-estacionamientos-de-pasajeros-y-empleados",
@@ -5660,7 +6387,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Operación y control de los estacionamientos destinados a pasajeros y personal del aeropuerto.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Ofrece estacionamiento ordenado y seguro a pasajeros y empleados, con cobro controlado.",
       "general": ""
     },
     "ubicacion": {
@@ -5687,7 +6414,15 @@
     ],
     "momentoOperativo": "Servicio continuo las 24 horas.",
     "ilus": 37,
-    "zona": "tierra"
+    "zona": "tierra",
+    "secuencia": [
+      "Ingreso y boleto",
+      "Estacionamiento",
+      "Vigilancia",
+      "Cobro",
+      "Salida"
+    ],
+    "diagrama": "diagramas/operacion-de-estacionamientos-de-pasajeros-y-empleados.webp"
   },
   {
     "id": "reabastecimiento-de-carros-de-prensa-y-revistas",
@@ -5698,7 +6433,7 @@
     "subcategoria": "Edificio terminal",
     "descripcion": {
       "queEs": "Suministro y reabastecimiento de periódicos y revistas en los carros dispuestos en la terminal.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Mantiene disponibles periódicos y revistas para pasajeros en la terminal.",
       "general": ""
     },
     "ubicacion": {
@@ -5724,7 +6459,15 @@
     ],
     "momentoOperativo": "Por turno o según el flujo de pasajeros.",
     "ilus": 143,
-    "zona": "comercios"
+    "zona": "comercios",
+    "secuencia": [
+      "Recepción de publicaciones",
+      "Distribución a carros",
+      "Reabastecimiento",
+      "Retiro de ejemplares vencidos",
+      "Registro"
+    ],
+    "diagrama": "diagramas/reabastecimiento-de-carros-de-prensa-y-revistas.webp"
   },
   {
     "id": "servicios-de-transporte-terrestre-urbano",
@@ -5735,7 +6478,7 @@
     "subcategoria": "Estacionamiento en tierra",
     "descripcion": {
       "queEs": "Coordinación y prestación de servicios de transporte terrestre urbano (autobuses, taxis, vehículos de plataforma) para pasajeros.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Conecta el aeropuerto con la ciudad mediante taxis, autobuses y otros transportes autorizados.",
       "general": ""
     },
     "ubicacion": {
@@ -5763,7 +6506,15 @@
     ],
     "momentoOperativo": "Continuo durante la operación del aeropuerto. La duración depende del flujo de pasajeros.",
     "ilus": 92,
-    "zona": "tierra"
+    "zona": "tierra",
+    "secuencia": [
+      "Solicitud del pasajero",
+      "Asignación de unidad",
+      "Abordaje",
+      "Traslado",
+      "Cobro"
+    ],
+    "diagrama": "diagramas/servicios-de-transporte-terrestre-urbano.webp"
   },
   {
     "id": "tiendas-libres-de-impuestos-duty-free",
@@ -5774,7 +6525,7 @@
     "subcategoria": "Servicio y coordinación en edificio terminal",
     "descripcion": {
       "queEs": "Venta de productos libres de impuestos a pasajeros internacionales en áreas restringidas de la terminal.",
-      "paraQueSirve": "",
+      "paraQueSirve": "Vende productos libres de impuestos a pasajeros internacionales en la zona restringida.",
       "general": ""
     },
     "ubicacion": {
@@ -5801,6 +6552,14 @@
     ],
     "momentoOperativo": "Durante todo el horario de operación de la terminal; dirigido a pasajeros internacionales.",
     "ilus": 144,
-    "zona": "comercios"
+    "zona": "comercios",
+    "secuencia": [
+      "Validación del pase de abordar",
+      "Selección de productos",
+      "Cobro sin impuestos",
+      "Entrega",
+      "Control de inventario"
+    ],
+    "diagrama": "diagramas/tiendas-libres-de-impuestos-duty-free.webp"
   }
 ]

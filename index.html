@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="SERVAE · Servicios e Infraestructura Aeroportuaria">
 <meta name="twitter:description" content="Guía didáctica de servicios e infraestructura aeroportuaria. Proyecto académico Cuervos UTVT.">
 <meta name="twitter:image" content="https://zer0-hma.github.io/servae/preview.jpg">
-<link rel="preload" href="servicios.json?v=202611231400" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="servicios.json?v=202612101600" as="fetch" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -93,21 +93,21 @@ button{font:inherit;color:inherit}
 .hero .sky{z-index:1}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,16,9,.86) 0%,rgba(4,16,9,.55) 38%,rgba(4,16,9,.12) 70%,transparent 85%),linear-gradient(0deg,rgba(4,16,9,.92) 0%,rgba(4,16,9,.55) 30%,transparent 62%)}
 .hero-content{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;pointer-events:none}
-.hero-content .wrap{width:100%;padding-bottom:clamp(40px,9vh,96px);display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
-.hero h1{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:0;font-size:clamp(54px,7.6vw,112px);line-height:.86;max-width:11ch}
+.hero-content .wrap{width:100%;padding-bottom:clamp(36px,7vh,80px);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vh,30px);align-items:end}
+.hero h1{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:0;font-size:clamp(30px,min(8vw,14vh,calc((min(100vw,1180px) - 48px) / 11.4)),108px);line-height:.86;max-width:none}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .1em .04em 0;margin-right:-.1em}
 .hero h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
 body.ready .hero h1 .w>span{transform:none}
-.hero-side{display:flex;flex-direction:column;gap:22px;pointer-events:auto;opacity:0;transform:translateY(20px);transition:opacity .9s .6s,transform .9s .6s}
+.hero-side{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:16px 28px;pointer-events:auto;opacity:0;transform:translateY(20px);transition:opacity .9s .6s,transform .9s .6s}
 body.ready .hero-side{opacity:1;transform:none}
-.hero-side p{font-size:17px;line-height:1.55;color:#E2EFE5;max-width:36ch;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.hero-side p{font-size:17px;line-height:1.55;color:#E2EFE5;max-width:52ch;flex:1 1 320px;text-shadow:0 1px 12px rgba(0,0,0,.6)}
 .glass-chip{align-self:flex-start;display:inline-flex;gap:10px;align-items:center;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px;font-weight:600}
 .glass-chip b{color:var(--leaf)}
 .down{width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;animation:bob 2.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(7px)}}
 .hint{position:absolute;right:24px;top:96px;z-index:2;font-size:13px;color:rgba(255,255,255,.75);display:flex;gap:8px;align-items:center}
 @media (max-width:820px){.hero-content .wrap{grid-template-columns:1fr;gap:22px}.hint{display:none}}
-@media (max-width:520px){.hero h1{font-size:11.6vw}}
+@media (max-width:520px){.hero h1{font-size:calc((100vw - 48px) / 10.6)}.hero-side{flex-direction:column;align-items:flex-start}}
 
 /* ---------- Cintas cruzadas ---------- */
 .tapes{position:relative;z-index:5;height:150px;margin-top:-78px;margin-bottom:-40px;overflow:hidden;pointer-events:none}
@@ -485,6 +485,66 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
   [data-reveal]{opacity:1;transform:none}
   .sky{display:none}
 }
+
+/* SERVAE-V3: flujos, repaso, compartir */
+@media (max-width:1100px){.links{display:none}.menu-btn{display:inline-flex}}
+@media (max-width:1240px) and (min-width:1101px){.links{gap:18px;font-size:14.5px}}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;z-index:90;background:var(--crow);color:#fff;font-weight:700;font-size:14.5px;padding:12px 20px;border-radius:999px;box-shadow:0 14px 30px -14px rgba(0,0,0,.6);transition:opacity .3s,transform .3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.diag-fig{margin:12px 0 0}
+.diag-fig img{width:100%;height:auto;display:block;border-radius:14px;cursor:zoom-in;box-shadow:0 14px 30px -20px rgba(0,0,0,.6)}
+.diag-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.diag-act .pill{padding:9px 16px;font-size:13.5px}
+/* Flujos */
+.lanes{display:flex;flex-direction:column;gap:14px}
+.lane{display:grid;grid-template-columns:190px 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.lane-h{padding:18px 20px;background:var(--crow);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.lane-h b{font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:28px;line-height:.95}
+.lane-h small{color:var(--leaf);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.lane-r{display:flex;align-items:stretch;gap:0;padding:18px 40px 18px 18px;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);scrollbar-width:thin;scroll-snap-type:x proximity}
+.node{all:unset;cursor:pointer;flex:0 0 auto;width:150px;min-height:92px;box-sizing:border-box;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);padding:10px 12px;display:flex;flex-direction:column;gap:6px;scroll-snap-align:start;transition:transform .25s,border-color .25s,background .25s}
+.node:hover,.node:focus-visible{transform:translateY(-3px);border-color:var(--teal);background:var(--utvt-soft)}
+.node .nn{font-family:var(--display);font-style:italic;font-weight:800;font-size:22px;line-height:1;color:var(--teal)}
+.node .nt{font-weight:700;font-size:13.5px;line-height:1.3}
+.arr{flex:0 0 34px;align-self:center;height:2px;background:var(--teal);position:relative;margin:0 2px}
+.arr::after{content:"";position:absolute;right:-1px;top:-5px;border:6px solid transparent;border-left:8px solid var(--teal);border-right:0}
+@media (max-width:720px){.lane{grid-template-columns:1fr}.lane-h{flex-direction:row;align-items:baseline;justify-content:space-between;padding:14px 18px}.lane-h b{font-size:24px}}
+/* Repaso */
+.rp-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.rp-modes,.rp-cats{display:flex;gap:6px;flex-wrap:wrap}
+.rp-modes button,.rp-cats button{all:unset;cursor:pointer;padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:var(--surface)}
+.rp-modes button[aria-pressed="true"]{background:var(--crow);color:#fff;border-color:var(--crow)}
+.rp-cats button[aria-pressed="true"]{background:var(--teal);color:#04210F;border-color:var(--teal)}
+.rp-stage{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+@media (max-width:860px){.rp-stage{grid-template-columns:1fr}}
+.flip{perspective:1400px;cursor:pointer;min-height:340px}
+.flip-in{position:relative;width:100%;min-height:340px;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:28px 30px;display:flex;flex-direction:column;overflow:auto}
+.face.f1{background:radial-gradient(120% 100% at 70% 0%,#1c6a45 0%,#0f3d27 50%,#07170e 100%);color:#fff;justify-content:space-between}
+.face.f2{background:var(--surface);border:1px solid var(--line);transform:rotateY(180deg);gap:10px}
+.face .k{font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf)}
+.face.f2 .k{color:var(--teal)}
+.face h3{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto;font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(34px,4.4vw,54px);line-height:.92;margin-top:10px}
+.face .hint2{font-size:13.5px;color:#BFD6C4}
+.face.f2 p{font-size:15.5px;line-height:1.55}
+.face.f2 ol{margin:0;padding-left:20px;font-size:14.5px;line-height:1.6}
+.rp-side{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.rp-side .big{font-family:var(--display);font-style:italic;font-weight:800;font-size:46px;line-height:1}
+.rp-side .row2{display:flex;gap:8px;flex-wrap:wrap}
+.rp-side .pill{padding:9px 14px;font-size:13.5px}
+.bar-p{height:8px;border-radius:99px;background:var(--cream-2);overflow:hidden}.bar-p i{display:block;height:100%;background:var(--teal);transition:width .4s}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px 28px}
+.q .k{font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.q h3{font-size:clamp(20px,2.2vw,25px);line-height:1.3;margin:10px 0 18px;letter-spacing:-.01em}
+.opts{display:grid;gap:10px}
+.opt{all:unset;cursor:pointer;box-sizing:border-box;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);font-weight:600;font-size:15px;line-height:1.4;transition:border-color .2s,background .2s}
+.opt:hover{border-color:var(--teal)}
+.opt.ok{background:var(--utvt-soft);border-color:var(--teal)}
+.opt.bad{background:color-mix(in srgb,var(--red) 14%,var(--surface));border-color:var(--red)}
+.opt[disabled]{cursor:default}
+.fb{margin-top:14px;font-size:14.5px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fb a{color:var(--teal);font-weight:700;cursor:pointer;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -500,14 +560,14 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 <nav class="nav" id="nav">
   <div class="wrap in">
     <a class="logo" href="#top"><svg viewBox="-24 -24 48 48" aria-hidden="true"><path fill="currentColor" d="M20,0 C20,2 17,3 12,3 L4,3 L-6,22 L-9,22 L-4,3 L-13,3 L-18,9 L-20,9 L-18,0 L-20,-9 L-18,-9 L-13,-3 L-4,-3 L-9,-22 L-6,-22 L4,-3 L12,-3 C17,-3 20,-2 20,0Z" transform="rotate(-45)"/></svg>SERVAE</a>
-    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
+    <div class="links"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Flujos</a><a href="#mapa">Mapa</a><a href="#catalogo">Catálogo</a><a href="#repaso">Repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a></div>
     <div class="right">
       <a class="nav-badge" href="#fuentes" aria-label="Cuervos UTVT"></a>
       <a class="pill pill-white" href="#catalogo">Explorar fichas</a><button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </nav>
-<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
+<div class="mnav" id="mnav"><a href="#destacadas">Destacadas</a><a href="#recorrido">Recorridos</a><a href="#flujos">Flujos del aeropuerto</a><a href="#mapa">Mapa del aeropuerto</a><a href="#catalogo">Catálogo</a><a href="#repaso">Modo repaso</a><a href="#glosario">Glosario</a><a href="#equipos">Categorías</a><a href="#fuentes">Fuentes</a></div>
 
 <header class="hero" id="top">
   <canvas id="hero-canvas" aria-label="Escena 3D: un avión sobrevuela una isla con aeropuerto, pista, calles de rodaje, plataforma y torre de control"></canvas>
@@ -518,7 +578,7 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
       <div class="hero-main"><div class="lockup"><span class="coin"></span><span class="wm" role="img" aria-label="UTVT"></span><span class="lk-t">Universidad Tecnológica<br>del Valle de Toluca</span></div>
       <h1 id="h1">Servicios e infraestructura aeroportuaria</h1></div>
       <div class="hero-side">
-        <span class="glass-chip"><b id="hcount">88</b> de <span id="htotal">144</span> fichas técnicas publicadas</span>
+        <span class="glass-chip"><b id="hcount">144</b> de <span id="htotal">144</span> fichas técnicas publicadas</span>
         <p class="justify">Recorremos el aeropuerto desde la pista hasta la terminal: qué es cada servicio, dónde ocurre, quién lo presta, con qué equipos y bajo qué normativa de OACI, AFAC y FAA.</p>
         <a class="down" href="#destacadas" aria-label="Ir a fichas destacadas"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
       </div>
@@ -553,6 +613,16 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
         </div>
         <div class="steps" id="steps"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="block" id="flujos" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>Flujos del<br>aeropuerto</h2>
+        <p class="justify" data-reveal style="--d:.15s">El aeropuerto visto como un solo sistema: por dónde pasan el pasajero, su equipaje, la carga y la aeronave durante una escala. Toca cualquier paso para abrir su ficha.</p>
+      </div>
+      <div class="lanes" id="lanes"></div>
     </div>
   </section>
 
@@ -606,6 +676,18 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
     </div>
   </section>
 
+  <section class="block" id="repaso" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-reveal>Modo<br>repaso</h2>
+        <p class="justify" data-reveal style="--d:.15s">Estudia con las mismas fichas: voltea tarjetas para memorizar cada servicio o ponte a prueba con un quiz de 10 preguntas. Filtra por categoría.</p>
+      </div>
+      <div class="rp-bar"><div class="rp-modes" id="rp-modes" role="group" aria-label="Modo de repaso"><button data-m="cards" aria-pressed="true">Tarjetas</button><button data-m="quiz" aria-pressed="false">Quiz</button></div>
+      <div class="rp-cats" id="rp-cats" role="group" aria-label="Categoría"></div></div>
+      <div id="rp-box" aria-live="polite"></div>
+    </div>
+  </section>
+
   <section class="block" id="glosario" style="padding-top:0">
     <div class="wrap">
       <div class="head">
@@ -635,7 +717,7 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
     <div class="inst">
       <span class="coin" role="img" aria-label="Escudo Cuervos UTVT"></span>
       <span class="wm word" role="img" aria-label="UTVT, Universidad Tecnológica del Valle de Toluca"></span>
-      <p class="txt"><b>Proyecto académico Cuervos UTVT.</b> Material didáctico sobre servicios e infraestructura aeroportuaria; no sustituye la normativa vigente. <span class="upd">Última actualización: octubre de 2026.</span></p>
+      <p class="txt"><b>Proyecto académico Cuervos UTVT.</b> Material didáctico sobre servicios e infraestructura aeroportuaria; no sustituye la normativa vigente. <span class="upd">Última actualización: diciembre de 2026.</span></p>
     </div>
     <div class="cols">
       <div><h4><span class="u">Fuentes</span></h4><p class="justify">OACI: Anexos 9, 11, 14 (Vol. I y II), 17, 18 y 19; Doc 4444, Doc 9157, Doc 9137, Doc 9184, Doc 9476, Doc 9977. IATA: AHM, IGOM y DGR como referencias de operaciones en tierra. FAA: circulares de la serie 150 como referencia técnica complementaria; no sustituyen la normativa mexicana. México: Ley de Aeropuertos, Ley de Aviación Civil, sus reglamentos, disposiciones vigentes de AFAC y NOM aplicables.</p></div>
@@ -651,7 +733,7 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 "use strict";
 let DATA;
 try{
-  const r = await fetch("servicios.json?v=202611231400",{cache:"no-cache"});
+  const r = await fetch("servicios.json?v=202612101600",{cache:"no-cache"});
   if(!r.ok) throw new Error("HTTP " + r.status);
   DATA = await r.json();
 }catch(e){
@@ -1838,7 +1920,21 @@ const JOURNEYS={
   {id:"inspeccion-de-seguridad-a-pasajeros",t:"Pasa el filtro de seguridad",p:"Él y su equipaje de mano se revisan con arco detector y rayos X antes de entrar a la zona restringida."},
   {id:"tiendas-libres-de-impuestos-duty-free",t:"Pasea por el Duty Free",p:"Si su vuelo es internacional, puede comprar productos libres de impuestos mientras espera."},
   {id:"operacion-de-sistemas-de-voceo-y-pantallas-fids",t:"Revisa las pantallas",p:"Las pantallas FIDS y el voceo le avisan su puerta, la hora de abordaje y cualquier cambio."},
-  {id:"operacion-de-pasillos-telescopicos-de-acceso-a-aeronaves",t:"Aborda la aeronave",p:"Por el pasillo telescópico llega al avión y ocupa su asiento. ¡Buen viaje!"}]}
+  {id:"operacion-de-pasillos-telescopicos-de-acceso-a-aeronaves",t:"Aborda la aeronave",p:"Por el pasillo telescópico llega al avión y ocupa su asiento. ¡Buen viaje!"}]},
+ equipaje:{t:"Recorrido del equipaje",steps:[
+  {id:"emision-de-pases-de-abordar-y-etiquetas-de-equipaje",t:"Se documenta y etiqueta",p:"En el mostrador se pesa la maleta y se le pone una etiqueta con código de barras que indica su vuelo y destino."},
+  {id:"procesamiento-y-entrega-de-equipaje-facturado-bhs",t:"Entra al sistema de bandas",p:"El sistema BHS la transporta por bandas desde el mostrador hacia las áreas internas de la terminal."},
+  {id:"inspeccion-de-seguridad-rayos-x-equipaje-documentado",t:"Se revisa con rayos X",p:"Pasa por equipos de inspección automática; si algo genera alarma, se revisa a mano antes de liberarla."},
+  {id:"clasificacion-de-equipaje-documentado",t:"Se clasifica por vuelo",p:"Un lector identifica la etiqueta y la manda al punto de carga del vuelo correcto."},
+  {id:"carga-y-descarga-de-equipaje-a-granel",t:"Sube a la bodega",p:"El personal de rampa la lleva a la aeronave y la acomoda en la bodega, suelta o en contenedores."},
+  {id:"entrega-de-equipaje-en-bandas-de-reclamo-de-llegada",t:"Llega a la banda",p:"En el destino se descarga y se coloca en la banda de reclamo para que el pasajero la recoja."}]},
+ carga:{t:"Recorrido de la carga",steps:[
+  {id:"recepcion-y-maniobra-de-carga",t:"Se recibe la mercancía",p:"En la terminal de carga se recibe el envío, se revisa su guía aérea y se registra."},
+  {id:"inspeccion-de-seguridad-de-carga-y-correos",t:"Se inspecciona",p:"La carga y el correo se revisan con rayos X o detección de explosivos antes de aceptarse para el vuelo."},
+  {id:"armado-y-desarmado-de-pallets-de-carga-aerea",t:"Se arma el pallet",p:"Las mercancías se agrupan y aseguran con redes sobre pallets o contenedores."},
+  {id:"pesaje-y-balance-de-pallets-y-contenedores-de-carga",t:"Se pesa",p:"Cada pallet se pesa para calcular cómo se distribuirá el peso dentro de la aeronave."},
+  {id:"carga-y-descarga-de-contenedores-uld",t:"Se carga en la aeronave",p:"Con cargadores especiales, los contenedores ULD entran a la bodega y se aseguran."},
+  {id:"almacenamiento-fiscalizado-y-deposito-aduanal-de-carga",t:"Espera su liberación aduanal",p:"Al llegar a su destino, si es carga internacional, queda en un recinto fiscalizado hasta que aduana la libera."}]}
 };
 (function(){
   const box=$("#steps"),scenes=$("#scenes"),playBtn=$("#play"),tabs=$("#jtabs");const DUR=6500;
@@ -2077,7 +2173,7 @@ const row=(l,v)=>v?`<div class="row"><div class="l">${l}</div><div class="justif
 function sheetHTML(s,idx,len){
   return `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mt">
    <div class="banner${hasImg(s)?" has-img":""}"><div class="art">${hasImg(s)?`<img src="${esc(s.imagen)}" alt="" decoding="async">`:ilus(s)}</div><span class="num">FICHA ${pad(s.numero)}</span>
-    <div class="tools"><button class="ib" data-a="print" aria-label="Imprimir o guardar como PDF" title="Imprimir / PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button class="ib" data-a="prev" ${idx<=0?"disabled":""} aria-label="Ficha anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib" data-a="next" ${idx>=len-1?"disabled":""} aria-label="Ficha siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button><button class="ib" data-a="close" aria-label="Cerrar ficha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="tools"><button class="ib" data-a="share" aria-label="Copiar o compartir link de la ficha" title="Compartir ficha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></button><button class="ib" data-a="print" aria-label="Imprimir o guardar como PDF" title="Imprimir / PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button class="ib" data-a="prev" ${idx<=0?"disabled":""} aria-label="Ficha anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib" data-a="next" ${idx>=len-1?"disabled":""} aria-label="Ficha siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button><button class="ib" data-a="close" aria-label="Cerrar ficha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="btext"><h2 id="mt">${esc(T(s))}</h2><div class="en">${esc(s.nombreIngles)}</div><div style="margin-top:10px">${chip(s.ubicacion.lado)}</div></div></div>
    <div class="sec"><h3><i>1</i>Ficha identificadora</h3>${row("Nombre técnico del servicio",esc(s.nombreTecnico))}${row("Nombre en inglés",esc(s.nombreIngles))}${s.grupo?row("Grupo",esc(s.grupo)):""}${row("Categoría",esc(s.categoria))}${row("Subcategoría",esc(s.subcategoria))}</div>
    <div class="sec"><h3><i>2</i>Descripción</h3>${row("¿Qué es?",esc(s.descripcion.queEs))}${row("¿Para qué sirve?",esc(s.descripcion.paraQueSirve))}${s.descripcion.general?row("Descripción general",esc(s.descripcion.general)):""}</div>
@@ -2086,7 +2182,7 @@ function sheetHTML(s,idx,len){
    ${s.equipos.length?`<div class="sec"><h3><i>5</i>Equipos y elementos involucrados</h3><ul class="eq">${s.equipos.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>`:""}
    <div class="sec"><h3><i>6</i>Normativa aplicable</h3>${s.normativa.map(n=>row(esc(n.ambito),esc(n.texto))).join("")}${s.fuente?row("Fuente de la información",esc(s.fuente)):""}</div>
    <div class="sec"><h3><i>7</i>Momento operativo</h3><p class="justify" style="margin-top:8px">${esc(s.momentoOperativo)}</p></div>
-   ${s.diagrama?`<div class="sec"><h3><i>8</i>Diagrama de flujo</h3><figure style="margin:10px 0 0"><img src="${esc(s.diagrama)}" alt="Diagrama de flujo: ${esc(T(s))}" loading="lazy" decoding="async" data-zoom="${esc(s.diagrama)}" data-title="${esc(T(s))}" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(0,0,0,.08);cursor:zoom-in"><figcaption class="justify" style="font-size:.85em;opacity:.7;margin-top:6px">Toca la imagen para ampliarla.</figcaption></figure></div>`:""}
+   ${s.diagrama?`<div class="sec"><h3><i>8</i>Diagrama de flujo</h3><figure class="diag-fig"><img src="${esc(s.diagrama)}" alt="Diagrama de flujo: ${esc(T(s))}" loading="lazy" decoding="async" data-zoom="${esc(s.diagrama)}" data-title="${esc(T(s))}"></figure><div class="diag-act"><button class="pill pill-line" data-zoom="${esc(s.diagrama)}" data-title="${esc(T(s))}">Ampliar</button><a class="pill pill-teal" href="${esc(s.diagrama)}" download="SERVAE-ficha-${String(s.numero).padStart(3,"0")}-diagrama.webp">Descargar diagrama</a></div></div>`:(s.secuencia&&s.secuencia.length?`<div class="sec"><h3><i>8</i>Pasos del servicio</h3><ol style="margin:8px 0 0;padding-left:22px">${s.secuencia.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")}
    ${relHTML(s)}
    <div class="note justify">Las fichas describen funciones y prácticas generales; no sustituyen el diseño aprobado, el manual de aeródromo, las cartas aeronáuticas ni los procedimientos locales.</div></div>`;
 }
@@ -2099,7 +2195,7 @@ function openModal(id){
     modal.addEventListener("mousedown",e=>{if(e.target===modal)closeModal()});
     const mm=modal;requestAnimationFrame(()=>mm.classList.add("open"))}
   modal.innerHTML=sheetHTML(s,idx,list.length);modal.scrollTop=0;modal.dataset.id=id;
-  modal.querySelectorAll("[data-a]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.a;if(a==="close")closeModal();else if(a==="print")window.print();else openModal(list[idx+(a==="next"?1:-1)].id)}));
+  modal.querySelectorAll("[data-a]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.a;if(a==="close")closeModal();else if(a==="print")window.print();else if(a==="share")shareFicha(s);else openModal(list[idx+(a==="next"?1:-1)].id)}));
   modal.querySelectorAll("[data-rel]").forEach(b=>b.addEventListener("click",()=>openModal(b.dataset.rel)));
   try{glossify(modal.querySelector(".sheet"))}catch(e){}
   modal.querySelector('[data-a="close"]').focus({preventScroll:true});
@@ -2334,6 +2430,67 @@ else{
 initCrows();
 startLoader(()=>{document.body.classList.add("ready");observe(document)});
 if(RM)document.querySelectorAll("svg").forEach(s=>s.pauseAnimations&&s.pauseAnimations());
+
+/* =================== SERVAE-V3: compartir, flujos y repaso =================== */
+function toast(msg){let t=$("#toast");if(!t){t=document.createElement("div");t.id="toast";t.className="toast";t.setAttribute("role","status");document.body.appendChild(t)}
+  t.textContent=msg;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),2200)}
+function shareFicha(s){const url=location.origin+location.pathname+"#ficha-"+s.id;const title="SERVAE · Ficha "+pad(s.numero)+": "+T(s);
+  if(navigator.share&&matchMedia("(pointer:coarse)").matches){navigator.share({title,url}).catch(()=>{});return}
+  const done=()=>toast("Link de la ficha copiado");
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(done,()=>prompt("Copia el link:",url));else prompt("Copia el link:",url)}
+
+const FLOWS=[
+ {t:"Pasajero",s:"Salida",n:[141,87,3,29,78,144,44,99,47]},
+ {t:"Equipaje",s:"Documentado",n:[108,52,32,93,92,110,127]},
+ {t:"Carga",s:"Exportación",n:[128,33,120,82,123,91,80]},
+ {t:"Aeronave",s:"Escala",n:[62,70,125,97,95,116,132,90,111,106,129]}];
+(function(){const box=$("#lanes");if(!box)return;const byN=n=>DATA.find(d=>d.numero===n);
+  box.innerHTML=FLOWS.map(f=>{const ns=f.n.map(byN).filter(Boolean);
+    return `<div class="lane" data-reveal><div class="lane-h"><b>${f.t}</b><small>${f.s} · ${ns.length} pasos</small></div><div class="lane-r">${ns.map((s,i)=>`${i?'<span class="arr" aria-hidden="true"></span>':""}<button class="node" data-open="${s.id}" title="Abrir ficha ${pad(s.numero)}"><span class="nn">${pad(s.numero)}</span><span class="nt">${esc(T(s))}</span></button>`).join("")}</div></div>`}).join("");
+  box.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openModal(b.dataset.open)});
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.15});box.querySelectorAll("[data-reveal]").forEach(n=>io.observe(n))}else box.querySelectorAll("[data-reveal]").forEach(n=>n.classList.add("in"));
+})();
+
+(function(){const box=$("#rp-box"),cats=$("#rp-cats"),modes=$("#rp-modes");if(!box)return;
+  let mode="cards",cat="",deck=[],i=0,Q=[],qi=0,score=0;
+  const shuf=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+  const pool=()=>DATA.filter(s=>!cat||G(s)===cat);
+  cats.innerHTML=[["","Todas"],...GRUPOS.map(g=>[g,g.replace("Servicios ","")])].map(([v,l])=>`<button data-c="${esc(v)}" aria-pressed="${v===cat}">${esc(l[0].toUpperCase()+l.slice(1))}</button>`).join("");
+  function cards(){deck=shuf(pool());i=0;drawCard()}
+  function drawCard(){const s=deck[i];if(!s){box.innerHTML="";return}
+    box.innerHTML=`<div class="rp-stage"><div class="flip" id="flip" tabindex="0" role="button" aria-label="Voltear tarjeta"><div class="flip-in">
+      <div class="face f1"><div><span class="k">Ficha ${pad(s.numero)} · ${esc(G(s))}</span><h3>${esc(T(s))}</h3></div><span class="hint2">¿Qué es, para qué sirve y cuáles son sus pasos? Toca para voltear.</span></div>
+      <div class="face f2"><span class="k">¿Qué es?</span><p>${esc(s.descripcion.queEs)}</p>${s.descripcion.paraQueSirve?`<span class="k">¿Para qué sirve?</span><p>${esc(s.descripcion.paraQueSirve)}</p>`:""}${s.secuencia&&s.secuencia.length?`<span class="k">Pasos</span><ol>${s.secuencia.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:""}</div></div></div>
+      <aside class="rp-side"><span class="k" style="font-weight:800;font-size:12px;letter-spacing:.2em;color:var(--teal)">TARJETA</span><span class="big">${i+1}<small style="font-size:22px;color:var(--muted)"> / ${deck.length}</small></span><div class="bar-p"><i style="width:${(i+1)/deck.length*100}%"></i></div>
+      <div class="row2"><button class="pill pill-line" data-x="prev" ${i?"":"disabled"}>Anterior</button><button class="pill pill-teal" data-x="next">${i<deck.length-1?"Siguiente":"Volver a empezar"}</button></div>
+      <div class="row2"><button class="pill pill-line" data-x="flip">Voltear</button><button class="pill pill-line" data-x="open">Ver ficha</button><button class="pill pill-line" data-x="shuffle">Barajar</button></div></aside></div>`;
+    const f=$("#flip");f.addEventListener("click",()=>f.classList.toggle("on"));f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f.classList.toggle("on")}})}
+  const pickOther=(s,arr,k,key)=>shuf(arr.filter(x=>x.id!==s.id&&key(x)&&key(x)!==key(s))).filter((x,j,a)=>a.findIndex(y=>key(y)===key(x))===j).slice(0,k);
+  function makeQ(s,all){const t=Math.floor(Math.random()*4);
+    if(t===0){const o=pickOther(s,all,3,x=>T(x));return {k:"¿Qué servicio es?",q:`"${s.descripcion.queEs}"`,o:shuf([s,...o].map(x=>T(x))),a:T(s),s}}
+    if(t===1){return {k:"Ubicación",q:`¿En qué lado del aeropuerto ocurre «${T(s)}»?`,o:["Lado aire","Lado tierra","Aire y tierra"],a:(LADOS[s.ubicacion.lado]||LADOS.aire).l,s}}
+    if(t===2&&s.nombreIngles){const o=pickOther(s,all,3,x=>x.nombreIngles);return {k:"Inglés técnico",q:`¿Cómo se dice «${T(s)}» en inglés?`,o:shuf([s,...o].map(x=>x.nombreIngles)),a:s.nombreIngles,s}}
+    const st=s.secuencia||[];if(st.length>2){const j=Math.floor(Math.random()*(st.length-1));const others=shuf(all.flatMap(x=>x.id===s.id?[]:(x.secuencia||[])).filter(x=>!st.includes(x)));const o=[...new Set(others)].slice(0,2);const wrong=st.filter((x,m)=>m!==j+1&&m!==j).slice(0,1);
+      return {k:"Orden de los pasos",q:`En «${T(s)}», ¿qué sigue después de «${st[j]}»?`,o:shuf([st[j+1],...wrong,...o].slice(0,4)),a:st[j+1],s}}
+    const o=pickOther(s,all,3,x=>T(x));return {k:"¿Qué servicio es?",q:`"${s.descripcion.queEs}"`,o:shuf([s,...o].map(x=>T(x))),a:T(s),s}}
+  function quiz(){const p=pool();Q=shuf(p).slice(0,Math.min(10,p.length)).map(s=>makeQ(s,DATA));qi=0;score=0;drawQ()}
+  function drawQ(){if(qi>=Q.length){const pc=Math.round(score/Q.length*100);
+      box.innerHTML=`<div class="rp-stage"><div class="q"><span class="k">Resultado</span><h3 style="font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.9">${score} de ${Q.length}</h3><p style="color:var(--muted)">${pc>=80?"¡Excelente! Dominas este tema.":pc>=60?"Bien, pero repasa las fichas que fallaste.":"Vale la pena repasar con las tarjetas antes de intentarlo otra vez."}</p><div class="diag-act"><button class="pill pill-teal" data-x="again">Otro quiz</button><button class="pill pill-line" data-x="tocards">Repasar con tarjetas</button></div></div></div>`;return}
+    const q=Q[qi];box.innerHTML=`<div class="rp-stage"><div class="q"><span class="k">Pregunta ${qi+1} de ${Q.length} · ${q.k}</span><h3>${esc(q.q)}</h3><div class="opts">${q.o.map(o=>`<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div></div>
+      <aside class="rp-side"><span class="k" style="font-weight:800;font-size:12px;letter-spacing:.2em;color:var(--teal)">ACIERTOS</span><span class="big">${score}<small style="font-size:22px;color:var(--muted)"> / ${Q.length}</small></span><div class="bar-p"><i style="width:${qi/Q.length*100}%"></i></div><button class="pill pill-line" data-x="again">Reiniciar quiz</button></aside></div>`}
+  box.addEventListener("click",e=>{const o=e.target.closest(".opt");
+    if(o&&!o.disabled){const q=Q[qi];const ok=o.dataset.o===q.a;if(ok)score++;
+      box.querySelectorAll(".opt").forEach(b=>{b.disabled=true;if(b.dataset.o===q.a)b.classList.add("ok")});if(!ok)o.classList.add("bad");
+      $("#fb").innerHTML=`<b>${ok?"¡Correcto!":"No exactamente."}</b> <a data-x="openq">Ver ficha ${pad(q.s.numero)}</a> <button class="pill pill-teal" data-x="nextq" style="padding:8px 16px;font-size:13.5px;margin-left:auto">${qi<Q.length-1?"Siguiente":"Ver resultado"}</button>`;return}
+    const x=e.target.closest("[data-x]");if(!x)return;const a=x.dataset.x;
+    if(a==="next"){i=i<deck.length-1?i+1:0;drawCard()}else if(a==="prev"&&i>0){i--;drawCard()}else if(a==="flip")$("#flip").classList.toggle("on");else if(a==="open")openModal(deck[i].id);else if(a==="shuffle")cards();
+    else if(a==="nextq"){qi++;drawQ()}else if(a==="openq")openModal(Q[qi].s.id);else if(a==="again")quiz();else if(a==="tocards")setMode("cards")});
+  function setMode(m){mode=m;modes.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));m==="cards"?cards():quiz()}
+  modes.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setMode(b.dataset.m)});
+  cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));setMode(mode)});
+  cards();
+})();
+
 try{const m=location.hash.match(/^#ficha-(.+)$/);if(m&&byId(m[1]))setTimeout(()=>openModal(m[1]),1300)}catch(e){}
 })();
 </script>

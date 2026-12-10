@@ -37,7 +37,22 @@ Campos que usa el sitio además del contenido:
 | `zona` | Zona del mapa del aeropuerto donde aparece la ficha: `pista`, `rodaje`, `plataforma`, `terminal`, `comercios`, `tierra`, `carga`, `combustible`, `hangares`, `heli`, `control`, `sei` o `planta`. |
 | `ubicacion.lado` | `aire`, `tierra` o `mixto`; se usa en el filtro del catálogo. |
 
-Campos opcionales: `titulo` (nombre corto para tarjetas y búsqueda), `grupo` (agrupación distinta a `categoria` para el filtro), `secuencia`, `imagen` y `fuente`.
+| `secuencia` | Lista de pasos del servicio. Se usa para el diagrama de flujo, la sección "Pasos del servicio" y las preguntas de orden del Modo repaso. |
+| `diagrama` | Ruta de la imagen del diagrama (`diagramas/<id>.webp`). La llena el generador. |
+
+Campos opcionales: `titulo` (nombre corto para tarjetas y búsqueda), `grupo` (agrupación distinta a `categoria` para el filtro), `imagen` y `fuente`.
+
+## Diagramas de flujo
+
+Cada ficha tiene su diagrama en `diagramas/`, con el mismo estilo de la página. Si cambias la `secuencia`, el nombre o el responsable de una ficha, regenera su diagrama:
+
+```bash
+cd herramientas && npm i @fontsource/barlow-condensed @fontsource/manrope && cd ..   # solo la primera vez
+pip install playwright pillow && python -m playwright install chromium                # solo la primera vez
+python herramientas/generar_diagramas.py 90        # una ficha (por número)
+python herramientas/generar_diagramas.py           # todas
+python herramientas/generar_diagramas.py --png=png # además deja PNG para compartir
+```
 
 Los campos vacíos (`""`) no se muestran en la ficha.
 
