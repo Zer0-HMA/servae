@@ -2086,6 +2086,7 @@ function sheetHTML(s,idx,len){
    ${s.equipos.length?`<div class="sec"><h3><i>5</i>Equipos y elementos involucrados</h3><ul class="eq">${s.equipos.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>`:""}
    <div class="sec"><h3><i>6</i>Normativa aplicable</h3>${s.normativa.map(n=>row(esc(n.ambito),esc(n.texto))).join("")}${s.fuente?row("Fuente de la información",esc(s.fuente)):""}</div>
    <div class="sec"><h3><i>7</i>Momento operativo</h3><p class="justify" style="margin-top:8px">${esc(s.momentoOperativo)}</p></div>
+   ${s.diagrama?`<div class="sec"><h3><i>8</i>Diagrama de flujo</h3><figure style="margin:10px 0 0"><img src="${esc(s.diagrama)}" alt="Diagrama de flujo: ${esc(T(s))}" loading="lazy" decoding="async" data-zoom="${esc(s.diagrama)}" data-title="${esc(T(s))}" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(0,0,0,.08);cursor:zoom-in"><figcaption class="justify" style="font-size:.85em;opacity:.7;margin-top:6px">Toca la imagen para ampliarla.</figcaption></figure></div>`:""}
    ${relHTML(s)}
    <div class="note justify">Las fichas describen funciones y prácticas generales; no sustituyen el diseño aprobado, el manual de aeródromo, las cartas aeronáuticas ni los procedimientos locales.</div></div>`;
 }

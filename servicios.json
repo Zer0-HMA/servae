@@ -3009,6 +3009,2460 @@
     "zona": "carga"
   },
   {
+    "id": "almacenamiento-fiscalizado-y-deposito-aduanal-de-carga",
+    "numero": 80,
+    "nombreTecnico": "Almacenamiento fiscalizado y depósito aduanal de carga",
+    "nombreIngles": "Bonded Cargo Storage and Customs Warehouse",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Resguardo y mantenimiento",
+    "descripcion": {
+      "queEs": "Resguarda mercancías bajo control aduanero hasta cumplir los requisitos para su retiro o despacho.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Recinto fiscalizado y terminal de carga.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Operador de almacén, agente aduanal y autoridad aduanera.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Montacargas",
+      "Racks",
+      "Básculas",
+      "Escáneres",
+      "Cámaras",
+      "Sistemas de inventario"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley Aduanera, Reglamento de la Ley Aduanera y Reglas Generales de Comercio Exterior."
+      }
+    ],
+    "momentoOperativo": "Recepción, registro, clasificación, resguardo y entrega de mercancías.",
+    "secuencia": [
+      "Recepción",
+      "Registro",
+      "Clasificación",
+      "Resguardo",
+      "Entrega de mercancías"
+    ],
+    "ilus": 88,
+    "zona": "carga",
+    "diagrama": "diagramas/almacenamiento-fiscalizado-y-deposito-aduanal-de-carga.svg"
+  },
+  {
+    "id": "almacenamiento-temporal-de-equipaje-en-transito",
+    "numero": 81,
+    "nombreTecnico": "Almacenamiento temporal de equipaje en tránsito",
+    "nombreIngles": "Temporary Storage of Transit Baggage",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Resguardo y mantenimiento",
+    "descripcion": {
+      "queEs": "Guarda temporalmente el equipaje de pasajeros que continúa su viaje en otro vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de equipaje y área de conexiones.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de equipaje y operador de asistencia en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Carros portaequipaje",
+      "Bandas",
+      "Jaulas",
+      "Etiquetas",
+      "Escáneres"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Anexo 9 OACI y manuales IATA AHM e IGOM."
+      }
+    ],
+    "momentoOperativo": "Recepción, identificación, resguardo y traslado al vuelo correspondiente",
+    "secuencia": [
+      "Recepción",
+      "Identificación",
+      "Resguardo",
+      "Traslado al vuelo correspondiente"
+    ],
+    "ilus": 87,
+    "zona": "terminal"
+  },
+  {
+    "id": "armado-y-desarmado-de-pallets-de-carga-aerea",
+    "numero": 82,
+    "nombreTecnico": "Armado y desarmado de pallets de carga aérea",
+    "nombreIngles": "Aircraft Cargo Pallet Build-up and Breakdown",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Agrupa o separa mercancías en pallets para facilitar su transporte y distribución.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de carga y almacén de mercancías.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de almacén y operadores de carga",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Pallets",
+      "Redes",
+      "Montacargas",
+      "Rodillos",
+      "Básculas",
+      "Flejes"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manuales IATA AHM e IGOM y especificaciones de ULD."
+      }
+    ],
+    "momentoOperativo": "Recepción, agrupación, aseguramiento y separación de mercancías.",
+    "secuencia": [
+      "Recepción",
+      "Agrupación",
+      "Aseguramiento",
+      "Separación de mercancías"
+    ],
+    "ilus": 49,
+    "zona": "carga"
+  },
+  {
+    "id": "asistencia-a-menores-no-acompanados",
+    "numero": 83,
+    "nombreTecnico": "Asistencia a menores no acompañados",
+    "nombreIngles": "Unaccompanied Minor Assistance",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Brinda acompañamiento y supervisión a menores que viajan sin sus padres o tutores.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores, filtros de seguridad, salas de espera y puertas de embarque.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de atención a pasajeros y aerolínea.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Formatos de autorización",
+      "Identificaciones",
+      "Etiquetas",
+      "Sistemas de seguimiento"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Anexo 9 OACI y procedimientos de la aerolínea."
+      }
+    ],
+    "momentoOperativo": "Registro, entrega documentada, acompañamiento y recepción del menor.",
+    "secuencia": [
+      "Registro",
+      "Entrega documentada",
+      "Acompañamiento",
+      "Recepción del menor"
+    ],
+    "ilus": 93,
+    "zona": "terminal"
+  },
+  {
+    "id": "asistencia-a-pasajeros-con-movilidad-reducida",
+    "numero": 84,
+    "nombreTecnico": "Asistencia a pasajeros con movilidad reducida",
+    "nombreIngles": "Passengers with Reduced Mobility Assistance (PRM)",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Facilita el desplazamiento y embarque de pasajeros con movilidad reducida.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal, mostradores, filtros, salas y plataforma.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de asistencia, aerolínea y operador aeroportuario.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Sillas de ruedas",
+      "Sillas pasilleras",
+      "Ambulift",
+      "Rampas de acceso"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Circular CO SA-09.2/13 R1, Anexo 9 OACI y Ley General para la Inclusión de las Personas con Discapacidad."
+      }
+    ],
+    "momentoOperativo": "Solicitud, asistencia, traslado, embarque y desembarque.",
+    "secuencia": [
+      "Solicitud",
+      "Asistencia",
+      "Traslado",
+      "Embarque",
+      "Desembarque"
+    ],
+    "ilus": 95,
+    "zona": "terminal"
+  },
+  {
+    "id": "asistencia-a-pasajeros-deportados-o-no-admitidos",
+    "numero": 85,
+    "nombreTecnico": "Asistencia a pasajeros deportados o no admitidos",
+    "nombreIngles": "Deportee and Inadmissible Passenger Assistance",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Atiende a pasajeros deportados o no admitidos, siguiendo procedimientos de seguridad y control migratorio.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Área de migración, sala de espera y puertas de embarque.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Aerolínea, personal de seguridad y autoridades migratorias.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Documentación migratoria",
+      "Formatos de custodia",
+      "Radios",
+      "Sistemas de comunicación"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Migración, su Reglamento, Anexo 9 OACI y procedimientos de seguridad de la aerolínea."
+      }
+    ],
+    "momentoOperativo": "Identificación, coordinación con autoridades, custodia cuando corresponda y traslado al vuelo.",
+    "secuencia": [
+      "Identificación",
+      "Coordinación con autoridades",
+      "Custodia cuando corresponda",
+      "Traslado al vuelo"
+    ],
+    "ilus": 93,
+    "zona": "terminal"
+  },
+  {
+    "id": "asistencia-de-arranque-de-motores",
+    "numero": 86,
+    "nombreTecnico": "Asistencia de arranque de motores",
+    "nombreIngles": "Aircraft Engine Start Assistance",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Servicios en plataforma",
+    "descripcion": {
+      "queEs": "Proporciona asistencia técnica para el arranque de motores de una aeronave cuando es necesario.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma aeroportuaria, junto a la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y técnico autorizado.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Unidad de arranque neumático o GPU",
+      "Según el procedimiento",
+      "Radios",
+      "EPP"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manual IATA IGOM y manual del fabricante de la aeronave."
+      }
+    ],
+    "momentoOperativo": "Verificación, autorización de cabina, conexión y asistencia durante el arranque.",
+    "secuencia": [
+      "Verificación",
+      "Autorización de cabina",
+      "Conexión",
+      "Asistencia durante el arranque"
+    ],
+    "ilus": 56,
+    "zona": "plataforma"
+  },
+  {
+    "id": "asistencia-y-documentacion-en-autoservicio-quioscos",
+    "numero": 87,
+    "nombreTecnico": "Asistencia y documentación en autoservicio/quioscos",
+    "nombreIngles": "Self-Service Check-in and Kiosk Assistance",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Permite que los pasajeros realicen su documentación y obtengan su pase de abordar mediante quioscos automatizados.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Vestíbulo de documentación y zona de check-in.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Aerolínea y personal de atención al pasajero.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Quioscos",
+      "Lectores de pasaporte",
+      "Impresoras",
+      "Escáneres",
+      "Pantallas"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Anexo 9 OACI y procedimientos de documentación IATA."
+      }
+    ],
+    "momentoOperativo": "Identificación, selección de asiento, impresión del pase y emisión de etiquetas.",
+    "secuencia": [
+      "Identificación",
+      "Selección de asiento",
+      "Impresión del pase",
+      "Emisión de etiquetas"
+    ],
+    "ilus": 30,
+    "zona": "terminal"
+  },
+  {
+    "id": "atencion-y-reprogramacion-de-pasajeros-por-vuelos-cancelados-demorados",
+    "numero": 88,
+    "nombreTecnico": "Atención y reprogramación de pasajeros por vuelos cancelados/demorados",
+    "nombreIngles": "Flight Disruption Passenger Assistance and Rebooking",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Informa y atiende a pasajeros afectados por cancelaciones o demoras, ofreciendo alternativas de viaje.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores de atención, módulos de conexiones y salas de espera.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Aerolínea y personal de servicio al cliente.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadoras",
+      "Sistemas de reservaciones",
+      "Teléfonos",
+      "Impresoras",
+      "Pantallas de vuelos"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, derechos de los pasajeros y políticas de la aerolínea."
+      }
+    ],
+    "momentoOperativo": "Comunicación de incidencias, revisión de reservaciones, reprogramación y atención al pasajero.",
+    "secuencia": [
+      "Comunicación de incidencias",
+      "Revisión de reservaciones",
+      "Reprogramación",
+      "Atención al pasajero"
+    ],
+    "ilus": 94,
+    "zona": "terminal"
+  },
+  {
+    "id": "briefing-operacional-a-tripulaciones-de-mando",
+    "numero": 89,
+    "nombreTecnico": "Briefing operacional a tripulaciones de mando",
+    "nombreIngles": "Flight Crew Operational Briefing",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Proporciona información operativa a los pilotos antes de realizar un vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Centro de operaciones, despacho de vuelos o sala de briefing.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Despachador de vuelos y personal de operaciones.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadora",
+      "Documentación meteorológica",
+      "Cartas aeronáuticas",
+      "Sistemas de planificación"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Reglamento de la Ley de Aviación Civil, NOM-008-SCT3-2002 y procedimientos del operador."
+      }
+    ],
+    "momentoOperativo": "Revisión de ruta, meteorología, combustible, NOTAM y condiciones del vuelo.",
+    "secuencia": [
+      "Revisión de ruta",
+      "Meteorología",
+      "Combustible",
+      "NOTAM",
+      "Condiciones del vuelo"
+    ],
+    "ilus": 101,
+    "zona": "control"
+  },
+  {
+    "id": "carga-de-combustible",
+    "numero": 90,
+    "nombreTecnico": "Carga de combustible",
+    "nombreIngles": "Aircraft Refueling",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Servicios en plataforma",
+    "descripcion": {
+      "queEs": "Abastece de combustible a las aeronaves para realizar sus operaciones de vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, posición de estacionamiento y zona de suministro.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Empresa suministradora de combustible y personal de abastecimiento.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Autotanques",
+      "Hidrantes",
+      "Mangueras",
+      "Filtros",
+      "Medidores",
+      "EPP"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, NOM-016-CRE-2016, manual IATA IGOM y procedimientos de seguridad."
+      }
+    ],
+    "momentoOperativo": "Verificación de combustible, conexión, abastecimiento y desconexión segura.",
+    "secuencia": [
+      "Verificación de combustible",
+      "Conexión",
+      "Abastecimiento",
+      "Desconexión segura"
+    ],
+    "ilus": 69,
+    "zona": "combustible"
+  },
+  {
+    "id": "carga-y-descarga-de-contenedores-uld",
+    "numero": 91,
+    "nombreTecnico": "Carga y descarga de contenedores ULD",
+    "nombreIngles": "ULD Loading and Unloading",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Realiza la carga y descarga de contenedores ULD que transportan equipaje o mercancías.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma y compartimentos de carga de la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y operadores de carga.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Elevadores de carga",
+      "Transportadores",
+      "Dollies",
+      "Tractores",
+      "ULD"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manuales IATA AHM e IGOM y especificaciones de ULD."
+      }
+    ],
+    "momentoOperativo": "Traslado, posicionamiento, carga, descarga y aseguramiento de contenedores.",
+    "secuencia": [
+      "Traslado",
+      "Posicionamiento",
+      "Carga",
+      "Descarga",
+      "Aseguramiento de contenedores"
+    ],
+    "ilus": 91,
+    "zona": "plataforma"
+  },
+  {
+    "id": "carga-y-descarga-de-equipaje-a-granel",
+    "numero": 92,
+    "nombreTecnico": "Carga y descarga de equipaje a granel",
+    "nombreIngles": "Bulk Baggage Loading and Unloading",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Carga y descarga equipaje transportado individualmente en los compartimentos de la aeronave.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, bandas transportadoras y bodegas de aeronaves.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y operadores de asistencia en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Bandas móviles",
+      "Carros portaequipaje",
+      "Tractores",
+      "Escáneres"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, Anexo 9 OACI y manual IATA IGOM."
+      }
+    ],
+    "momentoOperativo": "Recepción, traslado, carga, descarga y entrega de equipaje.",
+    "secuencia": [
+      "Recepción",
+      "Traslado",
+      "Carga",
+      "Descarga",
+      "Entrega de equipaje"
+    ],
+    "ilus": 47,
+    "zona": "plataforma"
+  },
+  {
+    "id": "clasificacion-de-equipaje-documentado",
+    "numero": 93,
+    "nombreTecnico": "Clasificación de equipaje documentado",
+    "nombreIngles": "Checked Baggage Sorting",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de equipaje",
+    "descripcion": {
+      "queEs": "Separa y organiza el equipaje documentado según el vuelo, destino y conexión.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Área de clasificación y sistema de bandas de equipaje.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de manejo de equipaje y operador de asistencia en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Bandas transportadoras",
+      "Lectores de códigos",
+      "Etiquetas",
+      "Sistemas BHS"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Anexo 9 OACI, manual IATA IGOM y procedimientos de seguridad aeroportuaria."
+      }
+    ],
+    "momentoOperativo": "Lectura, identificación, clasificación y envío del equipaje al vuelo correspondiente.",
+    "secuencia": [
+      "Lectura",
+      "Identificación",
+      "Clasificación",
+      "Envío del equipaje al vuelo correspondiente"
+    ],
+    "ilus": 86,
+    "zona": "terminal"
+  },
+  {
+    "id": "colocacion-y-retiro-de-seguros-de-tren-de-aterrizaje",
+    "numero": 94,
+    "nombreTecnico": "Colocación y retiro de seguros de tren de aterrizaje",
+    "nombreIngles": "Landing Gear Safety Pin Installation and Removal",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Coloca y retira dispositivos de seguridad para inmovilizar el tren de aterrizaje durante determinadas operaciones de mantenimiento o estacionamiento.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Tren de aterrizaje de la aeronave, en plataforma o hangar.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Técnicos de mantenimiento aeronáutico autorizados.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Pasadores de seguridad",
+      "Banderas indicadoras",
+      "Herramientas",
+      "EPP"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-006-SCT3-2012, manual de mantenimiento de la aeronave y procedimientos del operador."
+      }
+    ],
+    "momentoOperativo": "Verificación, colocación, comprobación y retiro de seguros conforme al procedimiento técnico.",
+    "secuencia": [
+      "Verificación",
+      "Colocación",
+      "Comprobación",
+      "Retiro de seguros conforme al procedimiento técnico"
+    ],
+    "ilus": 74,
+    "zona": "plataforma"
+  },
+  {
+    "id": "conexion-de-aire-acondicionado",
+    "numero": 95,
+    "nombreTecnico": "Conexión de aire acondicionado",
+    "nombreIngles": "Ground Air Conditioning Connection",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Proporciona aire acondicionado externo para regular la temperatura dentro de la aeronave mientras permanece en tierra.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, junto a las conexiones de servicio de la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y operador de equipo de apoyo terrestre.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Unidad PCA",
+      "Mangueras",
+      "Ductos",
+      "Equipo de protección personal"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manual IATA IGOM y manual de la aeronave."
+      }
+    ],
+    "momentoOperativo": "Posicionamiento, conexión, suministro y desconexión del sistema.",
+    "secuencia": [
+      "Posicionamiento",
+      "Conexión",
+      "Suministro",
+      "Desconexión del sistema"
+    ],
+    "ilus": 57,
+    "zona": "plataforma"
+  },
+  {
+    "id": "conexion-de-arrancador-de-aire-neumatico",
+    "numero": 96,
+    "nombreTecnico": "Conexión de arrancador de aire neumático",
+    "nombreIngles": "Pneumatic Air Starter Connection",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Proporciona aire a presión para facilitar el arranque de motores de aeronaves que requieren asistencia neumática.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, cerca de la conexión neumática de la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y técnico autorizado.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Unidad ASU",
+      "Mangueras de alta presión",
+      "Conectores",
+      "Radios"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manual IATA IGOM y manual del fabricante."
+      }
+    ],
+    "momentoOperativo": "Posicionamiento, conexión, suministro de aire y desconexión.",
+    "secuencia": [
+      "Posicionamiento",
+      "Conexión",
+      "Suministro de aire",
+      "Desconexión"
+    ],
+    "ilus": 58,
+    "zona": "plataforma",
+    "diagrama": "diagramas/conexion-de-arrancador-de-aire-neumatico.svg"
+  },
+  {
+    "id": "conexion-de-planta-de-energia-externa",
+    "numero": 97,
+    "nombreTecnico": "Conexión de planta de energía externa",
+    "nombreIngles": "Ground Power Unit (GPU) Connection",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Proporciona energía eléctrica externa a la aeronave durante su estancia en tierra.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, junto a la conexión eléctrica de la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y operador de equipo terrestre.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "GPU",
+      "Cables eléctricos",
+      "Conectores",
+      "Reguladores",
+      "EPP"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manual IATA IGOM y manual de la aeronave."
+      }
+    ],
+    "momentoOperativo": "Inspección, conexión, suministro eléctrico y desconexión.",
+    "secuencia": [
+      "Inspección",
+      "Conexión",
+      "Suministro eléctrico",
+      "Desconexión"
+    ],
+    "ilus": 56,
+    "zona": "plataforma"
+  },
+  {
+    "id": "control-de-calidad-e-inocuidad-alimentaria-aeroportuaria",
+    "numero": 98,
+    "nombreTecnico": "Control de calidad e inocuidad alimentaria aeroportuaria",
+    "nombreIngles": "Airport Food Quality and Safety Control",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Verifica que los alimentos preparados para los vuelos cumplan las condiciones de higiene, conservación e inocuidad.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cocina industrial, almacén de alimentos y área de catering.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de calidad, responsables de catering y supervisores sanitarios.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Termómetros",
+      "Refrigeradores",
+      "Contenedores",
+      "Formatos de inspección y equipo de higiene"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009, Ley General de Salud y disposiciones sanitarias aplicables."
+      }
+    ],
+    "momentoOperativo": "Recepción, inspección, almacenamiento, preparación y control de temperatura.",
+    "secuencia": [
+      "Recepción",
+      "Inspección",
+      "Almacenamiento",
+      "Preparación",
+      "Control de temperatura"
+    ],
+    "ilus": 64,
+    "zona": "planta"
+  },
+  {
+    "id": "control-de-flujo-de-filas-y-gestion-de-abordaje-por-grupos",
+    "numero": 99,
+    "nombreTecnico": "Control de flujo de filas y gestión de abordaje por grupos",
+    "nombreIngles": "Passenger Queue and Group Boarding Management",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Organiza el flujo de pasajeros en filas y coordina el abordaje de acuerdo con los grupos asignados.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Sala de última espera y puertas de embarque.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de tráfico, agentes de puerta y aerolínea.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Barreras",
+      "Cintas delimitadoras",
+      "Lectores de pases y sistemas de información"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Anexo 9 OACI, Ley de Aviación Civil y manual IATA IGOM."
+      }
+    ],
+    "momentoOperativo": "Formación de filas, verificación de documentos y abordaje por grupos.",
+    "secuencia": [
+      "Formación de filas",
+      "Verificación de documentos",
+      "Abordaje por grupos"
+    ],
+    "ilus": 42,
+    "zona": "terminal"
+  },
+  {
+    "id": "control-de-inventario-de-suministros-de-bar-y-alimentos",
+    "numero": 100,
+    "nombreTecnico": "Control de inventario de suministros de bar y alimentos",
+    "nombreIngles": "Catering Food and Beverage Inventory Control",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en edificio terminal",
+    "descripcion": {
+      "queEs": "Registra y supervisa las existencias de alimentos, bebidas y suministros utilizados durante los vuelos.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cocina de catering, almacén y vehículos de avituallamiento.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de catering, almacén y supervisores de abastecimiento.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Sistemas de inventario",
+      "Lectores",
+      "Refrigeradores",
+      "Estanterías",
+      "Formatos de control"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009, Ley General de Salud y procedimientos de catering de la aerolínea."
+      }
+    ],
+    "momentoOperativo": "Recepción, almacenamiento, registro, surtido y reposición de suministros.",
+    "secuencia": [
+      "Recepción",
+      "Almacenamiento",
+      "Registro",
+      "Surtido",
+      "Reposición de suministros"
+    ],
+    "ilus": 64,
+    "zona": "planta"
+  },
+  {
+    "id": "control-de-lista-de-espera",
+    "numero": 101,
+    "nombreTecnico": "Control de lista de espera",
+    "nombreIngles": "Standby Passenger List Management",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Administra los pasajeros que esperan disponibilidad de lugares en un vuelo cuando no existe confirmación inmediata.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores de documentación y puertas de embarque.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de tráfico y agentes de documentación.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadoras",
+      "Sistemas de reservaciones",
+      "Listas de espera y lectores de pases"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, derechos de los pasajeros y procedimientos de la aerolínea."
+      }
+    ],
+    "momentoOperativo": "Registro, actualización, asignación de lugares y confirmación de embarque.",
+    "secuencia": [
+      "Registro",
+      "Actualización",
+      "Asignación de lugares",
+      "Confirmación de embarque"
+    ],
+    "ilus": 94,
+    "zona": "terminal"
+  },
+  {
+    "id": "control-de-tiempos-de-turno-de-aeronave",
+    "numero": 102,
+    "nombreTecnico": "Control de tiempos de turno de aeronave",
+    "nombreIngles": "Aircraft Turnaround Time Control",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Supervisa los tiempos de las actividades realizadas a una aeronave durante su permanencia en tierra.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma y posición de estacionamiento de la aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Coordinador de rampa y supervisor de operaciones.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Radios",
+      "Cronómetros",
+      "Tabletas",
+      "Formatos de control y sistemas de seguimiento"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manuales IATA AHM e IGOM y procedimientos del aeropuerto."
+      }
+    ],
+    "momentoOperativo": "Coordinación de llegada, descarga, limpieza, abastecimiento, carga y salida.",
+    "secuencia": [
+      "Coordinación de llegada",
+      "Descarga",
+      "Limpieza",
+      "Abastecimiento",
+      "Carga",
+      "Salida"
+    ],
+    "ilus": 8,
+    "zona": "plataforma"
+  },
+  {
+    "id": "descongelamiento-y-deshielo-de-aeronave",
+    "numero": 103,
+    "nombreTecnico": "Descongelamiento y deshielo de aeronave",
+    "nombreIngles": "Aircraft De-icing and Anti-icing",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Elimina hielo, nieve o escarcha de las superficies de la aeronave y evita su acumulación antes del vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma o zona designada para deshielo.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal especializado en deshielo y supervisión de operaciones de la aerolínea.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Vehículos de deshielo",
+      "Fluidos especiales",
+      "Boquillas",
+      "Equipos de protección y radios"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, manual IATA IGOM, recomendaciones OACI y procedimientos del fabricante."
+      }
+    ],
+    "momentoOperativo": "Inspección, aplicación de fluidos, verificación de superficies y liberación para el vuelo.",
+    "secuencia": [
+      "Inspección",
+      "Aplicación de fluidos",
+      "Verificación de superficies",
+      "Liberación para el vuelo"
+    ],
+    "ilus": 66,
+    "zona": "plataforma"
+  },
+  {
+    "id": "desembarque-y-retiro-de-desechos-de-catering",
+    "numero": 104,
+    "nombreTecnico": "Desembarque y retiro de desechos de catering",
+    "nombreIngles": "Aircraft Catering Waste Removal",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Retira de la aeronave los residuos y materiales desechables generados durante el servicio de alimentos.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Interior de la aeronave y zona de servicio en plataforma.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de catering y limpieza de aeronaves.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Carros de residuos",
+      "Contenedores",
+      "Bolsas",
+      "Guantes",
+      "Vehículos de catering"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley General para la Prevención y Gestión Integral de los Residuos, NOM-251-SSA1-2009 y procedimientos sanitarios aplicables."
+      }
+    ],
+    "momentoOperativo": "Recolección, separación, retiro, traslado y disposición de residuos.",
+    "secuencia": [
+      "Recolección",
+      "Separación",
+      "Retiro",
+      "Traslado",
+      "Disposición de residuos"
+    ],
+    "ilus": 64,
+    "zona": "plataforma"
+  },
+  {
+    "id": "drenado-y-extraccion-de-combustible",
+    "numero": 105,
+    "nombreTecnico": "Drenado y extracción de combustible",
+    "nombreIngles": "Aircraft Fuel Defueling and Draining",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Extrae o retira combustible de los tanques de la aeronave cuando se requiere por mantenimiento, seguridad u operación.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma o área designada para manejo de combustible.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal especializado en combustible y mantenimiento autorizado.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Unidad de succión",
+      "Bombas",
+      "Mangueras",
+      "Conexiones",
+      "Recipientes autorizados",
+      "EPP"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "CO AV-38/14 R2, NOM-016-CRE-2016, manual IATA IGOM y procedimientos de seguridad."
+      }
+    ],
+    "momentoOperativo": "Autorización, conexión, extracción, almacenamiento o disposición controlada y verificación.",
+    "secuencia": [
+      "Autorización",
+      "Conexión",
+      "Extracción",
+      "Almacenamiento o disposición controlada",
+      "Verificación"
+    ],
+    "ilus": 73,
+    "zona": "combustible"
+  },
+  {
+    "id": "elaboracion-de-hojas-de-peso-y-balance",
+    "numero": 106,
+    "nombreTecnico": "Elaboración de hojas de peso y balance",
+    "nombreIngles": "Aircraft Weight and Balance Sheet Preparation",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad",
+    "descripcion": {
+      "queEs": "Calcula y registra el peso de la aeronave y la distribución de la carga para garantizar su equilibrio antes del vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Centro de operaciones, despacho de vuelos o área de control de carga.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Despachador de vuelos y personal de control de carga.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadoras",
+      "Software de peso y balance",
+      "Básculas",
+      "Documentación de carga"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, NOM-008-SCT3-2002, Anexo 6 OACI y manual de peso y balance de la aeronave."
+      }
+    ],
+    "momentoOperativo": "Recopilación de pesos, distribución de carga, cálculo del centro de gravedad y elaboración de la hoja de carga.",
+    "secuencia": [
+      "Recopilación de pesos",
+      "Distribución de carga",
+      "Cálculo del centro de gravedad",
+      "Elaboración de la hoja de carga"
+    ],
+    "ilus": 68,
+    "zona": "control"
+  },
+  {
+    "id": "embarque-y-desembarque-por-escaleras-mecanicas-portatiles",
+    "numero": 107,
+    "nombreTecnico": "Embarque y desembarque por escaleras mecánicas portátiles",
+    "nombreIngles": "Mobile Passenger Stairs Boarding and Disembarkation",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en permitir el ascenso y descenso de pasajeros entre la aeronave y la plataforma mediante escaleras móviles, principalmente cuando la aeronave se encuentra en una posición remota o no dispone de pasarela telescópica",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma aeroportuaria y posiciones remotas de estacionamiento de aeronaves.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa, operadores de equipos de apoyo terrestre y personal de operaciones aeroportuarias.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Escaleras móviles o autopropulsadas",
+      "Tractores de arrastre",
+      "Barandales",
+      "Estabilizadores",
+      "Frenos",
+      "Equipo de protección personal"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Reglamento de la Ley de Aeropuertos, Anexo 14 de OACI y procedimientos de seguridad operacional en plataforma"
+      }
+    ],
+    "momentoOperativo": "Se verifica que la aeronave esté estacionada y asegurada, se inspeccionan las escaleras, se posicionan junto a la puerta de la aeronave y se aseguran antes de permitir el ascenso o descenso de pasajeros. Al finalizar, se retiran siguiendo los procedimientos de seguridad.",
+    "secuencia": [
+      "Se verifica que la aeronave esté estacionada",
+      "Asegurada",
+      "Se inspeccionan las escaleras",
+      "Se posicionan junto a la puerta de la aeronave",
+      "Se aseguran antes de permitir el ascenso o descenso de pasajeros. Al finalizar",
+      "Se retiran siguiendo los procedimientos de seguridad"
+    ],
+    "ilus": 53,
+    "zona": "plataforma"
+  },
+  {
+    "id": "emision-de-pases-de-abordar-y-etiquetas-de-equipaje",
+    "numero": 108,
+    "nombreTecnico": "Emisión de pases de abordar y etiquetas de equipaje",
+    "nombreIngles": "Boarding Pass and Baggage Tag Issuance",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en edificio terminal",
+    "descripcion": {
+      "queEs": "Consiste en registrar al pasajero en un vuelo, emitir su pase de abordar y generar etiquetas para identificar y dar seguimiento al equipaje documentado.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores de documentación, módulos de check-in y kioscos de autoservicio dentro de la terminal.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de documentación y atención al pasajero de las aerolíneas.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadoras",
+      "Sistemas de reservación y documentación",
+      "Impresoras de pases de abordar",
+      "Impresoras de etiquetas",
+      "Lectores de códigos de barras y básculas"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Reglamento de la Ley de Aviación Civil, Resolución 792 de IATA (pases de abordar con código de barras) y Resolución 740 de IATA (etiquetas de equipaje interlínea)."
+      }
+    ],
+    "momentoOperativo": "Se verifica la reservación y los documentos del pasajero, se confirma su vuelo, se emite el pase de abordar y, cuando documenta equipaje, se pesa, registra e imprime la etiqueta correspondiente para identificarlo y enviarlo al sistema de manejo de equipaje.",
+    "secuencia": [
+      "Se verifica la reservación",
+      "Los documentos del pasajero",
+      "Se confirma su vuelo",
+      "Se emite el pase de abordar y",
+      "Cuando documenta equipaje",
+      "Se pesa",
+      "Registra e imprime la etiqueta correspondiente para identificarlo",
+      "Enviarlo al sistema de manejo de equipaje"
+    ],
+    "ilus": 30,
+    "zona": "terminal"
+  },
+  {
+    "id": "empaque-de-raciones-para-tripulantes",
+    "numero": 109,
+    "nombreTecnico": "Empaque de raciones para tripulantes",
+    "nombreIngles": "Crew Meal Packaging",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en edificio terminal",
+    "descripcion": {
+      "queEs": "Consiste en preparar, empacar y organizar los alimentos destinados a los pilotos y demás integrantes de la tripulación durante el vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cocina industrial y área de preparación de alimentos del servicio de catering.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de catering aeronáutico.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Charolas",
+      "Recipientes",
+      "Empaques",
+      "Etiquetas",
+      "Alimentos",
+      "Carros de servicio y equipo de refrigeración"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009, sobre prácticas de higiene para el procesamiento de alimentos, y procedimientos sanitarios del operador."
+      }
+    ],
+    "momentoOperativo": "Recepción de alimentos, preparación, porcionado, empaque, etiquetado y entrega para su traslado a la aeronave.",
+    "secuencia": [
+      "Recepción de alimentos",
+      "Preparación",
+      "Porcionado",
+      "Empaque",
+      "Etiquetado",
+      "Entrega para su traslado a la aeronave"
+    ],
+    "ilus": 64,
+    "zona": "planta"
+  },
+  {
+    "id": "entrega-de-equipaje-en-bandas-de-reclamo-de-llegada",
+    "numero": 110,
+    "nombreTecnico": "Entrega de equipaje en bandas de reclamo de llegada",
+    "nombreIngles": "Baggage Claim Delivery.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en trasladar y colocar el equipaje de los pasajeros en las bandas correspondientes del área de llegadas.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Área de manejo de equipaje, bandas transportadoras y sala de llegadas.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de manejo de equipaje y operadores de servicios en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Bandas transportadoras",
+      "Carros portaequipaje",
+      "Escáneres",
+      "Etiquetas",
+      "Sistemas de identificación"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, disposiciones de seguridad aeroportuaria y procedimientos de manejo de equipaje del aeropuerto"
+      }
+    ],
+    "momentoOperativo": "Descarga, clasificación, traslado, identificación y colocación del equipaje en la banda correspondiente.",
+    "secuencia": [
+      "Descarga",
+      "Clasificación",
+      "Traslado",
+      "Identificación",
+      "Colocación del equipaje en la banda correspondiente"
+    ],
+    "ilus": 31,
+    "zona": "terminal"
+  },
+  {
+    "id": "estiba-y-abordaje-de-carros-de-servicio",
+    "numero": 111,
+    "nombreTecnico": "Estiba y abordaje de carros de servicio",
+    "nombreIngles": "Service Cart Loading and Boarding.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Consiste en organizar, cargar y trasladar los carros con alimentos, bebidas y suministros necesarios para atender a los pasajeros durante el vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cocina de catering, plataforma aeroportuaria y aeronave.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de catering y agentes de servicio en tierra",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Carros de servicio",
+      "Contenedores",
+      "Alimentos",
+      "Bebidas",
+      "Sistemas de sujeción y equipo de transporte"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, disposiciones de seguridad operacional y procedimientos de carga del operador aéreo."
+      }
+    ],
+    "momentoOperativo": "Preparación, distribución, carga, verificación y entrega de los carros a la aeronave.",
+    "secuencia": [
+      "Preparación",
+      "Distribución",
+      "Carga",
+      "Verificación",
+      "Entrega de los carros a la aeronave"
+    ],
+    "ilus": 64,
+    "zona": "plataforma"
+  },
+  {
+    "id": "inspeccion-visual-exterior-pre-post-vuelo",
+    "numero": 112,
+    "nombreTecnico": "Inspección visual exterior pre/post vuelo",
+    "nombreIngles": "Pre-flight/Post-flight External Visual Inspection.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en revisar visualmente el exterior de la aeronave antes y después del vuelo para detectar daños o anomalías visibles.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, estacionamiento y posiciones de embarque de aeronaves.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Técnicos de mantenimiento y personal autorizado.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Linternas",
+      "Listas de verificación",
+      "Chalecos reflejantes",
+      "Equipo de protección personal"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-006-SCT3-2012, Manual General de Mantenimiento, y NOM-064-SCT3-2023, Sistema de Gestión de Seguridad Operacional."
+      }
+    ],
+    "momentoOperativo": "Revisión visual, registro de observaciones y comunicación de cualquier anomalía al área de mantenimiento.",
+    "secuencia": [
+      "Revisión visual",
+      "Registro de observaciones",
+      "Comunicación de cualquier anomalía al área de mantenimiento"
+    ],
+    "ilus": 74,
+    "zona": "plataforma"
+  },
+  {
+    "id": "inspeccion-y-mantenimiento-de-linea",
+    "numero": 113,
+    "nombreTecnico": "Inspección y mantenimiento de línea",
+    "nombreIngles": "Line Maintenance and Inspection.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Comprende las revisiones y trabajos de mantenimiento necesarios para conservar la aeronave en condiciones seguras de operación.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, hangares y posiciones de mantenimiento",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Técnicos de mantenimiento aeronáutico autorizados.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Herramientas aeronáuticas",
+      "Equipos de diagnóstico",
+      "Manuales técnicos",
+      "Refacciones",
+      "Equipo de protección"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-006-SCT3-2012, NOM-145/1-SCT3-2001 y NOM-145/2-SCT3-2001."
+      }
+    ],
+    "momentoOperativo": "Inspección, identificación de fallas, mantenimiento autorizado, registro de trabajos y liberación de la aeronave por personal facultado.",
+    "secuencia": [
+      "Inspección",
+      "Identificación de fallas",
+      "Mantenimiento autorizado",
+      "Registro de trabajos",
+      "Liberación de la aeronave por personal facultado"
+    ],
+    "ilus": 74,
+    "zona": "hangares"
+  },
+  {
+    "id": "instalacion-de-cubiertas-de-tubos-pitot-y-sensores-de-aire",
+    "numero": 114,
+    "nombreTecnico": "Instalación de cubiertas de tubos pitot y sensores de aire",
+    "nombreIngles": "Pitot Tube and Air Sensor Covers Installation.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Consiste en colocar cubiertas protectoras en los tubos Pitot y sensores de aire para evitar la entrada de polvo, insectos y otros elementos.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma y áreas de estacionamiento de aeronaves.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de mantenimiento y técnicos aeronáuticos autorizados",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Cubiertas protectoras",
+      "Etiquetas de advertencia",
+      "Listas de verificación y equipo de protección"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-006-SCT3-2012, manuales del fabricante y procedimientos de mantenimiento del operador."
+      }
+    ],
+    "momentoOperativo": "Colocación y control de las cubiertas durante el estacionamiento, con verificación documentada de su retiro antes de liberar la aeronave para el vuelo",
+    "secuencia": [
+      "Colocación",
+      "Control de las cubiertas durante el estacionamiento",
+      "Con verificación documentada de su retiro antes de liberar la aeronave para el vuelo"
+    ],
+    "ilus": 74,
+    "zona": "plataforma"
+  },
+  {
+    "id": "lavado-y-esterilizacion-de-vajilla-y-equipo-de-vuelo",
+    "numero": 115,
+    "nombreTecnico": "Lavado y esterilización de vajilla y equipo de vuelo",
+    "nombreIngles": "Dishwashing and Sanitization of Flight Equipment.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en lavar, desinfectar y preparar la vajilla y los utensilios utilizados durante el servicio de alimentos a bordo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Área de lavado y cocina industrial de catering",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de limpieza y catering aeronáutico.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Lavavajillas industriales",
+      "Detergentes",
+      "Desinfectantes autorizados",
+      "Charolas",
+      "Vasos",
+      "Cubiertos",
+      "Guantes"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009 y procedimientos de higiene e inocuidad alimentaria."
+      }
+    ],
+    "momentoOperativo": "Recepción, separación, lavado, desinfección, secado, inspección y almacenamiento del equipo.",
+    "secuencia": [
+      "Recepción",
+      "Separación",
+      "Lavado",
+      "Desinfección",
+      "Secado",
+      "Inspección",
+      "Almacenamiento del equipo"
+    ],
+    "ilus": 64,
+    "zona": "planta"
+  },
+  {
+    "id": "limpieza-interior-de-cabina-de-pasajeros",
+    "numero": 116,
+    "nombreTecnico": "Limpieza interior de cabina de pasajeros",
+    "nombreIngles": "Aircraft Cabin Cleaning.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en limpiar y ordenar el interior de la aeronave para mantener un espacio higiénico y agradable para los pasajeros",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cabina de pasajeros, pasillos, asientos, baños y áreas de servicio.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de limpieza aeronáutica.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Aspiradoras",
+      "Paños",
+      "Bolsas de residuos",
+      "Productos de limpieza autorizados y equipo de protección"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009 cuando corresponda a superficies relacionadas con alimentos, protocolos sanitarios y manuales de limpieza del operador."
+      }
+    ],
+    "momentoOperativo": "Recolección de residuos, limpieza de asientos, mesas, pisos, baños y revisión final de la cabina.",
+    "secuencia": [
+      "Recolección de residuos",
+      "Limpieza de asientos",
+      "Mesas",
+      "Pisos",
+      "Baños",
+      "Revisión final de la cabina"
+    ],
+    "ilus": 62,
+    "zona": "plataforma"
+  },
+  {
+    "id": "limpieza-profunda-e-higienizacion-de-aeronaves",
+    "numero": 117,
+    "nombreTecnico": "Limpieza profunda e higienización de aeronaves",
+    "nombreIngles": "Deep Aircraft Cleaning and Sanitization.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en realizar una limpieza detallada y desinfección de las diferentes áreas interiores de la aeronave.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Hangares, plataforma y áreas autorizadas para limpieza de aeronaves",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal especializado en limpieza e higienización aeronáutica.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Aspiradoras industriales",
+      "Equipos de limpieza",
+      "Paños de microfibra",
+      "Desinfectantes autorizados",
+      "Equipo de protección personal"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-251-SSA1-2009 en las áreas aplicables, protocolos sanitarios y procedimientos del operador aéreo."
+      }
+    ],
+    "momentoOperativo": "Evaluación de las áreas, limpieza profunda, desinfección de superficies, eliminación de residuos y revisión final.",
+    "secuencia": [
+      "Evaluación de las áreas",
+      "Limpieza profunda",
+      "Desinfección de superficies",
+      "Eliminación de residuos",
+      "Revisión final"
+    ],
+    "ilus": 63,
+    "zona": "hangares"
+  },
+  {
+    "id": "manejo-de-animales-vivos",
+    "numero": 118,
+    "nombreTecnico": "Manejo de animales vivos",
+    "nombreIngles": "Live Animal Handling.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en recibir, revisar, trasladar y entregar animales vivos para su transporte aéreo, procurando su bienestar y seguridad.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de carga, almacenes especiales y áreas de recepción y entrega de animales",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de carga, agentes especializados y personal de manejo de animales.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Jaulas o contenedores autorizados",
+      "Etiquetas de identificación",
+      "Carros de transporte",
+      "Sistemas de ventilación y documentos de traslado"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "- Reglamento de la Ley de Aviación Civil, disposiciones zoosanitarias aplicables y Reglamento de Animales Vivos de la IATA (LAR)."
+      }
+    ],
+    "momentoOperativo": "Recepción, verificación documental, identificación, revisión de condiciones de transporte, traslado y entrega del animal",
+    "secuencia": [
+      "Recepción",
+      "Verificación documental",
+      "Identificación",
+      "Revisión de condiciones de transporte",
+      "Traslado",
+      "Entrega del animal"
+    ],
+    "ilus": 90,
+    "zona": "carga"
+  },
+  {
+    "id": "manejo-de-equipaje-sobredimensionado-o-especial",
+    "numero": 119,
+    "nombreTecnico": "Manejo de equipaje sobredimensionado o especial",
+    "nombreIngles": "Oversized and Special Baggage Handling.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Consiste en recibir, identificar y transportar equipaje que por su tamaño, peso o características requiere un manejo especial.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores de documentación, área de equipaje especial y plataforma.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de manejo de equipaje y operaciones en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Bandas transportadoras",
+      "Carritos",
+      "Básculas",
+      "Etiquetas",
+      "Equipos de carga"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Anexo 18 de OACI, Doc. 9284 de OACI y Reglamentación de Mercancías Peligrosas de IATA."
+      }
+    ],
+    "momentoOperativo": "Se recibe, identifica, etiqueta y transporta el equipaje hasta la aeronave, evitando daños.",
+    "secuencia": [
+      "Se recibe",
+      "Identifica",
+      "Etiqueta",
+      "Transporta el equipaje hasta la aeronave",
+      "Evitando daños"
+    ],
+    "ilus": 87,
+    "zona": "terminal"
+  },
+  {
+    "id": "manejo-de-mercancias-peligrosas",
+    "numero": 120,
+    "nombreTecnico": "Manejo de mercancías peligrosas",
+    "nombreIngles": "Dangerous Goods Handling.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Consiste en identificar, clasificar y manejar materiales que pueden representar riesgos para las personas, aeronaves o instalaciones.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Almacenes de carga, áreas de inspección y plataforma.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal capacitado en mercancías peligrosas y seguridad operacional.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Etiquetas de riesgo",
+      "Contenedores especiales",
+      "Equipo de protección y documentación"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Reglamento de la Ley de Aeropuertos y NOM-006-STPS-2014."
+      }
+    ],
+    "momentoOperativo": "Se revisa la mercancía, se verifica su clasificación, embalaje, etiquetado y documentación antes de su transporte.",
+    "secuencia": [
+      "Se revisa la mercancía",
+      "Se verifica su clasificación",
+      "Embalaje",
+      "Etiquetado",
+      "Documentación antes de su transporte"
+    ],
+    "ilus": 90,
+    "zona": "carga"
+  },
+  {
+    "id": "operacion-de-montacargas-y-elevadores-de-carga",
+    "numero": 121,
+    "nombreTecnico": "Operación de montacargas y elevadores de carga",
+    "nombreIngles": "Passenger Boarding Bridge Operations.",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Consiste en conectar el edificio terminal con la aeronave para permitir el embarque y desembarque de pasajeros.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Puertas de embarque y posiciones de contacto.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de operaciones aeroportuarias y operadores de pasarelas.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Pasarelas telescópicas",
+      "Controles",
+      "Sensores",
+      "Sistemas de seguridad"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Reglamento de la Ley de Aeropuertos y Anexo 14 de OACI."
+      }
+    ],
+    "momentoOperativo": "Se verifica la posición de la aeronave, se aproxima la pasarela y se comprueba su conexión antes del acceso.",
+    "secuencia": [
+      "Se verifica la posición de la aeronave",
+      "Se aproxima la pasarela",
+      "Se comprueba su conexión antes del acceso"
+    ],
+    "ilus": 91,
+    "zona": "carga"
+  },
+  {
+    "id": "operacion-de-pasillos-de-acceso-a-aeronaves",
+    "numero": 122,
+    "nombreTecnico": "Operación de pasillos de acceso a aeronaves",
+    "nombreIngles": "Passenger Boarding Bridge Operations",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Coordinación y servicios en edificio terminal",
+    "descripcion": {
+      "queEs": "Conectar el edificio terminal con la aeronave para permitir el embarque y desembarque de pasajeros.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Puertas de embarque y posiciones de contacto.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de operaciones aeroportuarias y operadores de pasarelas.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Pasarelas telescópicas",
+      "Controles",
+      "Sensores",
+      "Sistemas de seguridad"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Reglamento de la Ley de Aeropuertos y Anexo 14 de OACI."
+      }
+    ],
+    "momentoOperativo": "Se verifica la posición de la aeronave, se aproxima la pasarela y se comprueba su conexión antes del acceso.",
+    "secuencia": [
+      "Se verifica la posición de la aeronave",
+      "Se aproxima la pasarela",
+      "Se comprueba su conexión antes del acceso"
+    ],
+    "ilus": 42,
+    "zona": "terminal"
+  },
+  {
+    "id": "pesaje-y-balance-de-pallets-y-contenedores-de-carga",
+    "numero": 123,
+    "nombreTecnico": "Pesaje y balance de pallets y contenedores de carga",
+    "nombreIngles": "Cargo Pallet and Container Weighing and Balancing",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Pesar y distribuir correctamente la carga para mantener el equilibrio y la estabilidad de la aeronave.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Almacenes de carga y áreas de preparación de mercancías.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de carga, agentes de rampa y encargados de peso y balance.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Básculas",
+      "Pallets",
+      "Contenedores",
+      "Redes",
+      "Sistemas de registro"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Reglamento de la Ley de Aviación Civil y Anexo"
+      }
+    ],
+    "momentoOperativo": "Se pesa la carga, se verifica su distribución y se registra la información para elaborar el balance de la aeronave.",
+    "secuencia": [
+      "Se pesa la carga",
+      "Se verifica su distribución",
+      "Se registra la información para elaborar el balance de la aeronave"
+    ],
+    "ilus": 29,
+    "zona": "carga"
+  },
+  {
+    "id": "planificacion-y-despacho-de-vuelo",
+    "numero": 124,
+    "nombreTecnico": "Planificación y despacho de vuelo",
+    "nombreIngles": "Flight Planning and Dispatch",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Navegación aérea",
+    "descripcion": {
+      "queEs": "Preparar y coordinar la información necesaria para que un vuelo se realice de manera segura y eficiente.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Centros de control y oficinas de operaciones de las aerolíneas.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Despachadores de vuelo y personal de operaciones de la aerolínea.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Computadoras",
+      "Sistemas meteorológicos",
+      "Cartas aeronáuticas",
+      "Planes de vuelo"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Reglamento de la Ley de Aviación Civil y Anexo 6 de OACI."
+      }
+    ],
+    "momentoOperativo": "Se revisan las condiciones meteorológicas, ruta, combustible, peso y documentación antes de autorizar la salida.",
+    "secuencia": [
+      "Se revisan las condiciones meteorológicas",
+      "Ruta",
+      "Combustible",
+      "Peso",
+      "Documentación antes de autorizar la salida"
+    ],
+    "ilus": 68,
+    "zona": "control"
+  },
+  {
+    "id": "posicionamiento-de-calzos-y-conos-de-seguridad",
+    "numero": 125,
+    "nombreTecnico": "Posicionamiento de calzos y conos de seguridad",
+    "nombreIngles": "Wheel Chocks and Safety Cones Placement",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad operacional",
+    "descripcion": {
+      "queEs": "Consiste en colocar calzos en las ruedas y conos alrededor de la aeronave para prevenir movimientos y señalar zonas de seguridad.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma y posiciones de estacionamiento de aeronaves.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa y operaciones en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Calzos",
+      "Conos reflectantes",
+      "Equipo de protección personal"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Anexo 14 de OACI, Reglamento de la Ley de Aeropuertos y procedimientos de seguridad en plataforma."
+      }
+    ],
+    "momentoOperativo": "Después de estacionar la aeronave, se colocan los calzos y conos en los puntos establecidos.",
+    "secuencia": [
+      "Después de estacionar la aeronave",
+      "Se colocan los calzos",
+      "Conos en los puntos establecidos"
+    ],
+    "ilus": 54,
+    "zona": "plataforma"
+  },
+  {
+    "id": "preparacion-y-suministro-de-alimentos-y-bebidas-para-vuelos",
+    "numero": 126,
+    "nombreTecnico": "Preparación y suministro de alimentos y bebidas para vuelos",
+    "nombreIngles": "In-flight Catering Services",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en preparar, organizar y entregar alimentos y bebidas que serán utilizados durante el vuelo.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Cocinas industriales, almacenes y plataforma aeroportuaria.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Empresas de catering aeroportuario y personal de cocina y suministro.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Camiones de catering",
+      "Carros de servicio",
+      "Refrigeradores",
+      "Contenedores"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley General de Salud, NOM-251-SSA1-2009 y Reglamento de la Ley de Aeropuertos."
+      }
+    ],
+    "momentoOperativo": "Se preparan los alimentos, se conservan en condiciones adecuadas y se transportan hasta la aeronave.",
+    "secuencia": [
+      "Se preparan los alimentos",
+      "Se conservan en condiciones adecuadas",
+      "Se transportan hasta la aeronave"
+    ],
+    "ilus": 64,
+    "zona": "planta"
+  },
+  {
+    "id": "rastreo-de-equipaje-demorado-o-extraviado",
+    "numero": 127,
+    "nombreTecnico": "Rastreo de equipaje demorado o extraviado",
+    "nombreIngles": "Delayed and Lost Baggage Tracking",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Consiste en localizar y dar seguimiento al equipaje que no llegó con el pasajero o que fue extraviado.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Mostradores de atención, área de equipaje y oficinas de reclamaciones.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de atención al pasajero y departamento de equipaje de la aerolínea.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Sistemas de rastreo",
+      "Lectores de códigos",
+      "Etiquetas",
+      "Reportes de equipaje"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aviación Civil, Reglamento de la Ley de Aviación Civil y Convenio de Montreal de 1999."
+      }
+    ],
+    "momentoOperativo": "Se registra el reporte, se rastrea el equipaje y se coordina su recuperación y entrega al pasajero.",
+    "secuencia": [
+      "Se registra el reporte",
+      "Se rastrea el equipaje",
+      "Se coordina su recuperación",
+      "Entrega al pasajero"
+    ],
+    "ilus": 83,
+    "zona": "terminal"
+  },
+  {
+    "id": "recepcion-y-maniobra-de-carga",
+    "numero": 128,
+    "nombreTecnico": "Recepción y maniobra de carga",
+    "nombreIngles": "General Cargo Receiving and Handling",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Consiste en recibir, revisar, clasificar y trasladar mercancías que serán transportadas por vía aérea.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de carga y almacenes aeroportuarios.",
+      "lado": "tierra",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de almacén, agentes de carga y operadores de rampa.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Montacargas",
+      "Tarimas",
+      "Básculas",
+      "Bandas transportadoras",
+      "Carritos"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Ley Aduanera y Anexo 9 de OACI."
+      }
+    ],
+    "momentoOperativo": "Se recibe la mercancía, se verifica su documentación, se registra y se prepara para su traslado.",
+    "secuencia": [
+      "Se recibe la mercancía",
+      "Se verifica su documentación",
+      "Se registra",
+      "Se prepara para su traslado"
+    ],
+    "ilus": 50,
+    "zona": "carga"
+  },
+  {
+    "id": "remolque-y-empuje-de-aeronaves",
+    "numero": 129,
+    "nombreTecnico": "Remolque y empuje de aeronaves",
+    "nombreIngles": "Aircraft Towing and Pushback Operations",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en mover las aeronaves desde su posición de estacionamiento mediante tractores especializados.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma y calles de rodaje.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de rampa, operadores de tractores y coordinación de operaciones.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Tractores de remolque",
+      "Barras de arrastre",
+      "Sistemas sin barra y radios de comunicación"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Anexo 14 de OACI, Anexo 6 de OACI y procedimientos de seguridad operacional del aeropuerto."
+      }
+    ],
+    "momentoOperativo": "Se verifica el área, se conecta el equipo y se mueve la aeronave siguiendo las instrucciones del personal autorizado.",
+    "secuencia": [
+      "Se verifica el área",
+      "Se conecta el equipo",
+      "Se mueve la aeronave siguiendo las instrucciones del personal autorizado"
+    ],
+    "ilus": 43,
+    "zona": "rodaje",
+    "diagrama": "diagramas/remolque-y-empuje-de-aeronaves.svg"
+  },
+  {
+    "id": "resguardo-y-escolta-de-valores-y-mercancias-sensibles",
+    "numero": 130,
+    "nombreTecnico": "Resguardo y escolta de valores y mercancías sensibles",
+    "nombreIngles": "Secure Transport and Escort of Valuables and Sensitive Cargo",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Seguridad",
+    "descripcion": {
+      "queEs": "Consiste en proteger y vigilar el traslado de dinero, documentos y mercancías de alto valor.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de carga, almacenes de seguridad y áreas restringidas.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de seguridad aeroportuaria y empresas de transporte de valores.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Vehículos blindados",
+      "Cámaras",
+      "Sistemas de comunicación y contenedores de seguridad"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Seguridad Privada, Ley de Aeropuertos y Programa Nacional de Seguridad de la Aviación Civil."
+      }
+    ],
+    "momentoOperativo": "Se verifica la mercancía, se controla su acceso y se realiza el traslado bajo vigilancia y registro.",
+    "secuencia": [
+      "Se verifica la mercancía",
+      "Se controla su acceso",
+      "Se realiza el traslado bajo vigilancia",
+      "Registro"
+    ],
+    "ilus": 89,
+    "zona": "carga"
+  },
+  {
+    "id": "retiro-y-disposicion-de-basura-comercial-de-cabina",
+    "numero": 131,
+    "nombreTecnico": "Retiro y disposición de basura comercial de cabina",
+    "nombreIngles": "Aircraft Cabin Commercial Waste Removal and Disposal",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Gestión de residuos",
+    "descripcion": {
+      "queEs": "Consiste en retirar y separar los residuos generados por los servicios comerciales y alimentos consumidos dentro de la aeronave.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Aeronaves estacionadas, plataforma y áreas de almacenamiento de residuos.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de limpieza de aeronaves y empresas de manejo de residuos.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Bolsas",
+      "Contenedores",
+      "Carros de recolección y equipo de protección"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley General para la Prevención y Gestión Integral de los Residuos y NOM-161-SEMARNAT-2011."
+      }
+    ],
+    "momentoOperativo": "Se recolectan los residuos, se separan según su tipo y se trasladan a las áreas autorizadas para su disposición.",
+    "secuencia": [
+      "Se recolectan los residuos",
+      "Se separan según su tipo",
+      "Se trasladan a las áreas autorizadas para su disposición"
+    ],
+    "ilus": 113,
+    "zona": "plataforma"
+  },
+  {
+    "id": "servicios-de-agua-potable-a-la-aeronave",
+    "numero": 132,
+    "nombreTecnico": "Servicios de agua potable a la aeronave",
+    "nombreIngles": "Aircraft Potable Water Service",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Servicios en plataforma",
+    "descripcion": {
+      "queEs": "Consiste en suministrar agua potable a los depósitos de la aeronave para el uso de pasajeros y tripulación.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma aeroportuaria y puntos de abastecimiento de agua.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de servicios de abastecimiento en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Camiones de agua potable",
+      "Mangueras",
+      "Conexiones",
+      "Depósitos"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "NOM-127-SSA1-2021, NOM-230-SSA1-2002 y procedimientos sanitarios aeroportuarios."
+      }
+    ],
+    "momentoOperativo": "Se verifica la calidad del agua, se conecta el equipo y se realiza el abastecimiento evitando cualquier contaminación.",
+    "secuencia": [
+      "Se verifica la calidad del agua",
+      "Se conecta el equipo",
+      "Se realiza el abastecimiento evitando cualquier contaminación"
+    ],
+    "ilus": 60,
+    "zona": "plataforma"
+  },
+  {
+    "id": "servicio-de-atencion-al-sistema-de-drenaje-y-residuos-biologicos",
+    "numero": 133,
+    "nombreTecnico": "Servicio de atención al sistema de drenaje y residuos biológicos",
+    "nombreIngles": "Aircraft Lavatory and Waste Disposal Service",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Gestión de residuos",
+    "descripcion": {
+      "queEs": "Consiste en vaciar, limpiar y dar mantenimiento a los depósitos de aguas residuales y desechos de los sanitarios de la aeronave.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, aeronaves y áreas autorizadas para tratamiento de residuos.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de servicios sanitarios y operaciones en tierra.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Camiones de servicio sanitario",
+      "Mangueras",
+      "Conexiones",
+      "Equipo de protección"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley General para la Prevención y Gestión Integral de los Residuos, Ley de Aguas Nacionales y NOM-001-SEMARNAT-2021."
+      }
+    ],
+    "momentoOperativo": "Se conecta el equipo, se extraen los residuos, se limpia el sistema y se trasladan los desechos para su tratamiento.",
+    "secuencia": [
+      "Se conecta el equipo",
+      "Se extraen los residuos",
+      "Se limpia el sistema",
+      "Se trasladan los desechos para su tratamiento"
+    ],
+    "ilus": 61,
+    "zona": "plataforma"
+  },
+  {
+    "id": "transporte-de-pasajeros-en-autobus-de-plataforma",
+    "numero": 134,
+    "nombreTecnico": "Transporte de pasajeros en autobús de plataforma",
+    "nombreIngles": "Apron Passenger Bus Transportation",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Atención al pasajero",
+    "descripcion": {
+      "queEs": "Consiste en trasladar pasajeros entre la terminal y las aeronaves que se encuentran en posiciones remotas.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Plataforma, terminal y posiciones remotas de estacionamiento.",
+      "lado": "aire",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de transporte aeroportuario y operadores de autobuses.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Autobuses aeroportuarios",
+      "Señalización",
+      "Radios",
+      "Equipo de seguridad"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley de Aeropuertos, Reglamento de la Ley de Aeropuertos y Anexo 14 de OACI."
+      }
+    ],
+    "momentoOperativo": "Se coordina el abordaje, se verifica la cantidad de pasajeros y se realiza el traslado por rutas autorizadas.",
+    "secuencia": [
+      "Se coordina el abordaje",
+      "Se verifica la cantidad de pasajeros",
+      "Se realiza el traslado por rutas autorizadas"
+    ],
+    "ilus": 92,
+    "zona": "plataforma"
+  },
+  {
+    "id": "transporte-y-resguardo-de-productos-perecederos",
+    "numero": 135,
+    "nombreTecnico": "Transporte y resguardo de productos perecederos",
+    "nombreIngles": "Perishable Cargo Transportation and Cold Storage",
+    "categoria": "Servicios complementarios",
+    "subcategoria": "Manejo de carga",
+    "descripcion": {
+      "queEs": "Consiste en almacenar y transportar productos que requieren temperaturas controladas para conservar su calidad.",
+      "paraQueSirve": "",
+      "general": ""
+    },
+    "ubicacion": {
+      "zonaFisica": "Terminal de carga, cámaras frías y plataforma aeroportuaria.",
+      "lado": "mixto",
+      "ladoDetalle": ""
+    },
+    "responsable": {
+      "quienLoPresta": "Personal de carga especializada y operadores de almacenes refrigerados.",
+      "ejemplos": ""
+    },
+    "equipos": [
+      "Cámaras frigoríficas",
+      "Contenedores refrigerados",
+      "Termómetros",
+      "Vehículos especiales"
+    ],
+    "normativa": [
+      {
+        "ambito": "Normatividad",
+        "texto": "Ley General de Salud, Ley Aduanera, NOM-251-SSA1-2009 y disposiciones sanitarias aplicables."
+      }
+    ],
+    "momentoOperativo": "Se reciben los productos, se verifica su temperatura, se almacenan y se trasladan manteniendo la cadena de frío.",
+    "secuencia": [
+      "Se reciben los productos",
+      "Se verifica su temperatura",
+      "Se almacenan",
+      "Se trasladan manteniendo la cadena de frío"
+    ],
+    "ilus": 89,
+    "zona": "carga"
+  },
+  {
     "id": "administracion-de-sala-de-descanso-para-tripulaciones",
     "numero": 136,
     "nombreTecnico": "Administración de sala de descanso para tripulaciones",
