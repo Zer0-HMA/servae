@@ -663,6 +663,17 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
 .more-wrap .dd-btn svg{transition:transform .25s}
 .more-wrap #more-btn:hover svg{transform:translateY(2px)}
 .more-wrap #less-btn:hover svg{transform:translateY(-2px)}
+
+/* SERVAE-V8: botón mostrar/comprimir */
+.vtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dd-top{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--teal);background:var(--teal);color:#04210F;font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.dd-top:hover{transform:translateY(-1px)}
+.dd-top.on{background:transparent;color:var(--ink);border-color:var(--ink)}
+.dd-top[hidden]{display:none}
+.dd-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 20px;background:var(--crow);color:#fff;font-weight:800;font-size:14.5px;cursor:pointer;box-shadow:0 16px 30px -12px rgba(0,0,0,.55);animation:fabin .3s cubic-bezier(.2,.8,.2,1)}
+.dd-fab[hidden]{display:none}
+@keyframes fabin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (min-width:701px){.dd-fab{display:none!important}}
 </style>
 </head>
 <body>
@@ -781,13 +792,14 @@ footer h4 .u{box-shadow:inset 0 -6px 0 color-mix(in srgb,var(--utvt) 55%,transpa
       <div class="gchips" id="gchips" role="group" aria-label="Filtrar por categoría"></div>
       <div class="bar2">
         <div class="seg" id="lado" role="group" aria-label="Filtrar por lado"></div>
-        <div class="seg vista" id="vista" role="group" aria-label="Vista del catálogo"><button data-v="cards">Tarjetas</button><button data-v="list">Lista</button></div>
+        <div class="vtools"><div class="seg vista" id="vista" role="group" aria-label="Vista del catálogo"><button data-v="cards">Tarjetas</button><button data-v="list">Lista</button></div><button class="dd-top" id="dd-top" type="button" hidden></button></div>
         <div class="count" aria-live="polite" id="count"></div>
       </div>
       </div>
       <div class="ghead" id="ghead" hidden></div>
       <div class="grid" id="grid"></div>
       <div class="more-wrap" id="more-wrap"></div>
+      <button class="dd-fab" id="dd-fab" type="button" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 15l6-6 6 6"/></svg>Comprimir fichas</button>
     </div>
   </section>
 
@@ -2216,7 +2228,9 @@ function renderCatalog(){
   const showPh=!st.q&&!st.cat&&!st.lado&&!st.zona;
   if(showPh){const have=new Set(DATA.map(s=>s.numero));const [a,b]=st.rng||[1,TOTAL];for(let n=a;n<=b;n++)if(!have.has(n))items.push({n,s:null});items.sort((x,y)=>x.n-y.n)}
   const sig=JSON.stringify([st.q,st.cat,st.lado,st.zona,st.rng]);const same=sig===st.sig;if(!same){st.sig=sig;st.open=false}const prevShown=same?st.shown:0;
-  const totalItems=items.length;items=items.slice(0,st.open?totalItems:FIRST);st.shown=items.length;
+  const totalItems=items.length;items=items.slice(0,st.open?totalItems:FIRST);st.shown=items.length;st.total=totalItems;
+  const ddt=$("#dd-top");if(ddt){ddt.hidden=totalItems<=FIRST;ddt.setAttribute("aria-expanded",st.open);ddt.innerHTML=st.open?`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 15l6-6 6 6"/></svg>Comprimir fichas`:`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></svg>Mostrar todas las fichas`;ddt.classList.toggle("on",st.open)}
+  if(window.__fab)window.__fab();
   $("#vista").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===st.view));
   const g=$("#grid");g.classList.toggle("as-list",st.view==="list");
   g.innerHTML=items.length&&st.view==="list"?items.map(({s})=>s?LROW(s):"").join(""):items.length?items.map(({n,s},i)=>s?`<button class="card${SEEN.has(s.id)?" seen":""}" data-id="${s.id}" data-reveal style="--d:${(i%3*.08).toFixed(2)}s" aria-label="Abrir ficha ${pad(s.numero)}: ${esc(T(s))}">
@@ -2233,8 +2247,13 @@ function renderCatalog(){
 const clearAll=()=>{st.q=st.cat=st.lado=st.zona="";st.rng=null;$("#q").value="";renderCatalog()};
 function goCatalog(f){Object.assign(st,{q:"",cat:"",lado:"",zona:"",rng:null},f||{});$("#q").value="";renderCatalog();const fb=$(".fbar"),el=$("#catalogo");if(!el)return;const top=el.getBoundingClientRect().top+scrollY+(fb?fb.offsetTop-el.offsetTop:0)-76;scrollTo({top,behavior:RM?"auto":"smooth"})}
 $("#q").addEventListener("input",e=>{st.q=e.target.value;renderCatalog()});
-$("#more-wrap").addEventListener("click",e=>{if(e.target.closest("#more-btn")){st.open=true;renderCatalog();return}
-  if(e.target.closest("#less-btn")){st.open=false;renderCatalog();const g=$("#grid");if(g){const top=g.getBoundingClientRect().top+scrollY-200;scrollTo({top,behavior:RM?"auto":"smooth"})}}});
+function setOpen(v){st.open=v;renderCatalog();if(!v){const el=$("#catalogo"),fb=$(".fbar");if(el){const top=el.getBoundingClientRect().top+scrollY+(fb?fb.offsetTop-el.offsetTop:0)-76;if(top<scrollY)scrollTo({top,behavior:RM?"auto":"smooth"})}}}
+$("#more-wrap").addEventListener("click",e=>{if(e.target.closest("#more-btn"))setOpen(true);else if(e.target.closest("#less-btn"))setOpen(false)});
+$("#dd-top").addEventListener("click",()=>setOpen(!st.open));
+$("#dd-fab").addEventListener("click",()=>setOpen(false));
+(function(){const fab=$("#dd-fab"),cat=$("#catalogo");let inView=false;
+  window.__fab=()=>{fab.hidden=!(st.open&&inView&&st.total>FIRST)};
+  if("IntersectionObserver" in window)new IntersectionObserver(es=>{inView=es[0].isIntersecting;window.__fab()},{threshold:0}).observe($("#grid"));})();
 $("#vista").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===st.view)return;st.view=b.dataset.v;try{localStorage.setItem("servae-vista",st.view)}catch(x){}renderCatalog()});
 $("#gchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.cat=b.dataset.g===st.cat?"":b.dataset.g;renderCatalog()});
 $("#lado").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;st.lado=b.dataset.l===st.lado?"":b.dataset.l;renderCatalog()});
